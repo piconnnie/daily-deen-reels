@@ -1,0 +1,42 @@
+{
+  "id": "deen-038-before-you-sleep-tonight",
+  "createdAt": "2026-11-29T07:33:00.836Z",
+  "kind": "story",
+  "release": {
+    "tag": "reel-deen-038-before-you-sleep-tonight",
+    "cover": "deen-038-before-you-sleep-tonight.jpg",
+    "contactSheet": "deen-038-before-you-sleep-tonight-contact-sheet.png",
+    "slides": [
+      "deen-038-before-you-sleep-tonight-slide-01.jpg"
+    ]
+  },
+  "sha256": {
+    "cover": "d85e5e30e5efd036c60e67b3e6b1155dfe50d7f294232ad6833cf33db3946a2e",
+    "slides": [
+      "d85e5e30e5efd036c60e67b3e6b1155dfe50d7f294232ad6833cf33db3946a2e"
+    ]
+  },
+  "durationSec": null,
+  "qa": {
+    "status": "automated-passed",
+    "errors": 0,
+    "warnings": 0,
+    "checks": 27
+  },
+  "critic": null,
+  "needsAttention": false,
+  "attentionReasons": [],
+  "approval": {
+    "status": "pending",
+    "approvedBy": null,
+    "approvedAt": null
+  },
+  "publish": {
+    "status": "pending",
+    "mediaId": null,
+    "permalink": null,
+    "publishedAt": null,
+    "attempts": 0,
+    "lastError": null
+  }
+}
