@@ -1,0 +1,156 @@
+{
+  "contentId": "deen-038-before-you-sleep-tonight",
+  "version": 1,
+  "generatedAt": "2026-11-29T07:33:00.079Z",
+  "pillar": "C: Daily Deen & Practical Islam",
+  "format": "story-check-in",
+  "objective": "replies",
+  "targetAudience": "Muslims who want a short, trustworthy daily reminder they can act on",
+  "topic": "Evening check-in",
+  "coreInsight": "A one-minute evening check-in: gratitude, kindness, one thing to improve and a du'a for tomorrow.",
+  "hookVariants": [
+    {
+      "text": "Before you sleep tonight",
+      "angle": "Timely",
+      "scores": {
+        "specificity": 4,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 5
+      },
+      "total": 23
+    },
+    {
+      "text": "How did today go?",
+      "angle": "Question",
+      "scores": {
+        "specificity": 3,
+        "relevance": 4,
+        "curiosity": 3,
+        "credibility": 5,
+        "comprehension": 5
+      },
+      "total": 20
+    },
+    {
+      "text": "Four quiet questions",
+      "angle": "List",
+      "scores": {
+        "specificity": 4,
+        "relevance": 4,
+        "curiosity": 3,
+        "credibility": 5,
+        "comprehension": 5
+      },
+      "total": 21
+    }
+  ],
+  "selectedHook": "Before you sleep tonight",
+  "selectionRationale": "Most relevant and clearest at a glance; the teaching pays it off.",
+  "script": [
+    {
+      "scene": "check",
+      "onScreen": "EVENING CHECK-IN / One blessing I'm grateful for today · One person I was kind to · One thing I'd do differently · One du'a for tomorrow",
+      "voiceover": null
+    }
+  ],
+  "sceneTimings": [
+    {
+      "id": "check",
+      "type": "checklist",
+      "startFrame": 0,
+      "endFrame": 150,
+      "startSec": 0,
+      "endSec": 5
+    }
+  ],
+  "caption": "One quiet minute before you sleep.\n\nGratitude · kindness · one thing to improve · a du'a for tomorrow.\n\nReply with one blessing from today.\n\n#IslamicReminder #DailyDeen #Gratitude",
+  "hashtags": [
+    "#IslamicReminder",
+    "#DailyDeen",
+    "#Gratitude"
+  ],
+  "primaryCta": {
+    "type": "question",
+    "text": "Reply with one blessing from today"
+  },
+  "coverHeadline": "Before you sleep tonight",
+  "sources": [],
+  "sourcesNote": "Quotes pulled verbatim from the pinned datasets in sources/sources.json; everything else is our own reflection.",
+  "claims": [
+    {
+      "text": "The check-in questions are our own prompts.",
+      "kind": "reflection"
+    }
+  ],
+  "estimatedDurationSec": 5,
+  "dimensions": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "dependencies": {
+    "fonts": [
+      "public/fonts/InterDisplay-Bold.otf",
+      "public/fonts/InterDisplay-SemiBold.otf",
+      "public/fonts/Inter-Regular.otf",
+      "public/fonts/Inter-Medium.otf",
+      "public/fonts/Inter-SemiBold.otf",
+      "public/fonts/DejaVuSansMono.ttf",
+      "public/fonts/DejaVuSansMono-Bold.ttf"
+    ],
+    "audio": [],
+    "externalServices": []
+  },
+  "files": {
+    "reel": "output/reels/deen-038-before-you-sleep-tonight.mp4",
+    "cover": "output/covers/deen-038-before-you-sleep-tonight.png",
+    "caption": "output/captions/deen-038-before-you-sleep-tonight.txt",
+    "storyboard": "output/storyboards/deen-038-before-you-sleep-tonight.md",
+    "subtitles": "output/storyboards/deen-038-before-you-sleep-tonight.srt"
+  },
+  "qa": {
+    "status": "automated-passed",
+    "ranAt": "2026-11-29T07:33:00.801Z",
+    "errors": 0,
+    "warnings": 0,
+    "report": "output/qa/deen-038-before-you-sleep-tonight/report.md",
+    "manualChecks": {
+      "status": "pending",
+      "items": [
+        "Open every source link (quran.com / sunnah.com) and confirm the quote, reference and translation match what is on screen.",
+        "Read our own words (hook, reflection, caption) once more: nothing is attributed to Allah or the Prophet ﷺ that is not in the quoted source, and nothing reads as a ruling.",
+        "Watch the full MP4 at normal speed on a phone (pacing, readability, transitions) and listen to the recitation: it starts cleanly and is never cut.",
+        "Read the caption once more in Instagram's composer before posting."
+      ]
+    }
+  },
+  "approval": {
+    "status": "pending",
+    "approvedBy": null,
+    "approvedAt": null
+  },
+  "suggestedPublicationDate": "",
+  "publishNotes": "Evergreen.",
+  "repurposing": {
+    "carousel": [],
+    "followUpReel": "",
+    "linkedin": ""
+  },
+  "metricsToCapture": [
+    "reach",
+    "non_follower_reach",
+    "plays",
+    "avg_watch_time_sec",
+    "avg_watch_time_pct_of_duration",
+    "skip_rate (if shown)",
+    "shares",
+    "saves",
+    "comments_meaningful (manually counted)",
+    "profile_visits",
+    "follows",
+    "production_time_min"
+  ],
+  "performance": null
+}
