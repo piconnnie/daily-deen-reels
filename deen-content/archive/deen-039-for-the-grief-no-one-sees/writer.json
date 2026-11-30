@@ -1,0 +1,17 @@
+{
+  "date": "2026-11-30",
+  "writer": "queue",
+  "plan": {
+    "from": "draft",
+    "backlogId": null,
+    "pillar": "B",
+    "pillarName": "B: Heart-Softening Reminders",
+    "format": "heart-reminder",
+    "research": false
+  },
+  "reelId": "deen-039-for-the-grief-no-one-sees",
+  "rounds": [],
+  "finalCritic": null,
+  "needsAttention": false,
+  "estimatedCostUsd": 0
+}
