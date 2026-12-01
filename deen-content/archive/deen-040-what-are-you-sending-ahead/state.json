@@ -37,9 +37,10 @@
   "needsAttention": false,
   "attentionReasons": [],
   "approval": {
-    "status": "pending",
-    "approvedBy": null,
-    "approvedAt": null
+    "status": "approved",
+    "approvedBy": "app/github-actions",
+    "approvedAt": "2026-12-01T16:11:04Z",
+    "pr": 41
   },
   "publish": {
     "status": "pending",
