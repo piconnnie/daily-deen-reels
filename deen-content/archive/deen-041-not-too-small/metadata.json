@@ -1,0 +1,199 @@
+{
+  "contentId": "deen-041-not-too-small",
+  "version": 1,
+  "generatedAt": "2026-12-01T21:44:30.348Z",
+  "pillar": "C: Daily Deen & Practical Islam",
+  "format": "before-you-scroll",
+  "objective": "reach",
+  "targetAudience": "Muslims who want a short, trustworthy daily reminder they can act on",
+  "topic": "Sahih Muslim 2626: no good deed is too small",
+  "coreInsight": "In Sahih Muslim 2626 the Prophet ﷺ tells us not to consider any good thing insignificant, even meeting your brother with a cheerful face.",
+  "hookVariants": [
+    {
+      "text": "Think a smile is too small?",
+      "angle": "Challenge",
+      "scores": {
+        "specificity": 4,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 5
+      },
+      "total": 23
+    },
+    {
+      "text": "The easiest good deed today",
+      "angle": "Curiosity",
+      "scores": {
+        "specificity": 4,
+        "relevance": 4,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 5
+      },
+      "total": 22
+    },
+    {
+      "text": "No deed is too small",
+      "angle": "Statement",
+      "scores": {
+        "specificity": 3,
+        "relevance": 4,
+        "curiosity": 3,
+        "credibility": 5,
+        "comprehension": 5
+      },
+      "total": 20
+    }
+  ],
+  "selectedHook": "Think a smile is too small?",
+  "selectionRationale": "Most relevant and clearest at a glance; the teaching pays it off.",
+  "script": [
+    {
+      "scene": "hook",
+      "onScreen": "Think a smile is too small? / Read this first.",
+      "voiceover": null
+    },
+    {
+      "scene": "hadith",
+      "onScreen": "muslim:2626 (pulled from the verified dataset)",
+      "voiceover": null
+    },
+    {
+      "scene": "takeaway",
+      "onScreen": "Greet the next person you see with a smile. / Send this to a friend who smiles",
+      "voiceover": null
+    }
+  ],
+  "sceneTimings": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "startFrame": 0,
+      "endFrame": 90,
+      "startSec": 0,
+      "endSec": 3
+    },
+    {
+      "id": "hadith",
+      "type": "source",
+      "startFrame": 90,
+      "endFrame": 450,
+      "startSec": 3,
+      "endSec": 15
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "startFrame": 450,
+      "endFrame": 626,
+      "startSec": 15,
+      "endSec": 20.87
+    }
+  ],
+  "caption": "Before the next video: one small good deed.\n\nSahih Muslim 2626: don't consider any good thing insignificant, even meeting your brother with a cheerful face.\n\nGreet the next person you see, at home, at work or online, with warmth.\n\nSend this to someone who brightens your day.\n\n📖 Sources\n• Sahih Muslim 2626 (Sahih, tr. Abdul Hamid Siddiqui) — sunnah.com/muslim:2626\n• Recitation: Qur'an 17:53 — Mishary Rashid Alafasy (EveryAyah.com) — quran.com/17/53\n\n#IslamicReminder #Hadith #BeforeYouScroll #GoodDeeds",
+  "hashtags": [
+    "#IslamicReminder",
+    "#Hadith",
+    "#BeforeYouScroll",
+    "#GoodDeeds"
+  ],
+  "primaryCta": {
+    "type": "share",
+    "text": "Send this to a friend who smiles"
+  },
+  "coverHeadline": "Not too small",
+  "sources": [
+    {
+      "ref": "muslim:2626",
+      "citation": "Sahih Muslim 2626",
+      "url": "https://sunnah.com/muslim:2626",
+      "translation": "Abdul Hamid Siddiqui",
+      "grade": "Sahih",
+      "english": "Abu Dharr reported: Allah's Apostle (ﷺ) said to me: Don't consider anything insignificant out of good things even if it is that you meet your brother with a cheerful countenance"
+    }
+  ],
+  "sourcesNote": "Quotes pulled verbatim from the pinned datasets in sources/sources.json; everything else is our own reflection.",
+  "claims": [
+    {
+      "text": "What muslim:2626 says, quoted verbatim.",
+      "kind": "source",
+      "ref": "muslim:2626"
+    },
+    {
+      "text": "Greeting the next person with a smile is our suggestion.",
+      "kind": "reflection"
+    }
+  ],
+  "estimatedDurationSec": 20.87,
+  "dimensions": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "dependencies": {
+    "fonts": [
+      "public/fonts/InterDisplay-Bold.otf",
+      "public/fonts/InterDisplay-SemiBold.otf",
+      "public/fonts/Inter-Regular.otf",
+      "public/fonts/Inter-Medium.otf",
+      "public/fonts/Inter-SemiBold.otf",
+      "public/fonts/DejaVuSansMono.ttf",
+      "public/fonts/DejaVuSansMono-Bold.ttf"
+    ],
+    "audio": [
+      "public/audio/deen-041-not-too-small-bed.wav"
+    ],
+    "externalServices": []
+  },
+  "files": {
+    "reel": "output/reels/deen-041-not-too-small.mp4",
+    "cover": "output/covers/deen-041-not-too-small.png",
+    "caption": "output/captions/deen-041-not-too-small.txt",
+    "storyboard": "output/storyboards/deen-041-not-too-small.md",
+    "subtitles": "output/storyboards/deen-041-not-too-small.srt"
+  },
+  "qa": {
+    "status": "automated-passed",
+    "ranAt": "2026-12-01T21:44:35.561Z",
+    "errors": 0,
+    "warnings": 0,
+    "report": "output/qa/deen-041-not-too-small/report.md",
+    "manualChecks": {
+      "status": "pending",
+      "items": [
+        "Open every source link (quran.com / sunnah.com) and confirm the quote, reference and translation match what is on screen.",
+        "Read our own words (hook, reflection, caption) once more: nothing is attributed to Allah or the Prophet ﷺ that is not in the quoted source, and nothing reads as a ruling.",
+        "Watch the full MP4 at normal speed on a phone (pacing, readability, transitions) and listen to the recitation: it starts cleanly and is never cut.",
+        "Read the caption once more in Instagram's composer before posting."
+      ]
+    }
+  },
+  "approval": {
+    "status": "pending",
+    "approvedBy": null,
+    "approvedAt": null
+  },
+  "suggestedPublicationDate": "",
+  "publishNotes": "Evergreen.",
+  "repurposing": {
+    "carousel": [],
+    "followUpReel": "",
+    "linkedin": ""
+  },
+  "metricsToCapture": [
+    "reach",
+    "non_follower_reach",
+    "plays",
+    "avg_watch_time_sec",
+    "avg_watch_time_pct_of_duration",
+    "skip_rate (if shown)",
+    "shares",
+    "saves",
+    "comments_meaningful (manually counted)",
+    "profile_visits",
+    "follows",
+    "production_time_min"
+  ],
+  "performance": null
+}
