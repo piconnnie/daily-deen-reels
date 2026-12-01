@@ -1,0 +1,52 @@
+{
+  "id": "deen-040-what-are-you-sending-ahead",
+  "createdAt": "2026-12-01T16:10:21.997Z",
+  "kind": "carousel",
+  "release": {
+    "tag": "reel-deen-040-what-are-you-sending-ahead",
+    "cover": "deen-040-what-are-you-sending-ahead.jpg",
+    "contactSheet": "deen-040-what-are-you-sending-ahead-contact-sheet.png",
+    "slides": [
+      "deen-040-what-are-you-sending-ahead-slide-01.jpg",
+      "deen-040-what-are-you-sending-ahead-slide-02.jpg",
+      "deen-040-what-are-you-sending-ahead-slide-03.jpg",
+      "deen-040-what-are-you-sending-ahead-slide-04.jpg",
+      "deen-040-what-are-you-sending-ahead-slide-05.jpg",
+      "deen-040-what-are-you-sending-ahead-slide-06.jpg"
+    ]
+  },
+  "sha256": {
+    "cover": "260ecf29c9d61c99bd81dba3436269042ed12a0373d30390519c4db3a048f672",
+    "slides": [
+      "260ecf29c9d61c99bd81dba3436269042ed12a0373d30390519c4db3a048f672",
+      "058bff22abc108d0925ee4226a7d3f665f0f79c6d5ba387132651dec0d2aebd2",
+      "2443ae5f37b7bd69ba4417afbbda51a3ce523c581675aad509106f22d738c5a8",
+      "b355c983dffc8712329a19d0d7850d3e6378726b5e5862b976214fabaa652e4d",
+      "8caf44e487eaf3d32e16574ee898495cb0f3027baf94112707e6679a76016545",
+      "30cc92a59577a531df97d6cbb887d7158ae875d672faf96ba4293cfbed2508b4"
+    ]
+  },
+  "durationSec": null,
+  "qa": {
+    "status": "automated-passed",
+    "errors": 0,
+    "warnings": 0,
+    "checks": 30
+  },
+  "critic": null,
+  "needsAttention": false,
+  "attentionReasons": [],
+  "approval": {
+    "status": "pending",
+    "approvedBy": null,
+    "approvedAt": null
+  },
+  "publish": {
+    "status": "pending",
+    "mediaId": null,
+    "permalink": null,
+    "publishedAt": null,
+    "attempts": 0,
+    "lastError": null
+  }
+}
