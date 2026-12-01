@@ -228,6 +228,78 @@
       "sources": [
         "quran:3:139"
       ]
+    },
+    {
+      "id": "t020",
+      "pillar": "A",
+      "format": "ayah-lesson",
+      "status": "open",
+      "topic": "A heart free of resentment",
+      "angle": "A du'a to let go of grudges toward other believers",
+      "research": false,
+      "sources": [
+        "quran:59:10"
+      ]
+    },
+    {
+      "id": "t021",
+      "pillar": "D",
+      "format": "dua",
+      "status": "open",
+      "topic": "The du'a of Adam after a mistake",
+      "angle": "Owning a mistake and asking for forgiveness",
+      "research": false,
+      "sources": [
+        "quran:7:23"
+      ]
+    },
+    {
+      "id": "t022",
+      "pillar": "A",
+      "format": "hadith-practice",
+      "status": "open",
+      "topic": "Believers are like one body",
+      "angle": "Feeling for others' pain and checking in on them",
+      "research": false,
+      "sources": [
+        "muslim:2586a"
+      ]
+    },
+    {
+      "id": "t023",
+      "pillar": "D",
+      "format": "dua",
+      "status": "open",
+      "topic": "A du'a to be steady in prayer",
+      "angle": "Asking for help with salah for ourselves and our children",
+      "research": false,
+      "sources": [
+        "quran:14:40"
+      ]
+    },
+    {
+      "id": "t024",
+      "pillar": "C",
+      "format": "habit-checklist",
+      "status": "open",
+      "topic": "Alhamdulillah fills the scale",
+      "angle": "Small words of dhikr through the day",
+      "research": false,
+      "sources": [
+        "muslim:223"
+      ]
+    },
+    {
+      "id": "t025",
+      "pillar": "B",
+      "format": "ayah-lesson",
+      "status": "open",
+      "topic": "Be patient over what befalls you",
+      "angle": "Luqman's advice: prayer, good, and patience together",
+      "research": false,
+      "sources": [
+        "quran:31:17"
+      ]
     }
   ]
 }

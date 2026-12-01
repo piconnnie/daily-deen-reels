@@ -1,0 +1,179 @@
+{
+  "kind": "reel",
+  "brief": {
+    "topic": "Sahih al-Bukhari 6065: do not envy one another",
+    "audience": "Muslims who want a short, trustworthy daily reminder they can act on",
+    "pillar": "E: Islam in Everyday Life",
+    "series": "before-you-scroll",
+    "objective": "reach",
+    "format": "before-you-scroll",
+    "targetDurationSec": 20,
+    "technicalDepth": "beginner",
+    "voiceover": false,
+    "research": "not-required",
+    "constraints": []
+  },
+  "coreInsight": "Sahih al-Bukhari 6065 warns against hating, envying and deserting one another, so before comparing ourselves with others we can pray for their good and ask Allah for ours.",
+  "hooks": [
+    {
+      "text": "Before you compare your life to theirs…",
+      "angle": "Timely",
+      "scores": {
+        "specificity": 5,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 5
+      },
+      "notes": "Meets the scroll moment exactly."
+    },
+    {
+      "text": "Their highlight reel isn't your race",
+      "angle": "Reframe",
+      "scores": {
+        "specificity": 4,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 4,
+        "comprehension": 4
+      },
+      "notes": "Catchy but preachy."
+    },
+    {
+      "text": "Envy starts with a scroll",
+      "angle": "Curiosity",
+      "scores": {
+        "specificity": 3,
+        "relevance": 4,
+        "curiosity": 4,
+        "credibility": 4,
+        "comprehension": 4
+      },
+      "notes": "Less kind."
+    }
+  ],
+  "selectedHook": 0,
+  "selectionRationale": "Most relevant and clearest at a glance; the teaching pays it off.",
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "durationInFrames": 90,
+      "purpose": "Make the viewer pause.",
+      "onScreen": "Before you compare your life… / Read this first.",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "kicker": "DAILY REMINDER",
+      "lines": [
+        {
+          "text": "Before you"
+        },
+        {
+          "text": "compare"
+        },
+        {
+          "text": "your life…",
+          "highlight": true
+        }
+      ],
+      "sub": "Read this first."
+    },
+    {
+      "id": "hadith",
+      "type": "source",
+      "durationInFrames": 300,
+      "purpose": "Teaching: the source, verbatim, with its reference.",
+      "onScreen": "bukhari:6065 (pulled from the verified dataset)",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "kicker": "THE PROPHET ﷺ SAID",
+      "ref": "bukhari:6065",
+      "excerpt": "Do not hate one another, and do not be jealous of one another, and do not desert each other, and O, Allah's worshipers! Be brothers"
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "durationInFrames": 150,
+      "purpose": "One action + a gentle CTA.",
+      "onScreen": "Pray for their good. Ask Allah for yours. / Share with someone who needs a pause",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "lines": [
+        {
+          "text": "Pray for their"
+        },
+        {
+          "text": "good. Ask Allah"
+        },
+        {
+          "text": "for yours.",
+          "highlight": true
+        }
+      ],
+      "cta": "Share with someone who needs a pause",
+      "ctaAt": 40,
+      "endCardAt": 70
+    }
+  ],
+  "cover": {
+    "kicker": "BEFORE YOU SCROLL",
+    "headline": [
+      {
+        "text": "Before you"
+      },
+      {
+        "text": "compare",
+        "highlight": true
+      }
+    ]
+  },
+  "caption": {
+    "opening": "Before you compare your life to theirs, read this.",
+    "body": [
+      "Sahih al-Bukhari 6065 is about envy, hatred and turning away from each other, and ends with a call to be brothers.",
+      "Next time a post stings: make du'a for their good, and ask Allah for yours."
+    ],
+    "cta": "Share with someone who needs a pause.",
+    "hashtags": [
+      "#IslamicReminder",
+      "#Hadith",
+      "#BeforeYouScroll",
+      "#Akhlaq"
+    ]
+  },
+  "primaryCta": {
+    "type": "share",
+    "text": "Share with someone who needs a pause"
+  },
+  "claims": [
+    {
+      "text": "What bukhari:6065 says, quoted verbatim.",
+      "kind": "source",
+      "ref": "bukhari:6065"
+    },
+    {
+      "text": "Making du'a for the person instead of comparing is our suggestion.",
+      "kind": "reflection"
+    }
+  ],
+  "publish": {
+    "suggestedDate": "",
+    "notes": "Evergreen."
+  },
+  "repurposing": {
+    "carousel": [],
+    "followUpReel": "",
+    "linkedin": ""
+  },
+  "recitation": {
+    "ref": "quran:4:32"
+  }
+}

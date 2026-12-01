@@ -1,0 +1,205 @@
+{
+  "kind": "reel",
+  "brief": {
+    "topic": "Sahih al-Bukhari 7405: draw near by a span",
+    "audience": "Muslims who want a short, trustworthy daily reminder they can act on",
+    "pillar": "A: Qur'an & Hadith",
+    "series": "heart-reminder",
+    "objective": "shares",
+    "format": "heart-reminder",
+    "targetDurationSec": 25,
+    "technicalDepth": "beginner",
+    "voiceover": false,
+    "research": "not-required",
+    "constraints": []
+  },
+  "coreInsight": "In the hadith qudsi in Sahih al-Bukhari 7405, whoever comes nearer to Allah by a span is met with more, and whoever comes walking is met running: a small step back is worth taking.",
+  "hooks": [
+    {
+      "text": "Feel too far to come back?",
+      "angle": "Personal recognition",
+      "scores": {
+        "specificity": 5,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 5
+      },
+      "notes": "Gentle; names the feeling without guilt."
+    },
+    {
+      "text": "Your small step is not small",
+      "angle": "Reframe",
+      "scores": {
+        "specificity": 4,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 4,
+        "comprehension": 5
+      },
+      "notes": "Good, but abstract before the hadith."
+    },
+    {
+      "text": "Walking back to Allah",
+      "angle": "Image",
+      "scores": {
+        "specificity": 3,
+        "relevance": 4,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 4
+      },
+      "notes": "Less personal."
+    }
+  ],
+  "selectedHook": 0,
+  "selectionRationale": "Most relevant and clearest at a glance; the teaching pays it off.",
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "durationInFrames": 90,
+      "purpose": "Make the viewer pause.",
+      "onScreen": "Feel too far to come back? / Read this slowly.",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "kicker": "DAILY REMINDER",
+      "lines": [
+        {
+          "text": "Feel too"
+        },
+        {
+          "text": "far to come"
+        },
+        {
+          "text": "back?",
+          "highlight": true
+        }
+      ],
+      "sub": "Read this slowly."
+    },
+    {
+      "id": "hadith",
+      "type": "source",
+      "durationInFrames": 405,
+      "purpose": "Teaching: the source, verbatim, with its reference.",
+      "onScreen": "bukhari:7405 (pulled from the verified dataset)",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "kicker": "HADITH QUDSI · BUKHARI 7405",
+      "ref": "bukhari:7405",
+      "excerpt": "if he comes one span nearer to Me, I go one cubit nearer to him; and if he comes one cubit nearer to Me, I go a distance of two outstretched arms nearer to him; and if he comes to Me walking, I go to him running"
+    },
+    {
+      "id": "reflection",
+      "type": "reflection",
+      "durationInFrames": 255,
+      "purpose": "Reflection: our words, clearly labelled.",
+      "onScreen": "REFLECTION / Start with a span. / You don't have to arrive all at once. One sincere du'a, two rak'ahs, one page of Qur'an. Take the small step today.",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "kicker": "REFLECTION",
+      "headline": [
+        {
+          "text": "Start with"
+        },
+        {
+          "text": "a span.",
+          "highlight": true
+        }
+      ],
+      "body": [
+        "You don't have to arrive all at once.",
+        "One sincere du'a, two rak'ahs, one page of Qur'an. Take the small step today."
+      ]
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "durationInFrames": 150,
+      "purpose": "One action + a gentle CTA.",
+      "onScreen": "Take one small step back today. / Share it with someone who needs it",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "lines": [
+        {
+          "text": "Take one"
+        },
+        {
+          "text": "small step"
+        },
+        {
+          "text": "back today.",
+          "highlight": true
+        }
+      ],
+      "cta": "Share it with someone who needs it",
+      "ctaAt": 40,
+      "endCardAt": 70
+    }
+  ],
+  "cover": {
+    "kicker": "A REMINDER YOUR HEART NEEDS",
+    "headline": [
+      {
+        "text": "Too far to"
+      },
+      {
+        "text": "come back?",
+        "highlight": true
+      }
+    ]
+  },
+  "caption": {
+    "opening": "For anyone who feels too far to come back.",
+    "body": [
+      "In this hadith qudsi (Sahih al-Bukhari 7405), a span towards Allah is met with a cubit, and walking is met with running.",
+      "Start small today: one sincere du'a, two rak'ahs, or one page of Qur'an."
+    ],
+    "cta": "Share it with someone who needs it.",
+    "hashtags": [
+      "#IslamicReminder",
+      "#Hadith",
+      "#Tawbah",
+      "#HeartReminder"
+    ]
+  },
+  "primaryCta": {
+    "type": "share",
+    "text": "Share it with someone who needs it"
+  },
+  "claims": [
+    {
+      "text": "What bukhari:7405 says, quoted verbatim.",
+      "kind": "source",
+      "ref": "bukhari:7405"
+    },
+    {
+      "text": "The small first steps (a du'a, two rak'ahs, a page of Qur'an) are our suggestions.",
+      "kind": "reflection"
+    }
+  ],
+  "publish": {
+    "suggestedDate": "",
+    "notes": "Evergreen."
+  },
+  "repurposing": {
+    "carousel": [],
+    "followUpReel": "",
+    "linkedin": ""
+  },
+  "recitation": {
+    "ref": "quran:50:16"
+  }
+}

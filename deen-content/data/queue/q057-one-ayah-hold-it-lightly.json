@@ -1,0 +1,247 @@
+{
+  "kind": "carousel",
+  "brief": {
+    "topic": "Al-Hadid 57:23: not despairing over what is missed, not boasting over what is given",
+    "audience": "Muslims who want a short, trustworthy daily reminder they can act on",
+    "pillar": "A: Qur'an & Hadith",
+    "series": "one-ayah-one-lesson",
+    "objective": "saves",
+    "format": "ayah-lesson",
+    "targetDurationSec": 0,
+    "technicalDepth": "beginner",
+    "voiceover": false,
+    "research": "not-required",
+    "constraints": []
+  },
+  "coreInsight": "Al-Hadid 57:22–23: what happens is already known to Allah, so that we do not despair over what we missed or become proud over what we were given.",
+  "hooks": [
+    {
+      "text": "Lost something you really wanted?",
+      "angle": "Personal recognition",
+      "scores": {
+        "specificity": 5,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 5
+      },
+      "notes": "Meets a real moment; the ayah answers it."
+    },
+    {
+      "text": "How to hold what you have",
+      "angle": "Curiosity",
+      "scores": {
+        "specificity": 3,
+        "relevance": 4,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 4
+      },
+      "notes": "Softer; less specific."
+    },
+    {
+      "text": "Not too sad. Not too proud.",
+      "angle": "Reframe",
+      "scores": {
+        "specificity": 4,
+        "relevance": 4,
+        "curiosity": 4,
+        "credibility": 4,
+        "comprehension": 5
+      },
+      "notes": "Good, but gives away the lesson."
+    }
+  ],
+  "selectedHook": 0,
+  "selectionRationale": "Most relevant and clearest at a glance; the teaching pays it off.",
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "durationInFrames": 90,
+      "purpose": "Make the viewer pause.",
+      "onScreen": "Lost something you wanted? / One ayah. One lesson.",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "kicker": "DAILY REMINDER",
+      "lines": [
+        {
+          "text": "Lost"
+        },
+        {
+          "text": "something you"
+        },
+        {
+          "text": "wanted?",
+          "highlight": true
+        }
+      ],
+      "sub": "One ayah. One lesson."
+    },
+    {
+      "id": "ayah",
+      "type": "source",
+      "durationInFrames": 150,
+      "purpose": "Teaching: the source, verbatim, with its reference.",
+      "onScreen": "quran:57:23 (pulled from the verified dataset)",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "kicker": "THE QUR'AN · AL-HADID 57:23",
+      "ref": "quran:57:23",
+      "showTransliteration": true
+    },
+    {
+      "id": "context",
+      "type": "source",
+      "durationInFrames": 150,
+      "purpose": "Teaching: the source, verbatim, with its reference.",
+      "onScreen": "quran:57:22 (pulled from the verified dataset)",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "kicker": "CONTEXT · THE AYAH BEFORE",
+      "ref": "quran:57:22"
+    },
+    {
+      "id": "reflection",
+      "type": "reflection",
+      "durationInFrames": 150,
+      "purpose": "Reflection: our words, clearly labelled.",
+      "onScreen": "REFLECTION / The lesson / The ayah before: what befalls us is already in a register with Allah. This ayah gives the reason: so we don't despair over what we missed, or boast of what we got. Both the loss and the gift are held lightly, in Allah's hands.",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "kicker": "REFLECTION",
+      "headline": [
+        {
+          "text": "The lesson",
+          "highlight": true
+        }
+      ],
+      "body": [
+        "The ayah before: what befalls us is already in a register with Allah. This ayah gives the reason: so we don't despair over what we missed, or boast of what we got.",
+        "Both the loss and the gift are held lightly, in Allah's hands."
+      ]
+    },
+    {
+      "id": "practice",
+      "type": "checklist",
+      "durationInFrames": 150,
+      "purpose": "Takeaway in practice (our suggestions).",
+      "onScreen": "LIVE IT TODAY / Name one thing you missed, and let it go to Allah · Name one thing you were given, and say alhamdulillah · Speak of your blessings without boasting",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "kicker": "LIVE IT TODAY",
+      "headline": [
+        {
+          "text": "Hold it"
+        },
+        {
+          "text": "lightly.",
+          "highlight": true
+        }
+      ],
+      "items": [
+        "Name one thing you missed, and let it go to Allah",
+        "Name one thing you were given, and say alhamdulillah",
+        "Speak of your blessings without boasting"
+      ],
+      "itemStart": 10,
+      "itemStagger": 10
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "durationInFrames": 150,
+      "purpose": "One action + a gentle CTA.",
+      "onScreen": "Not crushed. Not proud. Grateful. / Save this for the next disappointment",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "lines": [
+        {
+          "text": "Not crushed."
+        },
+        {
+          "text": "Not proud."
+        },
+        {
+          "text": "Grateful.",
+          "highlight": true
+        }
+      ],
+      "cta": "Save this for the next disappointment",
+      "ctaAt": 10,
+      "endCardAt": 20
+    }
+  ],
+  "cover": {
+    "kicker": "ONE AYAH. ONE LESSON.",
+    "headline": [
+      {
+        "text": "Lost something"
+      },
+      {
+        "text": "you wanted?",
+        "highlight": true
+      }
+    ]
+  },
+  "caption": {
+    "opening": "An ayah for the job you didn't get, and the one you did.",
+    "body": [
+      "Al-Hadid 57:23, with the ayah before it (57:22).",
+      "Swipe for the lesson and three small ways to hold loss and blessing lightly."
+    ],
+    "cta": "Save this for the next disappointment.",
+    "hashtags": [
+      "#IslamicReminder",
+      "#Quran",
+      "#OneAyahOneLesson",
+      "#Tawakkul"
+    ]
+  },
+  "primaryCta": {
+    "type": "save",
+    "text": "Save this for the next disappointment"
+  },
+  "claims": [
+    {
+      "text": "What quran:57:23 says, quoted verbatim.",
+      "kind": "source",
+      "ref": "quran:57:23"
+    },
+    {
+      "text": "What quran:57:22 says, quoted verbatim.",
+      "kind": "source",
+      "ref": "quran:57:22"
+    },
+    {
+      "text": "The lesson and the three suggestions are our reflection on the ayat.",
+      "kind": "reflection"
+    }
+  ],
+  "publish": {
+    "suggestedDate": "",
+    "notes": "Evergreen."
+  },
+  "repurposing": {
+    "carousel": [],
+    "followUpReel": "",
+    "linkedin": ""
+  }
+}

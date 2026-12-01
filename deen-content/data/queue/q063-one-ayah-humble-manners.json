@@ -1,0 +1,247 @@
+{
+  "kind": "carousel",
+  "brief": {
+    "topic": "Luqman 31:18–19: humility in how we look, walk and speak",
+    "audience": "Muslims who want a short, trustworthy daily reminder they can act on",
+    "pillar": "A: Qur'an & Hadith",
+    "series": "one-ayah-one-lesson",
+    "objective": "saves",
+    "format": "ayah-lesson",
+    "targetDurationSec": 0,
+    "technicalDepth": "beginner",
+    "voiceover": false,
+    "research": "not-required",
+    "constraints": []
+  },
+  "coreInsight": "Luqman 31:18–19 teaches humility in small things: not turning our cheek from people in contempt, not walking arrogantly, being moderate in pace and lowering our voice.",
+  "hooks": [
+    {
+      "text": "Humility shows in small things",
+      "angle": "Reframe",
+      "scores": {
+        "specificity": 4,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 5
+      },
+      "notes": "Clear and practical."
+    },
+    {
+      "text": "How do you walk into a room?",
+      "angle": "Question",
+      "scores": {
+        "specificity": 5,
+        "relevance": 4,
+        "curiosity": 5,
+        "credibility": 5,
+        "comprehension": 4
+      },
+      "notes": "Curious, but the ayah covers more than walking."
+    },
+    {
+      "text": "Advice from a father to his son",
+      "angle": "Story",
+      "scores": {
+        "specificity": 4,
+        "relevance": 4,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 4
+      },
+      "notes": "Warm; better in the caption."
+    }
+  ],
+  "selectedHook": 0,
+  "selectionRationale": "Most relevant and clearest at a glance; the teaching pays it off.",
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "durationInFrames": 90,
+      "purpose": "Make the viewer pause.",
+      "onScreen": "Humility shows in small things / One ayah. One lesson.",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "kicker": "DAILY REMINDER",
+      "lines": [
+        {
+          "text": "Humility"
+        },
+        {
+          "text": "shows in"
+        },
+        {
+          "text": "small things",
+          "highlight": true
+        }
+      ],
+      "sub": "One ayah. One lesson."
+    },
+    {
+      "id": "ayah",
+      "type": "source",
+      "durationInFrames": 150,
+      "purpose": "Teaching: the source, verbatim, with its reference.",
+      "onScreen": "quran:31:18 (pulled from the verified dataset)",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "kicker": "THE QUR'AN · LUQMAN 31:18",
+      "ref": "quran:31:18",
+      "showTransliteration": true
+    },
+    {
+      "id": "context",
+      "type": "source",
+      "durationInFrames": 150,
+      "purpose": "Teaching: the source, verbatim, with its reference.",
+      "onScreen": "quran:31:19 (pulled from the verified dataset)",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "kicker": "CONTEXT · THE AYAH AFTER",
+      "ref": "quran:31:19"
+    },
+    {
+      "id": "reflection",
+      "type": "reflection",
+      "durationInFrames": 150,
+      "purpose": "Reflection: our words, clearly labelled.",
+      "onScreen": "REFLECTION / The lesson / These ayat are part of Luqman's advice to his son. Humility isn't only a feeling inside. It shows in how we look at people, how we walk, and how loudly we speak.",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "kicker": "REFLECTION",
+      "headline": [
+        {
+          "text": "The lesson",
+          "highlight": true
+        }
+      ],
+      "body": [
+        "These ayat are part of Luqman's advice to his son.",
+        "Humility isn't only a feeling inside. It shows in how we look at people, how we walk, and how loudly we speak."
+      ]
+    },
+    {
+      "id": "practice",
+      "type": "checklist",
+      "durationInFrames": 150,
+      "purpose": "Takeaway in practice (our suggestions).",
+      "onScreen": "LIVE IT TODAY / Turn towards people when they speak to you · Walk in without making an entrance · Lower your voice, especially in a disagreement",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "kicker": "LIVE IT TODAY",
+      "headline": [
+        {
+          "text": "Three small"
+        },
+        {
+          "text": "signs.",
+          "highlight": true
+        }
+      ],
+      "items": [
+        "Turn towards people when they speak to you",
+        "Walk in without making an entrance",
+        "Lower your voice, especially in a disagreement"
+      ],
+      "itemStart": 10,
+      "itemStagger": 10
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "durationInFrames": 150,
+      "purpose": "One action + a gentle CTA.",
+      "onScreen": "Let your manners stay humble. / Save this as a daily reminder",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "lines": [
+        {
+          "text": "Let your"
+        },
+        {
+          "text": "manners stay"
+        },
+        {
+          "text": "humble.",
+          "highlight": true
+        }
+      ],
+      "cta": "Save this as a daily reminder",
+      "ctaAt": 10,
+      "endCardAt": 20
+    }
+  ],
+  "cover": {
+    "kicker": "ONE AYAH. ONE LESSON.",
+    "headline": [
+      {
+        "text": "Humility in"
+      },
+      {
+        "text": "small things",
+        "highlight": true
+      }
+    ]
+  },
+  "caption": {
+    "opening": "Humility shows in small things.",
+    "body": [
+      "Luqman 31:18, with the ayah after it (31:19): part of Luqman's advice to his son.",
+      "Swipe for the lesson and three small signs of humility to practise today."
+    ],
+    "cta": "Save this as a daily reminder.",
+    "hashtags": [
+      "#IslamicReminder",
+      "#Quran",
+      "#OneAyahOneLesson",
+      "#Humility"
+    ]
+  },
+  "primaryCta": {
+    "type": "save",
+    "text": "Save this as a daily reminder"
+  },
+  "claims": [
+    {
+      "text": "What quran:31:18 says, quoted verbatim.",
+      "kind": "source",
+      "ref": "quran:31:18"
+    },
+    {
+      "text": "What quran:31:19 says, quoted verbatim.",
+      "kind": "source",
+      "ref": "quran:31:19"
+    },
+    {
+      "text": "The lesson and the three practical signs are our reflection on the ayat.",
+      "kind": "reflection"
+    }
+  ],
+  "publish": {
+    "suggestedDate": "",
+    "notes": "Evergreen."
+  },
+  "repurposing": {
+    "carousel": [],
+    "followUpReel": "",
+    "linkedin": ""
+  }
+}

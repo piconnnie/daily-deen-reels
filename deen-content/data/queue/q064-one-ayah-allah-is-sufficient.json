@@ -1,0 +1,244 @@
+{
+  "kind": "carousel",
+  "brief": {
+    "topic": "Al 'Imran 3:173: Sufficient for us is Allah",
+    "audience": "Muslims who want a short, trustworthy daily reminder they can act on",
+    "pillar": "B: Heart-Softening Reminders",
+    "series": "one-ayah-one-lesson",
+    "objective": "saves",
+    "format": "ayah-lesson",
+    "targetDurationSec": 0,
+    "technicalDepth": "beginner",
+    "voiceover": false,
+    "research": "not-required",
+    "constraints": []
+  },
+  "coreInsight": "Al 'Imran 3:173: when the believers were told to fear the people gathered against them, it increased them in faith, and they said Allah is sufficient for them and the best Disposer of affairs.",
+  "hooks": [
+    {
+      "text": "When worry gets loud",
+      "angle": "Personal recognition",
+      "scores": {
+        "specificity": 4,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 5
+      },
+      "notes": "Meets an everyday feeling."
+    },
+    {
+      "text": "What to say when you're afraid",
+      "angle": "Practical",
+      "scores": {
+        "specificity": 5,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 5
+      },
+      "notes": "Clear, but promises a script."
+    },
+    {
+      "text": "Hasbunallah, in context",
+      "angle": "Curiosity",
+      "scores": {
+        "specificity": 3,
+        "relevance": 4,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 3
+      },
+      "notes": "Assumes Arabic knowledge."
+    }
+  ],
+  "selectedHook": 0,
+  "selectionRationale": "Most relevant and clearest at a glance; the teaching pays it off.",
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "durationInFrames": 90,
+      "purpose": "Make the viewer pause.",
+      "onScreen": "When worry gets loud / One ayah. One lesson.",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "kicker": "DAILY REMINDER",
+      "lines": [
+        {
+          "text": "When worry"
+        },
+        {
+          "text": "gets loud",
+          "highlight": true
+        }
+      ],
+      "sub": "One ayah. One lesson."
+    },
+    {
+      "id": "ayah",
+      "type": "source",
+      "durationInFrames": 150,
+      "purpose": "Teaching: the source, verbatim, with its reference.",
+      "onScreen": "quran:3:173 (pulled from the verified dataset)",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "kicker": "THE QUR'AN · AL 'IMRAN 3:173",
+      "ref": "quran:3:173",
+      "showTransliteration": true
+    },
+    {
+      "id": "context",
+      "type": "source",
+      "durationInFrames": 150,
+      "purpose": "Teaching: the source, verbatim, with its reference.",
+      "onScreen": "quran:3:174 (pulled from the verified dataset)",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "kicker": "CONTEXT · THE AYAH AFTER",
+      "ref": "quran:3:174"
+    },
+    {
+      "id": "reflection",
+      "type": "reflection",
+      "durationInFrames": 150,
+      "purpose": "Reflection: our words, clearly labelled.",
+      "onScreen": "REFLECTION / The lesson / In this ayah, frightening news increased the believers in faith, and their reply was trust: Allah is sufficient for us. Trust doesn't mean the worry was small. It means they handed it to Allah.",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "kicker": "REFLECTION",
+      "headline": [
+        {
+          "text": "The lesson",
+          "highlight": true
+        }
+      ],
+      "body": [
+        "In this ayah, frightening news increased the believers in faith, and their reply was trust: Allah is sufficient for us.",
+        "Trust doesn't mean the worry was small. It means they handed it to Allah."
+      ]
+    },
+    {
+      "id": "practice",
+      "type": "checklist",
+      "durationInFrames": 150,
+      "purpose": "Takeaway in practice (our suggestions).",
+      "onScreen": "LIVE IT TODAY / Name the worry honestly · Do the next thing you can do · Hand the rest to Allah: hasbunallahu wa ni'mal wakil",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "kicker": "LIVE IT TODAY",
+      "headline": [
+        {
+          "text": "When worry"
+        },
+        {
+          "text": "comes.",
+          "highlight": true
+        }
+      ],
+      "items": [
+        "Name the worry honestly",
+        "Do the next thing you can do",
+        "Hand the rest to Allah: hasbunallahu wa ni'mal wakil"
+      ],
+      "itemStart": 10,
+      "itemStagger": 10
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "durationInFrames": 150,
+      "purpose": "One action + a gentle CTA.",
+      "onScreen": "Do your part. Allah is sufficient. / Save this for an anxious day",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "lines": [
+        {
+          "text": "Do your part."
+        },
+        {
+          "text": "Allah is"
+        },
+        {
+          "text": "sufficient.",
+          "highlight": true
+        }
+      ],
+      "cta": "Save this for an anxious day",
+      "ctaAt": 10,
+      "endCardAt": 20
+    }
+  ],
+  "cover": {
+    "kicker": "ONE AYAH. ONE LESSON.",
+    "headline": [
+      {
+        "text": "When worry"
+      },
+      {
+        "text": "gets loud",
+        "highlight": true
+      }
+    ]
+  },
+  "caption": {
+    "opening": "For the days when worry gets loud.",
+    "body": [
+      "Al 'Imran 3:173, with the ayah after it (3:174).",
+      "Swipe for the lesson and three steps for an anxious moment."
+    ],
+    "cta": "Save this for an anxious day.",
+    "hashtags": [
+      "#IslamicReminder",
+      "#Quran",
+      "#OneAyahOneLesson",
+      "#Tawakkul"
+    ]
+  },
+  "primaryCta": {
+    "type": "save",
+    "text": "Save this for an anxious day"
+  },
+  "claims": [
+    {
+      "text": "What quran:3:173 says, quoted verbatim.",
+      "kind": "source",
+      "ref": "quran:3:173"
+    },
+    {
+      "text": "What quran:3:174 says, quoted verbatim.",
+      "kind": "source",
+      "ref": "quran:3:174"
+    },
+    {
+      "text": "The lesson and the three steps are our reflection on the ayat.",
+      "kind": "reflection"
+    }
+  ],
+  "publish": {
+    "suggestedDate": "",
+    "notes": "Evergreen."
+  },
+  "repurposing": {
+    "carousel": [],
+    "followUpReel": "",
+    "linkedin": ""
+  }
+}

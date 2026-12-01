@@ -1,0 +1,221 @@
+{
+  "kind": "carousel",
+  "brief": {
+    "topic": "Al-Kahf 18:10: the du'a of the youths of the cave",
+    "audience": "Muslims who want a short, trustworthy daily reminder they can act on",
+    "pillar": "D: Dua & Dhikr",
+    "series": "dua-of-the-day",
+    "objective": "saves",
+    "format": "dua-card",
+    "targetDurationSec": 0,
+    "technicalDepth": "beginner",
+    "voiceover": false,
+    "research": "not-required",
+    "constraints": []
+  },
+  "coreInsight": "Al-Kahf 18:10 is the du'a of the youths who took refuge in the cave: asking Allah for mercy and right guidance in their affair.",
+  "hooks": [
+    {
+      "text": "When you don't know which way to go",
+      "angle": "Personal recognition",
+      "scores": {
+        "specificity": 5,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 5
+      },
+      "notes": "A real moment the du'a fits."
+    },
+    {
+      "text": "A du'a for big decisions",
+      "angle": "Practical",
+      "scores": {
+        "specificity": 4,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 5
+      },
+      "notes": "Clear; less warm."
+    },
+    {
+      "text": "The du'a from the cave",
+      "angle": "Curiosity",
+      "scores": {
+        "specificity": 4,
+        "relevance": 4,
+        "curiosity": 5,
+        "credibility": 5,
+        "comprehension": 4
+      },
+      "notes": "Good for Al-Kahf readers; less clear to others."
+    }
+  ],
+  "selectedHook": 0,
+  "selectionRationale": "Most relevant and clearest at a glance; the teaching pays it off.",
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "durationInFrames": 90,
+      "purpose": "Make the viewer pause.",
+      "onScreen": "When you don't know which way to go / A du'a from Surah Al-Kahf.",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "kicker": "DAILY REMINDER",
+      "lines": [
+        {
+          "text": "When you"
+        },
+        {
+          "text": "don't know"
+        },
+        {
+          "text": "which way"
+        },
+        {
+          "text": "to go",
+          "highlight": true
+        }
+      ],
+      "sub": "A du'a from Surah Al-Kahf."
+    },
+    {
+      "id": "dua",
+      "type": "source",
+      "durationInFrames": 150,
+      "purpose": "Teaching: the source, verbatim, with its reference.",
+      "onScreen": "quran:18:10 (pulled from the verified dataset)",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "kicker": "THE QUR'AN · AL-KAHF 18:10",
+      "ref": "quran:18:10",
+      "showTransliteration": true
+    },
+    {
+      "id": "moments",
+      "type": "cards",
+      "durationInFrames": 180,
+      "purpose": "Our suggestions, clearly ours.",
+      "onScreen": "WHEN TO SAY IT / Before a big decision · When the way ahead is unclear · In sujud, in your own words",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "kicker": "WHEN TO SAY IT",
+      "headline": [
+        {
+          "text": "For every"
+        },
+        {
+          "text": "crossroads.",
+          "highlight": true
+        }
+      ],
+      "enter": "pop",
+      "popStart": 12,
+      "popStagger": 16,
+      "cards": [
+        {
+          "text": "Before a big decision",
+          "status": "pass",
+          "tag": "DECIDE"
+        },
+        {
+          "text": "When the way ahead is unclear",
+          "status": "pass",
+          "tag": "UNSURE"
+        },
+        {
+          "text": "In sujud, in your own words",
+          "status": "pass",
+          "tag": "SALAH"
+        }
+      ]
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "durationInFrames": 150,
+      "purpose": "One action + a gentle CTA.",
+      "onScreen": "Ask for mercy. Ask for guidance. / Save it for your next big decision",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "lines": [
+        {
+          "text": "Ask for mercy."
+        },
+        {
+          "text": "Ask for"
+        },
+        {
+          "text": "guidance.",
+          "highlight": true
+        }
+      ],
+      "cta": "Save it for your next big decision",
+      "ctaAt": 10,
+      "endCardAt": 20
+    }
+  ],
+  "cover": {
+    "kicker": "DUA OF THE DAY",
+    "headline": [
+      {
+        "text": "When you're"
+      },
+      {
+        "text": "unsure",
+        "highlight": true
+      }
+    ]
+  },
+  "caption": {
+    "opening": "A du'a for the moments you don't know which way to go.",
+    "body": [
+      "Al-Kahf 18:10: the youths who took refuge in the cave asked their Lord for mercy and right guidance in their affair.",
+      "Swipe for the Arabic, transliteration, meaning and moments to say it."
+    ],
+    "cta": "Save it for your next big decision.",
+    "hashtags": [
+      "#IslamicReminder",
+      "#Dua",
+      "#DuaOfTheDay",
+      "#SurahKahf"
+    ]
+  },
+  "primaryCta": {
+    "type": "save",
+    "text": "Save it for your next big decision"
+  },
+  "claims": [
+    {
+      "text": "What quran:18:10 says, quoted verbatim.",
+      "kind": "source",
+      "ref": "quran:18:10"
+    },
+    {
+      "text": "The moments to say it are our suggestions.",
+      "kind": "reflection"
+    }
+  ],
+  "publish": {
+    "suggestedDate": "",
+    "notes": "Evergreen."
+  },
+  "repurposing": {
+    "carousel": [],
+    "followUpReel": "",
+    "linkedin": ""
+  }
+}

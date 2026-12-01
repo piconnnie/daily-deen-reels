@@ -1,0 +1,215 @@
+{
+  "kind": "reel",
+  "brief": {
+    "topic": "Al-Furqan 25:74: a du'a for spouses and children",
+    "audience": "Muslims who want a short, trustworthy daily reminder they can act on",
+    "pillar": "D: Dua & Dhikr",
+    "series": "dua-of-the-day",
+    "objective": "saves",
+    "format": "dua",
+    "targetDurationSec": 25,
+    "technicalDepth": "beginner",
+    "voiceover": false,
+    "research": "not-required",
+    "constraints": []
+  },
+  "coreInsight": "Al-Furqan 25:74 is a du'a for our spouses and children to be a comfort to our eyes, and for us to be an example for the righteous.",
+  "hooks": [
+    {
+      "text": "A du'a for your family",
+      "angle": "Practical",
+      "scores": {
+        "specificity": 5,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 5
+      },
+      "notes": "Clear and save-worthy."
+    },
+    {
+      "text": "Pray for your home like this",
+      "angle": "Invitation",
+      "scores": {
+        "specificity": 4,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 4
+      },
+      "notes": "Good; slightly less clear."
+    },
+    {
+      "text": "Comfort for your eyes",
+      "angle": "Curiosity",
+      "scores": {
+        "specificity": 3,
+        "relevance": 4,
+        "curiosity": 5,
+        "credibility": 5,
+        "comprehension": 3
+      },
+      "notes": "Intriguing but unclear without the du'a."
+    }
+  ],
+  "selectedHook": 0,
+  "selectionRationale": "Most relevant and clearest at a glance; the teaching pays it off.",
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "durationInFrames": 90,
+      "purpose": "Make the viewer pause.",
+      "onScreen": "A du'a for your family / Learn it from the Qur'an.",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "kicker": "DAILY REMINDER",
+      "lines": [
+        {
+          "text": "A du'a for"
+        },
+        {
+          "text": "your family",
+          "highlight": true
+        }
+      ],
+      "sub": "Learn it from the Qur'an."
+    },
+    {
+      "id": "dua",
+      "type": "source",
+      "durationInFrames": 390,
+      "purpose": "Teaching: the source, verbatim, with its reference.",
+      "onScreen": "quran:25:74 (pulled from the verified dataset)",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "kicker": "THE QUR'AN · AL-FURQAN 25:74",
+      "ref": "quran:25:74",
+      "showTransliteration": true
+    },
+    {
+      "id": "moments",
+      "type": "cards",
+      "durationInFrames": 180,
+      "purpose": "Our suggestions, clearly ours.",
+      "onScreen": "WHEN TO SAY IT / For your spouse and children · For the family you hope for · After salah, in your own words",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "kicker": "WHEN TO SAY IT",
+      "headline": [
+        {
+          "text": "Keep it"
+        },
+        {
+          "text": "close.",
+          "highlight": true
+        }
+      ],
+      "enter": "pop",
+      "popStart": 12,
+      "popStagger": 16,
+      "cards": [
+        {
+          "text": "For your spouse and children",
+          "status": "pass",
+          "tag": "FAMILY"
+        },
+        {
+          "text": "For the family you hope for",
+          "status": "pass",
+          "tag": "HOPE"
+        },
+        {
+          "text": "After salah, in your own words",
+          "status": "pass",
+          "tag": "SALAH"
+        }
+      ]
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "durationInFrames": 150,
+      "purpose": "One action + a gentle CTA.",
+      "onScreen": "Pray for your home by name. / Save this du'a for your family",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "lines": [
+        {
+          "text": "Pray for"
+        },
+        {
+          "text": "your home"
+        },
+        {
+          "text": "by name.",
+          "highlight": true
+        }
+      ],
+      "cta": "Save this du'a for your family",
+      "ctaAt": 40,
+      "endCardAt": 70
+    }
+  ],
+  "cover": {
+    "kicker": "DUA OF THE DAY",
+    "headline": [
+      {
+        "text": "A du'a for"
+      },
+      {
+        "text": "your family",
+        "highlight": true
+      }
+    ]
+  },
+  "caption": {
+    "opening": "A du'a for your family, from the Qur'an.",
+    "body": [
+      "Al-Furqan 25:74 describes the servants of the Most Merciful asking for their spouses and children to be a comfort to their eyes.",
+      "Say it after salah tonight, and mention your family by name."
+    ],
+    "cta": "Save this du'a for your family.",
+    "hashtags": [
+      "#IslamicReminder",
+      "#Dua",
+      "#DuaOfTheDay",
+      "#MuslimFamily"
+    ]
+  },
+  "primaryCta": {
+    "type": "save",
+    "text": "Save this du'a for your family"
+  },
+  "claims": [
+    {
+      "text": "What quran:25:74 says, quoted verbatim.",
+      "kind": "source",
+      "ref": "quran:25:74"
+    },
+    {
+      "text": "The moments to say it are our suggestions.",
+      "kind": "reflection"
+    }
+  ],
+  "publish": {
+    "suggestedDate": "",
+    "notes": "Evergreen."
+  },
+  "repurposing": {
+    "carousel": [],
+    "followUpReel": "",
+    "linkedin": ""
+  }
+}

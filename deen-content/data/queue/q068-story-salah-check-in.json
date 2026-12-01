@@ -1,0 +1,133 @@
+{
+  "kind": "story",
+  "brief": {
+    "topic": "A salah check-in for today",
+    "audience": "Muslims who want a short, trustworthy daily reminder they can act on",
+    "pillar": "C: Daily Deen & Practical Islam",
+    "series": null,
+    "objective": "replies",
+    "format": "story-check-in",
+    "targetDurationSec": 0,
+    "technicalDepth": "beginner",
+    "voiceover": false,
+    "research": "not-required",
+    "constraints": []
+  },
+  "coreInsight": "A short check-in on today's salah: one small way to make each prayer a little better.",
+  "hooks": [
+    {
+      "text": "Today's salah check-in",
+      "angle": "Name",
+      "scores": {
+        "specificity": 4,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 5
+      },
+      "notes": "Clear and practical."
+    },
+    {
+      "text": "How were your prayers today?",
+      "angle": "Question",
+      "scores": {
+        "specificity": 3,
+        "relevance": 5,
+        "curiosity": 3,
+        "credibility": 5,
+        "comprehension": 5
+      },
+      "notes": "Could feel like pressure."
+    },
+    {
+      "text": "One better prayer",
+      "angle": "Invitation",
+      "scores": {
+        "specificity": 3,
+        "relevance": 4,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 4
+      },
+      "notes": "Good as a goal, vague as a hook."
+    }
+  ],
+  "selectedHook": 0,
+  "selectionRationale": "Most relevant and gentle; invites a check-in without guilt.",
+  "scenes": [
+    {
+      "id": "check",
+      "type": "checklist",
+      "durationInFrames": 150,
+      "purpose": "The check-in.",
+      "onScreen": "SALAH CHECK-IN / Did I pray one prayer a little slower? · Did I make a du'a of my own in sujud? · Did I say the dhikr after salah? · Which prayer do I want to improve tomorrow?",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "kicker": "SALAH CHECK-IN",
+      "headline": [
+        {
+          "text": "One better"
+        },
+        {
+          "text": "prayer today.",
+          "highlight": true
+        }
+      ],
+      "items": [
+        "Did I pray one prayer a little slower?",
+        "Did I make a du'a of my own in sujud?",
+        "Did I say the dhikr after salah?",
+        "Which prayer do I want to improve tomorrow?"
+      ],
+      "itemStart": 10,
+      "itemStagger": 10
+    }
+  ],
+  "cover": {
+    "kicker": "SALAH CHECK-IN",
+    "headline": [
+      {
+        "text": "One better"
+      },
+      {
+        "text": "prayer",
+        "highlight": true
+      }
+    ]
+  },
+  "caption": {
+    "opening": "A gentle salah check-in for today.",
+    "body": [
+      "Slower · sujud · dhikr · tomorrow."
+    ],
+    "cta": "Reply with the prayer you'll work on.",
+    "hashtags": [
+      "#IslamicReminder",
+      "#Salah",
+      "#DailyDeen"
+    ]
+  },
+  "primaryCta": {
+    "type": "question",
+    "text": "Reply: which prayer will you work on?"
+  },
+  "claims": [
+    {
+      "text": "The check-in questions are our own prompts.",
+      "kind": "reflection"
+    }
+  ],
+  "publish": {
+    "suggestedDate": "",
+    "notes": "Evergreen."
+  },
+  "repurposing": {
+    "carousel": [],
+    "followUpReel": "",
+    "linkedin": ""
+  },
+  "replyPrompt": "Reply: which prayer will you work on?"
+}

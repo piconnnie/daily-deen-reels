@@ -1,0 +1,229 @@
+{
+  "kind": "carousel",
+  "brief": {
+    "topic": "Al-Jumu'ah 62:11: what is with Allah is better than diversion and trade",
+    "audience": "Muslims who want a short, trustworthy daily reminder they can act on",
+    "pillar": "F: Islamic Calendar & Occasions",
+    "series": "daily-check-in",
+    "objective": "saves",
+    "format": "check-in",
+    "targetDurationSec": 0,
+    "technicalDepth": "beginner",
+    "voiceover": false,
+    "research": "not-required",
+    "constraints": []
+  },
+  "coreInsight": "Al-Jumu'ah 62:11 reminds that what is with Allah is better than diversion and trade, and Allah is the best of providers: a Friday check-in on what pulls us away.",
+  "hooks": [
+    {
+      "text": "What pulls you away on Friday?",
+      "angle": "Question",
+      "scores": {
+        "specificity": 5,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 5
+      },
+      "notes": "Honest and specific to the day."
+    },
+    {
+      "text": "The phone can wait",
+      "angle": "Statement",
+      "scores": {
+        "specificity": 4,
+        "relevance": 4,
+        "curiosity": 3,
+        "credibility": 4,
+        "comprehension": 5
+      },
+      "notes": "A bit blunt."
+    },
+    {
+      "text": "Better than any deal",
+      "angle": "Curiosity",
+      "scores": {
+        "specificity": 3,
+        "relevance": 4,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 3
+      },
+      "notes": "Unclear on its own."
+    }
+  ],
+  "selectedHook": 0,
+  "selectionRationale": "Most relevant and clearest at a glance; the teaching pays it off.",
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "durationInFrames": 90,
+      "purpose": "Make the viewer pause.",
+      "onScreen": "What pulls you away on Friday? / A Friday check-in.",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "kicker": "DAILY REMINDER",
+      "lines": [
+        {
+          "text": "What pulls"
+        },
+        {
+          "text": "you away on"
+        },
+        {
+          "text": "Friday?",
+          "highlight": true
+        }
+      ],
+      "sub": "A Friday check-in."
+    },
+    {
+      "id": "ayah",
+      "type": "source",
+      "durationInFrames": 150,
+      "purpose": "Teaching: the source, verbatim, with its reference.",
+      "onScreen": "quran:62:11 (pulled from the verified dataset)",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "kicker": "THE QUR'AN · AL-JUMU'AH 62:11",
+      "ref": "quran:62:11"
+    },
+    {
+      "id": "practice",
+      "type": "checklist",
+      "durationInFrames": 150,
+      "purpose": "Check-in questions (our prompts).",
+      "onScreen": "CHECK-IN / Did my phone get more attention than the khutbah? · Did work or errands squeeze out my Friday? · Did I set aside time today just for Allah? · Did I trust Allah with my provision?",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "kicker": "CHECK-IN",
+      "headline": [
+        {
+          "text": "Four honest"
+        },
+        {
+          "text": "questions.",
+          "highlight": true
+        }
+      ],
+      "items": [
+        "Did my phone get more attention than the khutbah?",
+        "Did work or errands squeeze out my Friday?",
+        "Did I set aside time today just for Allah?",
+        "Did I trust Allah with my provision?"
+      ],
+      "itemStart": 10,
+      "itemStagger": 10
+    },
+    {
+      "id": "reflection",
+      "type": "reflection",
+      "durationInFrames": 150,
+      "purpose": "Reflection: our words, clearly labelled.",
+      "onScreen": "REFLECTION / Why it matters / Today's diversions and deals fit in a pocket. The ayah's answer still holds: what is with Allah is better, and He is the best of providers.",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "kicker": "REFLECTION",
+      "headline": [
+        {
+          "text": "Why it matters",
+          "highlight": true
+        }
+      ],
+      "body": [
+        "Today's diversions and deals fit in a pocket.",
+        "The ayah's answer still holds: what is with Allah is better, and He is the best of providers."
+      ]
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "durationInFrames": 150,
+      "purpose": "One action + a gentle CTA.",
+      "onScreen": "Put it down. Give Friday its time. / Save this for next Friday",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "lines": [
+        {
+          "text": "Put it down."
+        },
+        {
+          "text": "Give Friday"
+        },
+        {
+          "text": "its time.",
+          "highlight": true
+        }
+      ],
+      "cta": "Save this for next Friday",
+      "ctaAt": 10,
+      "endCardAt": 20
+    }
+  ],
+  "cover": {
+    "kicker": "A MUSLIM'S DAILY CHECK-IN",
+    "headline": [
+      {
+        "text": "What pulls"
+      },
+      {
+        "text": "you away?",
+        "highlight": true
+      }
+    ]
+  },
+  "caption": {
+    "opening": "Jumu'ah Mubarak. What pulls you away on a Friday?",
+    "body": [
+      "Al-Jumu'ah 62:11: what is with Allah is better than diversion and trade, and Allah is the best of providers.",
+      "Swipe for four honest questions for today."
+    ],
+    "cta": "Save this for next Friday.",
+    "hashtags": [
+      "#IslamicReminder",
+      "#JumuahMubarak",
+      "#Quran",
+      "#DailyCheckIn"
+    ]
+  },
+  "primaryCta": {
+    "type": "save",
+    "text": "Save this for next Friday"
+  },
+  "claims": [
+    {
+      "text": "What quran:62:11 says, quoted verbatim.",
+      "kind": "source",
+      "ref": "quran:62:11"
+    },
+    {
+      "text": "The check-in questions and the reflection are our own prompts.",
+      "kind": "reflection"
+    }
+  ],
+  "publish": {
+    "suggestedDate": "",
+    "notes": "Waits for its day.",
+    "occasion": "friday"
+  },
+  "repurposing": {
+    "carousel": [],
+    "followUpReel": "",
+    "linkedin": ""
+  }
+}
