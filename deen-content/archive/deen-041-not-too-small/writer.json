@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-01",
+  "writer": "queue",
+  "plan": {
+    "from": "draft",
+    "backlogId": "t008",
+    "pillar": "C",
+    "pillarName": "C: Daily Deen & Practical Islam",
+    "format": "before-you-scroll",
+    "research": false
+  },
+  "reelId": "deen-041-not-too-small",
+  "rounds": [],
+  "finalCritic": null,
+  "needsAttention": false,
+  "estimatedCostUsd": 0
+}

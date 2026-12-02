@@ -1,0 +1,38 @@
+{
+  "id": "deen-041-not-too-small",
+  "createdAt": "2026-12-01T21:44:35.615Z",
+  "kind": "reel",
+  "release": {
+    "tag": "reel-deen-041-not-too-small",
+    "cover": "deen-041-not-too-small.jpg",
+    "contactSheet": "deen-041-not-too-small-contact-sheet.png",
+    "video": "deen-041-not-too-small.mp4"
+  },
+  "sha256": {
+    "video": "539bc90702b12a23af3a5d3da49fe3703dbb708e5c261f6c610a3f939e0362c6",
+    "cover": "e39b0d24a09cbbbe3556e955be2435fd86319cf0b5d61e561e91d1b24697481d"
+  },
+  "durationSec": 20.87,
+  "qa": {
+    "status": "automated-passed",
+    "errors": 0,
+    "warnings": 0,
+    "checks": 49
+  },
+  "critic": null,
+  "needsAttention": false,
+  "attentionReasons": [],
+  "approval": {
+    "status": "pending",
+    "approvedBy": null,
+    "approvedAt": null
+  },
+  "publish": {
+    "status": "pending",
+    "mediaId": null,
+    "permalink": null,
+    "publishedAt": null,
+    "attempts": 0,
+    "lastError": null
+  }
+}
