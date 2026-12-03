@@ -1,0 +1,38 @@
+{
+  "id": "deen-042-a-dua-for-a-steady-heart",
+  "createdAt": "2026-12-02T21:40:23.777Z",
+  "kind": "reel",
+  "release": {
+    "tag": "reel-deen-042-a-dua-for-a-steady-heart",
+    "cover": "deen-042-a-dua-for-a-steady-heart.jpg",
+    "contactSheet": "deen-042-a-dua-for-a-steady-heart-contact-sheet.png",
+    "video": "deen-042-a-dua-for-a-steady-heart.mp4"
+  },
+  "sha256": {
+    "video": "bc6633e5ae6060ea28a180ee0e579d9b9ad656f48ab33a7cabbe50217f4f0f98",
+    "cover": "a26cd9b57810cc807cef68bb8ff3a877c941b96ebeeafc7a6ae9c7a3438235bd"
+  },
+  "durationSec": 32.47,
+  "qa": {
+    "status": "automated-passed",
+    "errors": 0,
+    "warnings": 0,
+    "checks": 49
+  },
+  "critic": null,
+  "needsAttention": false,
+  "attentionReasons": [],
+  "approval": {
+    "status": "pending",
+    "approvedBy": null,
+    "approvedAt": null
+  },
+  "publish": {
+    "status": "pending",
+    "mediaId": null,
+    "permalink": null,
+    "publishedAt": null,
+    "attempts": 0,
+    "lastError": null
+  }
+}
