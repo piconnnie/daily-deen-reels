@@ -1,0 +1,212 @@
+{
+  "contentId": "deen-043-friday-to-friday",
+  "version": 1,
+  "generatedAt": "2026-12-04T01:10:03.034Z",
+  "pillar": "F: Islamic Calendar & Occasions",
+  "format": "heart-reminder",
+  "objective": "shares",
+  "targetAudience": "Muslims who want a short, trustworthy daily reminder they can act on",
+  "topic": "Sahih Muslim 233a: the five prayers and Friday to Friday",
+  "coreInsight": "Sahih Muslim 233a says the five prayers and one Friday prayer to the next are an expiation for what is between them, if major sins are avoided: each week has a place to return to.",
+  "hookVariants": [
+    {
+      "text": "It's Friday. Come back.",
+      "angle": "Invitation",
+      "scores": {
+        "specificity": 4,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 5
+      },
+      "total": 23
+    },
+    {
+      "text": "Rough week?",
+      "angle": "Personal recognition",
+      "scores": {
+        "specificity": 4,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 5
+      },
+      "total": 23
+    },
+    {
+      "text": "A weekly return",
+      "angle": "Reframe",
+      "scores": {
+        "specificity": 3,
+        "relevance": 4,
+        "curiosity": 3,
+        "credibility": 5,
+        "comprehension": 4
+      },
+      "total": 19
+    }
+  ],
+  "selectedHook": "It's Friday. Come back.",
+  "selectionRationale": "Most relevant and clearest at a glance; the teaching pays it off.",
+  "script": [
+    {
+      "scene": "hook",
+      "onScreen": "It's Friday. Come back. / However this week went.",
+      "voiceover": null
+    },
+    {
+      "scene": "hadith",
+      "onScreen": "muslim:233a (pulled from the verified dataset)",
+      "voiceover": null
+    },
+    {
+      "scene": "reflection",
+      "onScreen": "REFLECTION / A weekly return. / This hadith links the five daily prayers and Jumu'ah, week after week. A week of slips doesn't have to keep you away. Turn back to Allah, and come to Jumu'ah today.",
+      "voiceover": null
+    },
+    {
+      "scene": "takeaway",
+      "onScreen": "Make istighfar. Then go to Jumu'ah. / Share it with a friend this Friday",
+      "voiceover": null
+    }
+  ],
+  "sceneTimings": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "startFrame": 0,
+      "endFrame": 90,
+      "startSec": 0,
+      "endSec": 3
+    },
+    {
+      "id": "hadith",
+      "type": "source",
+      "startFrame": 90,
+      "endFrame": 510,
+      "startSec": 3,
+      "endSec": 17
+    },
+    {
+      "id": "reflection",
+      "type": "reflection",
+      "startFrame": 510,
+      "endFrame": 765,
+      "startSec": 17,
+      "endSec": 25.5
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "startFrame": 765,
+      "endFrame": 941,
+      "startSec": 25.5,
+      "endSec": 31.37
+    }
+  ],
+  "caption": "Jumu'ah Mubarak. However this week went, today is a day to come back.\n\nSahih Muslim 233a links the five daily prayers and one Friday prayer to the next.\n\nToday: make istighfar for the week behind you, then come to Jumu'ah.\n\nShare it with a friend this Friday.\n\n📖 Sources\n• Sahih Muslim 233a (Sahih, tr. Abdul Hamid Siddiqui) — sunnah.com/muslim:233a\n• Recitation: Qur'an 11:114 — Mahmoud Khalil Al-Husary (EveryAyah.com) — quran.com/11/114\n\n#IslamicReminder #JumuahMubarak #Friday #Hadith",
+  "hashtags": [
+    "#IslamicReminder",
+    "#JumuahMubarak",
+    "#Friday",
+    "#Hadith"
+  ],
+  "primaryCta": {
+    "type": "share",
+    "text": "Share it with a friend this Friday"
+  },
+  "coverHeadline": "Friday to Friday",
+  "sources": [
+    {
+      "ref": "muslim:233a",
+      "citation": "Sahih Muslim 233a",
+      "url": "https://sunnah.com/muslim:233a",
+      "translation": "Abdul Hamid Siddiqui",
+      "grade": "Sahih",
+      "english": "Abu Huraira reported: The Messenger of Allah (ﷺ) said: Five prayers and from one Friday prayer to (the next) Friday prayer is an expiation (of the sins committed in between their intervals) if major sins are not committed"
+    }
+  ],
+  "sourcesNote": "Quotes pulled verbatim from the pinned datasets in sources/sources.json; everything else is our own reflection.",
+  "claims": [
+    {
+      "text": "What muslim:233a says, quoted verbatim.",
+      "kind": "source",
+      "ref": "muslim:233a"
+    },
+    {
+      "text": "Treating each Friday as a weekly return to Allah, with istighfar, is our reflection on the hadith.",
+      "kind": "reflection"
+    }
+  ],
+  "estimatedDurationSec": 31.37,
+  "dimensions": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "dependencies": {
+    "fonts": [
+      "public/fonts/InterDisplay-Bold.otf",
+      "public/fonts/InterDisplay-SemiBold.otf",
+      "public/fonts/Inter-Regular.otf",
+      "public/fonts/Inter-Medium.otf",
+      "public/fonts/Inter-SemiBold.otf",
+      "public/fonts/DejaVuSansMono.ttf",
+      "public/fonts/DejaVuSansMono-Bold.ttf"
+    ],
+    "audio": [
+      "public/audio/deen-043-friday-to-friday-bed.wav"
+    ],
+    "externalServices": []
+  },
+  "files": {
+    "reel": "output/reels/deen-043-friday-to-friday.mp4",
+    "cover": "output/covers/deen-043-friday-to-friday.png",
+    "caption": "output/captions/deen-043-friday-to-friday.txt",
+    "storyboard": "output/storyboards/deen-043-friday-to-friday.md",
+    "subtitles": "output/storyboards/deen-043-friday-to-friday.srt"
+  },
+  "qa": {
+    "status": "automated-passed",
+    "ranAt": "2026-12-04T01:10:09.232Z",
+    "errors": 0,
+    "warnings": 0,
+    "report": "output/qa/deen-043-friday-to-friday/report.md",
+    "manualChecks": {
+      "status": "pending",
+      "items": [
+        "Open every source link (quran.com / sunnah.com) and confirm the quote, reference and translation match what is on screen.",
+        "Read our own words (hook, reflection, caption) once more: nothing is attributed to Allah or the Prophet ﷺ that is not in the quoted source, and nothing reads as a ruling.",
+        "Watch the full MP4 at normal speed on a phone (pacing, readability, transitions) and listen to the recitation: it starts cleanly and is never cut.",
+        "Read the caption once more in Instagram's composer before posting."
+      ]
+    }
+  },
+  "approval": {
+    "status": "pending",
+    "approvedBy": null,
+    "approvedAt": null
+  },
+  "suggestedPublicationDate": "",
+  "publishNotes": "Evergreen.",
+  "repurposing": {
+    "carousel": [],
+    "followUpReel": "",
+    "linkedin": ""
+  },
+  "metricsToCapture": [
+    "reach",
+    "non_follower_reach",
+    "plays",
+    "avg_watch_time_sec",
+    "avg_watch_time_pct_of_duration",
+    "skip_rate (if shown)",
+    "shares",
+    "saves",
+    "comments_meaningful (manually counted)",
+    "profile_visits",
+    "follows",
+    "production_time_min"
+  ],
+  "performance": null
+}

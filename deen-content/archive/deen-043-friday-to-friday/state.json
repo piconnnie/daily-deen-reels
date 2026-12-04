@@ -1,0 +1,38 @@
+{
+  "id": "deen-043-friday-to-friday",
+  "createdAt": "2026-12-04T01:10:09.285Z",
+  "kind": "reel",
+  "release": {
+    "tag": "reel-deen-043-friday-to-friday",
+    "cover": "deen-043-friday-to-friday.jpg",
+    "contactSheet": "deen-043-friday-to-friday-contact-sheet.png",
+    "video": "deen-043-friday-to-friday.mp4"
+  },
+  "sha256": {
+    "video": "a413848d1249935b306a04bd9cb46c0bfca8315fd9f353547b7d2302be0a3afc",
+    "cover": "aba1e6caf46d8e3ad0cc4ec994aa02b53601c80326c8d2cdcedf5b284b7b1453"
+  },
+  "durationSec": 31.37,
+  "qa": {
+    "status": "automated-passed",
+    "errors": 0,
+    "warnings": 0,
+    "checks": 49
+  },
+  "critic": null,
+  "needsAttention": false,
+  "attentionReasons": [],
+  "approval": {
+    "status": "pending",
+    "approvedBy": null,
+    "approvedAt": null
+  },
+  "publish": {
+    "status": "pending",
+    "mediaId": null,
+    "permalink": null,
+    "publishedAt": null,
+    "attempts": 0,
+    "lastError": null
+  }
+}
