@@ -1,0 +1,52 @@
+{
+  "id": "deen-044-charity-with-no-money",
+  "createdAt": "2026-12-05T07:52:50.367Z",
+  "kind": "carousel",
+  "release": {
+    "tag": "reel-deen-044-charity-with-no-money",
+    "cover": "deen-044-charity-with-no-money.jpg",
+    "contactSheet": "deen-044-charity-with-no-money-contact-sheet.png",
+    "slides": [
+      "deen-044-charity-with-no-money-slide-01.jpg",
+      "deen-044-charity-with-no-money-slide-02.jpg",
+      "deen-044-charity-with-no-money-slide-03.jpg",
+      "deen-044-charity-with-no-money-slide-04.jpg",
+      "deen-044-charity-with-no-money-slide-05.jpg",
+      "deen-044-charity-with-no-money-slide-06.jpg"
+    ]
+  },
+  "sha256": {
+    "cover": "74bf813f6d6a0359bea2e4162021feeb6252c1b90a4053bb28a30b5f12c93d15",
+    "slides": [
+      "74bf813f6d6a0359bea2e4162021feeb6252c1b90a4053bb28a30b5f12c93d15",
+      "3e118501f5e6376369695e4d5e198da35286ae18f331cc52add0c9fc405576b0",
+      "4f0eb004ab366ff991a3c6c190cff9d5e52604781fa82626207da49bc6ee74b8",
+      "9e29762ad363d6d8d4e91e8c43e3410b808d7c789d79eca30ee491d7ca3c1a95",
+      "ef44a779a1ec38865b6bbbb234d003c5a0f18008da4baa8e890c91ad9fbe97be",
+      "00acc41a7ac5dd4a1331069ae7f899e2b355a46d9898693e538c48ec72ba3084"
+    ]
+  },
+  "durationSec": null,
+  "qa": {
+    "status": "automated-passed",
+    "errors": 0,
+    "warnings": 0,
+    "checks": 30
+  },
+  "critic": null,
+  "needsAttention": false,
+  "attentionReasons": [],
+  "approval": {
+    "status": "pending",
+    "approvedBy": null,
+    "approvedAt": null
+  },
+  "publish": {
+    "status": "pending",
+    "mediaId": null,
+    "permalink": null,
+    "publishedAt": null,
+    "attempts": 0,
+    "lastError": null
+  }
+}

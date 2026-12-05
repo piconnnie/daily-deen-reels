@@ -1,0 +1,236 @@
+{
+  "contentId": "deen-044-charity-with-no-money",
+  "version": 1,
+  "generatedAt": "2026-12-05T07:52:46.402Z",
+  "pillar": "A: Qur'an & Hadith",
+  "format": "hadith-explained",
+  "objective": "saves",
+  "targetAudience": "Muslims who want a short, trustworthy daily reminder they can act on",
+  "topic": "Sahih Muslim 1009: charity due on every joint, every day",
+  "coreInsight": "Sahih Muslim 1009 lists everyday acts as sadaqah: justice between two people, helping someone with their load, a good word, steps to prayer and removing harm from the way.",
+  "hookVariants": [
+    {
+      "text": "Sadaqah without spending a penny",
+      "angle": "Benefit",
+      "scores": {
+        "specificity": 5,
+        "relevance": 5,
+        "curiosity": 5,
+        "credibility": 5,
+        "comprehension": 5
+      },
+      "total": 25
+    },
+    {
+      "text": "Your body owes charity daily",
+      "angle": "Curiosity",
+      "scores": {
+        "specificity": 4,
+        "relevance": 4,
+        "curiosity": 5,
+        "credibility": 4,
+        "comprehension": 4
+      },
+      "total": 21
+    },
+    {
+      "text": "Five charities you can give today",
+      "angle": "List",
+      "scores": {
+        "specificity": 4,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 5
+      },
+      "total": 23
+    }
+  ],
+  "selectedHook": "Sadaqah without spending a penny",
+  "selectionRationale": "Most relevant and clearest at a glance; the teaching pays it off.",
+  "script": [
+    {
+      "scene": "hook",
+      "onScreen": "Sadaqah without spending a penny. / A hadith, explained simply.",
+      "voiceover": null
+    },
+    {
+      "scene": "hadith",
+      "onScreen": "muslim:1009 (pulled from the verified dataset)",
+      "voiceover": null
+    },
+    {
+      "scene": "hadith2",
+      "onScreen": "muslim:1009 (pulled from the verified dataset)",
+      "voiceover": null
+    },
+    {
+      "scene": "reflection",
+      "onScreen": "REFLECTION / What it teaches / This hadith widens what sadaqah means. Every day the sun rises, there is charity due, and ordinary acts count. Fairness, a helping hand, a good word, walking to prayer, clearing the way: all of them appear in the hadith.",
+      "voiceover": null
+    },
+    {
+      "scene": "moments",
+      "onScreen": "TODAY / Settle a dispute fairly · Carry something for someone · Say one good word · Walk to your next salah · Clear harm from the path",
+      "voiceover": null
+    },
+    {
+      "scene": "takeaway",
+      "onScreen": "Give one of these today. / Save this list for tomorrow",
+      "voiceover": null
+    }
+  ],
+  "sceneTimings": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "startFrame": 0,
+      "endFrame": 90,
+      "startSec": 0,
+      "endSec": 3
+    },
+    {
+      "id": "hadith",
+      "type": "source",
+      "startFrame": 90,
+      "endFrame": 240,
+      "startSec": 3,
+      "endSec": 8
+    },
+    {
+      "id": "hadith2",
+      "type": "source",
+      "startFrame": 240,
+      "endFrame": 390,
+      "startSec": 8,
+      "endSec": 13
+    },
+    {
+      "id": "reflection",
+      "type": "reflection",
+      "startFrame": 390,
+      "endFrame": 540,
+      "startSec": 13,
+      "endSec": 18
+    },
+    {
+      "id": "moments",
+      "type": "cards",
+      "startFrame": 540,
+      "endFrame": 690,
+      "startSec": 18,
+      "endSec": 23
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "startFrame": 690,
+      "endFrame": 840,
+      "startSec": 23,
+      "endSec": 28
+    }
+  ],
+  "caption": "Charity is not only money.\n\nSahih Muslim 1009 names everyday acts as sadaqah: fairness between two people, helping someone with their load, a good word, every step to prayer, and removing harm from the way.\n\nSwipe for five ways to give one today.\n\nSave this list for tomorrow.\n\n📖 Sources\n• Sahih Muslim 1009 (Sahih, tr. Abdul Hamid Siddiqui) — sunnah.com/muslim:1009\nFull text: Hammam b. Munabbih reported that-this is out of (those ahadith) which Abu Huraira narrated to us from Muhammad, the Messenger of Allah (ﷺ). And he while making a mention of ahadith reported from Allah's Messenger (ﷺ) said this: Sadaqa is due on every joint of a person, every day the sun rises. Administering of justice between two men is also a Sadaqa. And assisting a man to ride upon his beast, or helping him load his luggage upon it, is a Sadaqa; and a good word is a Sadaqa; and every step that you take towards prayer is a Sadaqa, and removing of harmful things from the pathway is a Sadaqa\n\n#IslamicReminder #Hadith #Sadaqah #DailyDeen",
+  "hashtags": [
+    "#IslamicReminder",
+    "#Hadith",
+    "#Sadaqah",
+    "#DailyDeen"
+  ],
+  "primaryCta": {
+    "type": "save",
+    "text": "Save this list for tomorrow"
+  },
+  "coverHeadline": "Charity with no money",
+  "sources": [
+    {
+      "ref": "muslim:1009",
+      "citation": "Sahih Muslim 1009",
+      "url": "https://sunnah.com/muslim:1009",
+      "translation": "Abdul Hamid Siddiqui",
+      "grade": "Sahih",
+      "english": "Hammam b. Munabbih reported that-this is out of (those ahadith) which Abu Huraira narrated to us from Muhammad, the Messenger of Allah (ﷺ). And he while making a mention of ahadith reported from Allah's Messenger (ﷺ) said this: Sadaqa is due on every joint of a person, every day the sun rises. Administering of justice between two men is also a Sadaqa. And assisting a man to ride upon his beast, or helping him load his luggage upon it, is a Sadaqa; and a good word is a Sadaqa; and every step that you take towards prayer is a Sadaqa, and removing of harmful things from the pathway is a Sadaqa"
+    }
+  ],
+  "sourcesNote": "Quotes pulled verbatim from the pinned datasets in sources/sources.json; everything else is our own reflection.",
+  "claims": [
+    {
+      "text": "What muslim:1009 says, quoted verbatim.",
+      "kind": "source",
+      "ref": "muslim:1009"
+    },
+    {
+      "text": "The explanation and the five practice cards are our own reflection on the hadith.",
+      "kind": "reflection"
+    }
+  ],
+  "estimatedDurationSec": 28,
+  "dimensions": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "dependencies": {
+    "fonts": [
+      "public/fonts/InterDisplay-Bold.otf",
+      "public/fonts/InterDisplay-SemiBold.otf",
+      "public/fonts/Inter-Regular.otf",
+      "public/fonts/Inter-Medium.otf",
+      "public/fonts/Inter-SemiBold.otf",
+      "public/fonts/DejaVuSansMono.ttf",
+      "public/fonts/DejaVuSansMono-Bold.ttf"
+    ],
+    "audio": [],
+    "externalServices": []
+  },
+  "files": {
+    "reel": "output/reels/deen-044-charity-with-no-money.mp4",
+    "cover": "output/covers/deen-044-charity-with-no-money.png",
+    "caption": "output/captions/deen-044-charity-with-no-money.txt",
+    "storyboard": "output/storyboards/deen-044-charity-with-no-money.md",
+    "subtitles": "output/storyboards/deen-044-charity-with-no-money.srt"
+  },
+  "qa": {
+    "status": "automated-passed",
+    "ranAt": "2026-12-05T07:52:50.326Z",
+    "errors": 0,
+    "warnings": 0,
+    "report": "output/qa/deen-044-charity-with-no-money/report.md",
+    "manualChecks": {
+      "status": "pending",
+      "items": [
+        "Open every source link (quran.com / sunnah.com) and confirm the quote, reference and translation match what is on screen.",
+        "Read our own words (hook, reflection, caption) once more: nothing is attributed to Allah or the Prophet ﷺ that is not in the quoted source, and nothing reads as a ruling.",
+        "Watch the full MP4 at normal speed on a phone (pacing, readability, transitions) and listen to the recitation: it starts cleanly and is never cut.",
+        "Read the caption once more in Instagram's composer before posting."
+      ]
+    }
+  },
+  "approval": {
+    "status": "pending",
+    "approvedBy": null,
+    "approvedAt": null
+  },
+  "suggestedPublicationDate": "",
+  "publishNotes": "Evergreen.",
+  "repurposing": {
+    "carousel": [],
+    "followUpReel": "",
+    "linkedin": ""
+  },
+  "metricsToCapture": [
+    "reach",
+    "non_follower_reach",
+    "plays",
+    "avg_watch_time_sec",
+    "avg_watch_time_pct_of_duration",
+    "skip_rate (if shown)",
+    "shares",
+    "saves",
+    "comments_meaningful (manually counted)",
+    "profile_visits",
+    "follows",
+    "production_time_min"
+  ],
+  "performance": null
+}
