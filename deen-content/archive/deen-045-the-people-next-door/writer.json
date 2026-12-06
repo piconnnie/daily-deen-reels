@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-06",
+  "writer": "queue",
+  "plan": {
+    "from": "draft",
+    "backlogId": "t015",
+    "pillar": "E",
+    "pillarName": "E: Islam in Everyday Life",
+    "format": "hadith-practice",
+    "research": false
+  },
+  "reelId": "deen-045-the-people-next-door",
+  "rounds": [],
+  "finalCritic": null,
+  "needsAttention": false,
+  "estimatedCostUsd": 0
+}
