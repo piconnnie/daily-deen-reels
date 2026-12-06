@@ -1,0 +1,38 @@
+{
+  "id": "deen-045-the-people-next-door",
+  "createdAt": "2026-12-06T07:39:44.623Z",
+  "kind": "reel",
+  "release": {
+    "tag": "reel-deen-045-the-people-next-door",
+    "cover": "deen-045-the-people-next-door.jpg",
+    "contactSheet": "deen-045-the-people-next-door-contact-sheet.png",
+    "video": "deen-045-the-people-next-door.mp4"
+  },
+  "sha256": {
+    "video": "12f7f5891098c77ccee4167380d482d449b96742642fbe2a7aa39b189d3d901c",
+    "cover": "bdd95502ea779f269898ef5a03eee409f161641b3bbe58cdf0d6230405564da0"
+  },
+  "durationSec": 29.83,
+  "qa": {
+    "status": "automated-passed",
+    "errors": 0,
+    "warnings": 0,
+    "checks": 49
+  },
+  "critic": null,
+  "needsAttention": false,
+  "attentionReasons": [],
+  "approval": {
+    "status": "pending",
+    "approvedBy": null,
+    "approvedAt": null
+  },
+  "publish": {
+    "status": "pending",
+    "mediaId": null,
+    "permalink": null,
+    "publishedAt": null,
+    "attempts": 0,
+    "lastError": null
+  }
+}
