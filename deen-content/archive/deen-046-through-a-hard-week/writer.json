@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-07",
+  "writer": "queue",
+  "plan": {
+    "from": "draft",
+    "backlogId": null,
+    "pillar": "B",
+    "pillarName": "B: Heart-Softening Reminders",
+    "format": "story-question",
+    "research": false
+  },
+  "reelId": "deen-046-through-a-hard-week",
+  "rounds": [],
+  "finalCritic": null,
+  "needsAttention": false,
+  "estimatedCostUsd": 0
+}

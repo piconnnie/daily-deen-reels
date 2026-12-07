@@ -1,0 +1,42 @@
+{
+  "id": "deen-046-through-a-hard-week",
+  "createdAt": "2026-12-07T08:19:36.069Z",
+  "kind": "story",
+  "release": {
+    "tag": "reel-deen-046-through-a-hard-week",
+    "cover": "deen-046-through-a-hard-week.jpg",
+    "contactSheet": "deen-046-through-a-hard-week-contact-sheet.png",
+    "slides": [
+      "deen-046-through-a-hard-week-slide-01.jpg"
+    ]
+  },
+  "sha256": {
+    "cover": "79d3899e60cdcc93ec859f518ed4f37ccca0868319a08eba98822dbd1ded3afb",
+    "slides": [
+      "79d3899e60cdcc93ec859f518ed4f37ccca0868319a08eba98822dbd1ded3afb"
+    ]
+  },
+  "durationSec": null,
+  "qa": {
+    "status": "automated-passed",
+    "errors": 0,
+    "warnings": 0,
+    "checks": 27
+  },
+  "critic": null,
+  "needsAttention": false,
+  "attentionReasons": [],
+  "approval": {
+    "status": "pending",
+    "approvedBy": null,
+    "approvedAt": null
+  },
+  "publish": {
+    "status": "pending",
+    "mediaId": null,
+    "permalink": null,
+    "publishedAt": null,
+    "attempts": 0,
+    "lastError": null
+  }
+}
