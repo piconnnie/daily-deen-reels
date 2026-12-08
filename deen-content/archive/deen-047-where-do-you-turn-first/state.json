@@ -1,0 +1,38 @@
+{
+  "id": "deen-047-where-do-you-turn-first",
+  "createdAt": "2026-12-08T10:59:54.946Z",
+  "kind": "reel",
+  "release": {
+    "tag": "reel-deen-047-where-do-you-turn-first",
+    "cover": "deen-047-where-do-you-turn-first.jpg",
+    "contactSheet": "deen-047-where-do-you-turn-first-contact-sheet.png",
+    "video": "deen-047-where-do-you-turn-first.mp4"
+  },
+  "sha256": {
+    "video": "c734f4024f890dafed09242dd9b4268ef63439a37cb6153b87ebc818261376ef",
+    "cover": "43353a40fb69f7fc83299f81e7c9fb06700db79997d19aecc4e3dae0a40e3958"
+  },
+  "durationSec": 42.93,
+  "qa": {
+    "status": "automated-passed",
+    "errors": 0,
+    "warnings": 0,
+    "checks": 49
+  },
+  "critic": null,
+  "needsAttention": false,
+  "attentionReasons": [],
+  "approval": {
+    "status": "pending",
+    "approvedBy": null,
+    "approvedAt": null
+  },
+  "publish": {
+    "status": "pending",
+    "mediaId": null,
+    "permalink": null,
+    "publishedAt": null,
+    "attempts": 0,
+    "lastError": null
+  }
+}

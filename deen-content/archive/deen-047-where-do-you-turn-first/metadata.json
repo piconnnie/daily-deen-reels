@@ -1,0 +1,212 @@
+{
+  "contentId": "deen-047-where-do-you-turn-first",
+  "version": 1,
+  "generatedAt": "2026-12-08T10:59:49.742Z",
+  "pillar": "B: Heart-Softening Reminders",
+  "format": "heart-reminder",
+  "objective": "shares",
+  "targetAudience": "Muslims who want a short, trustworthy daily reminder they can act on",
+  "topic": "Al-Baqarah 2:45-46: seek help through patience and prayer",
+  "coreInsight": "Al-Baqarah 2:45 tells us to seek help through patience and prayer, so when the day is heavy, salah is where to turn first.",
+  "hookVariants": [
+    {
+      "text": "Where do you turn first?",
+      "angle": "Question",
+      "scores": {
+        "specificity": 4,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 5
+      },
+      "total": 23
+    },
+    {
+      "text": "Stressed? Read this before you reach for your phone.",
+      "angle": "Personal recognition",
+      "scores": {
+        "specificity": 4,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 3
+      },
+      "total": 21
+    },
+    {
+      "text": "Help is closer than you think",
+      "angle": "Curiosity",
+      "scores": {
+        "specificity": 3,
+        "relevance": 4,
+        "curiosity": 4,
+        "credibility": 4,
+        "comprehension": 5
+      },
+      "total": 20
+    }
+  ],
+  "selectedHook": "Where do you turn first?",
+  "selectionRationale": "Most relevant and clearest at a glance; the teaching pays it off.",
+  "script": [
+    {
+      "scene": "hook",
+      "onScreen": "When it gets heavy, where do you turn first? / This ayah answers.",
+      "voiceover": null
+    },
+    {
+      "scene": "ayah",
+      "onScreen": "quran:2:45-46 (pulled from the verified dataset)",
+      "voiceover": null
+    },
+    {
+      "scene": "reflection",
+      "onScreen": "REFLECTION / Turn to salah first. / This ayah names two sources of help: patience and prayer. It also admits it isn't easy. Before the next scroll or rant, try two rak'ah and a few quiet minutes with Allah.",
+      "voiceover": null
+    },
+    {
+      "scene": "takeaway",
+      "onScreen": "Heavy day? Pray first. / Share it with someone who needs it",
+      "voiceover": null
+    }
+  ],
+  "sceneTimings": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "startFrame": 0,
+      "endFrame": 90,
+      "startSec": 0,
+      "endSec": 3
+    },
+    {
+      "id": "ayah",
+      "type": "source",
+      "startFrame": 90,
+      "endFrame": 883,
+      "startSec": 3,
+      "endSec": 29.43
+    },
+    {
+      "id": "reflection",
+      "type": "reflection",
+      "startFrame": 883,
+      "endFrame": 1138,
+      "startSec": 29.43,
+      "endSec": 37.93
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "startFrame": 1138,
+      "endFrame": 1288,
+      "startSec": 37.93,
+      "endSec": 42.93
+    }
+  ],
+  "caption": "When the day gets heavy, where do you turn first?\n\nAl-Baqarah 2:45-46: seek help through patience and prayer, and it is difficult except for the humbly submissive.\n\nNext time: two rak'ah and a few quiet minutes with Allah, before anything else.\n\nShare it with someone who may find it helpful.\n\n📖 Sources\n• Qur'an 2:45-46 (tr. Saheeh International) — quran.com/2/45-46\n• Recitation: Qur'an 2:45-46 — Mishary Rashid Alafasy (EveryAyah.com) — quran.com/2/45-46\n\n#IslamicReminder #Quran #Sabr #Salah",
+  "hashtags": [
+    "#IslamicReminder",
+    "#Quran",
+    "#Sabr",
+    "#Salah"
+  ],
+  "primaryCta": {
+    "type": "share",
+    "text": "Share it with someone who needs it"
+  },
+  "coverHeadline": "Where do you turn first?",
+  "sources": [
+    {
+      "ref": "quran:2:45-46",
+      "citation": "Qur'an 2:45-46",
+      "url": "https://quran.com/2/45-46",
+      "translation": "Saheeh International",
+      "grade": null,
+      "english": "And seek help through patience and prayer, and indeed, it is difficult except for the humbly submissive [to Allah] (45) Who are certain that they will meet their Lord and that they will return to Him (46)"
+    }
+  ],
+  "sourcesNote": "Quotes pulled verbatim from the pinned datasets in sources/sources.json; everything else is our own reflection.",
+  "claims": [
+    {
+      "text": "What quran:2:45-46 says, quoted verbatim.",
+      "kind": "source",
+      "ref": "quran:2:45-46"
+    },
+    {
+      "text": "Turning to salah before anything else on a heavy day is our reflection on the ayat.",
+      "kind": "reflection"
+    }
+  ],
+  "estimatedDurationSec": 42.93,
+  "dimensions": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "dependencies": {
+    "fonts": [
+      "public/fonts/InterDisplay-Bold.otf",
+      "public/fonts/InterDisplay-SemiBold.otf",
+      "public/fonts/Inter-Regular.otf",
+      "public/fonts/Inter-Medium.otf",
+      "public/fonts/Inter-SemiBold.otf",
+      "public/fonts/DejaVuSansMono.ttf",
+      "public/fonts/DejaVuSansMono-Bold.ttf"
+    ],
+    "audio": [
+      "public/audio/deen-047-where-do-you-turn-first-bed.wav"
+    ],
+    "externalServices": []
+  },
+  "files": {
+    "reel": "output/reels/deen-047-where-do-you-turn-first.mp4",
+    "cover": "output/covers/deen-047-where-do-you-turn-first.png",
+    "caption": "output/captions/deen-047-where-do-you-turn-first.txt",
+    "storyboard": "output/storyboards/deen-047-where-do-you-turn-first.md",
+    "subtitles": "output/storyboards/deen-047-where-do-you-turn-first.srt"
+  },
+  "qa": {
+    "status": "automated-passed",
+    "ranAt": "2026-12-08T10:59:54.910Z",
+    "errors": 0,
+    "warnings": 0,
+    "report": "output/qa/deen-047-where-do-you-turn-first/report.md",
+    "manualChecks": {
+      "status": "pending",
+      "items": [
+        "Open every source link (quran.com / sunnah.com) and confirm the quote, reference and translation match what is on screen.",
+        "Read our own words (hook, reflection, caption) once more: nothing is attributed to Allah or the Prophet ﷺ that is not in the quoted source, and nothing reads as a ruling.",
+        "Watch the full MP4 at normal speed on a phone (pacing, readability, transitions) and listen to the recitation: it starts cleanly and is never cut.",
+        "Read the caption once more in Instagram's composer before posting."
+      ]
+    }
+  },
+  "approval": {
+    "status": "pending",
+    "approvedBy": null,
+    "approvedAt": null
+  },
+  "suggestedPublicationDate": "",
+  "publishNotes": "Evergreen.",
+  "repurposing": {
+    "carousel": [],
+    "followUpReel": "",
+    "linkedin": ""
+  },
+  "metricsToCapture": [
+    "reach",
+    "non_follower_reach",
+    "plays",
+    "avg_watch_time_sec",
+    "avg_watch_time_pct_of_duration",
+    "skip_rate (if shown)",
+    "shares",
+    "saves",
+    "comments_meaningful (manually counted)",
+    "profile_visits",
+    "follows",
+    "production_time_min"
+  ],
+  "performance": null
+}

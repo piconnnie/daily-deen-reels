@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-08",
+  "writer": "queue",
+  "plan": {
+    "from": "draft",
+    "backlogId": "t012",
+    "pillar": "B",
+    "pillarName": "B: Heart-Softening Reminders",
+    "format": "heart-reminder",
+    "research": false
+  },
+  "reelId": "deen-047-where-do-you-turn-first",
+  "rounds": [],
+  "finalCritic": null,
+  "needsAttention": false,
+  "estimatedCostUsd": 0
+}
