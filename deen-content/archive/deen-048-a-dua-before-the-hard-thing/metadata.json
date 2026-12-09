@@ -1,0 +1,262 @@
+{
+  "contentId": "deen-048-a-dua-before-the-hard-thing",
+  "version": 1,
+  "generatedAt": "2026-12-09T11:30:16.493Z",
+  "pillar": "D: Dua & Dhikr",
+  "format": "dua-card",
+  "objective": "saves",
+  "targetAudience": "Muslims who want a short, trustworthy daily reminder they can act on",
+  "topic": "Ta-Ha 20:25-28: Musa's du'a before a hard task",
+  "coreInsight": "In Ta-Ha 20:25-28 Musa asks Allah to expand his breast, ease his task and untie the knot from his tongue: a du'a for any hard conversation or task.",
+  "hookVariants": [
+    {
+      "text": "A du'a before a hard conversation",
+      "angle": "Benefit",
+      "scores": {
+        "specificity": 5,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 5
+      },
+      "total": 24
+    },
+    {
+      "text": "Nervous about today?",
+      "angle": "Personal recognition",
+      "scores": {
+        "specificity": 4,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 5
+      },
+      "total": 23
+    },
+    {
+      "text": "Musa's du'a",
+      "angle": "Name",
+      "scores": {
+        "specificity": 3,
+        "relevance": 4,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 5
+      },
+      "total": 21
+    }
+  ],
+  "selectedHook": "A du'a before a hard conversation",
+  "selectionRationale": "Most relevant and clearest at a glance; the teaching pays it off.",
+  "script": [
+    {
+      "scene": "hook",
+      "onScreen": "A du'a before a hard conversation. / Arabic, meaning, transliteration",
+      "voiceover": null
+    },
+    {
+      "scene": "dua",
+      "onScreen": "quran:20:25-26 (pulled from the verified dataset)",
+      "voiceover": null
+    },
+    {
+      "scene": "dua2",
+      "onScreen": "quran:20:27-28 (pulled from the verified dataset)",
+      "voiceover": null
+    },
+    {
+      "scene": "context",
+      "onScreen": "quran:20:24 (pulled from the verified dataset)",
+      "voiceover": null
+    },
+    {
+      "scene": "moments",
+      "onScreen": "WHEN TO SAY IT / Before an exam or interview · Before a hard conversation · Before you speak or present",
+      "voiceover": null
+    },
+    {
+      "scene": "takeaway",
+      "onScreen": "Ask Him to ease it. / Save this to learn it",
+      "voiceover": null
+    }
+  ],
+  "sceneTimings": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "startFrame": 0,
+      "endFrame": 90,
+      "startSec": 0,
+      "endSec": 3
+    },
+    {
+      "id": "dua",
+      "type": "source",
+      "startFrame": 90,
+      "endFrame": 240,
+      "startSec": 3,
+      "endSec": 8
+    },
+    {
+      "id": "dua2",
+      "type": "source",
+      "startFrame": 240,
+      "endFrame": 390,
+      "startSec": 8,
+      "endSec": 13
+    },
+    {
+      "id": "context",
+      "type": "source",
+      "startFrame": 390,
+      "endFrame": 540,
+      "startSec": 13,
+      "endSec": 18
+    },
+    {
+      "id": "moments",
+      "type": "cards",
+      "startFrame": 540,
+      "endFrame": 690,
+      "startSec": 18,
+      "endSec": 23
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "startFrame": 690,
+      "endFrame": 840,
+      "startSec": 23,
+      "endSec": 28
+    }
+  ],
+  "caption": "The du'a Musa made when he was given a hard task.\n\nTa-Ha 20:25-28: the Arabic, transliteration and meaning, then the ayah before it (20:24) for context.\n\nSwipe for moments to say it.\n\nSave this to learn it.\n\n📖 Sources\n• Qur'an 20:25-26 (tr. Saheeh International) — quran.com/20/25-26\n• Qur'an 20:27-28 (tr. Saheeh International) — quran.com/20/27-28\n• Qur'an 20:24 (tr. Saheeh International) — quran.com/20/24\n\n#IslamicReminder #Dua #DuaOfTheDay #Quran",
+  "hashtags": [
+    "#IslamicReminder",
+    "#Dua",
+    "#DuaOfTheDay",
+    "#Quran"
+  ],
+  "primaryCta": {
+    "type": "save",
+    "text": "Save this to learn it"
+  },
+  "coverHeadline": "A du'a before the hard thing",
+  "sources": [
+    {
+      "ref": "quran:20:25-26",
+      "citation": "Qur'an 20:25-26",
+      "url": "https://quran.com/20/25-26",
+      "translation": "Saheeh International",
+      "grade": null,
+      "english": "[Moses] said, \"My Lord, expand for me my breast [with assurance] (25) And ease for me my task (26)"
+    },
+    {
+      "ref": "quran:20:27-28",
+      "citation": "Qur'an 20:27-28",
+      "url": "https://quran.com/20/27-28",
+      "translation": "Saheeh International",
+      "grade": null,
+      "english": "And untie the knot from my tongue (27) That they may understand my speech (28)"
+    },
+    {
+      "ref": "quran:20:24",
+      "citation": "Qur'an 20:24",
+      "url": "https://quran.com/20/24",
+      "translation": "Saheeh International",
+      "grade": null,
+      "english": "Go to Pharaoh. Indeed, he has transgressed"
+    }
+  ],
+  "sourcesNote": "Quotes pulled verbatim from the pinned datasets in sources/sources.json; everything else is our own reflection.",
+  "claims": [
+    {
+      "text": "What quran:20:25-26 says, quoted verbatim.",
+      "kind": "source",
+      "ref": "quran:20:25-26"
+    },
+    {
+      "text": "What quran:20:27-28 says, quoted verbatim.",
+      "kind": "source",
+      "ref": "quran:20:27-28"
+    },
+    {
+      "text": "What quran:20:24 says, quoted verbatim.",
+      "kind": "source",
+      "ref": "quran:20:24"
+    },
+    {
+      "text": "Suggested moments to say the du'a are our own.",
+      "kind": "reflection"
+    }
+  ],
+  "estimatedDurationSec": 28,
+  "dimensions": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "dependencies": {
+    "fonts": [
+      "public/fonts/InterDisplay-Bold.otf",
+      "public/fonts/InterDisplay-SemiBold.otf",
+      "public/fonts/Inter-Regular.otf",
+      "public/fonts/Inter-Medium.otf",
+      "public/fonts/Inter-SemiBold.otf",
+      "public/fonts/DejaVuSansMono.ttf",
+      "public/fonts/DejaVuSansMono-Bold.ttf"
+    ],
+    "audio": [],
+    "externalServices": []
+  },
+  "files": {
+    "reel": "output/reels/deen-048-a-dua-before-the-hard-thing.mp4",
+    "cover": "output/covers/deen-048-a-dua-before-the-hard-thing.png",
+    "caption": "output/captions/deen-048-a-dua-before-the-hard-thing.txt",
+    "storyboard": "output/storyboards/deen-048-a-dua-before-the-hard-thing.md",
+    "subtitles": "output/storyboards/deen-048-a-dua-before-the-hard-thing.srt"
+  },
+  "qa": {
+    "status": "automated-passed",
+    "ranAt": "2026-12-09T11:30:21.890Z",
+    "errors": 0,
+    "warnings": 0,
+    "report": "output/qa/deen-048-a-dua-before-the-hard-thing/report.md",
+    "manualChecks": {
+      "status": "pending",
+      "items": [
+        "Open every source link (quran.com / sunnah.com) and confirm the quote, reference and translation match what is on screen.",
+        "Read our own words (hook, reflection, caption) once more: nothing is attributed to Allah or the Prophet ﷺ that is not in the quoted source, and nothing reads as a ruling.",
+        "Watch the full MP4 at normal speed on a phone (pacing, readability, transitions) and listen to the recitation: it starts cleanly and is never cut.",
+        "Read the caption once more in Instagram's composer before posting."
+      ]
+    }
+  },
+  "approval": {
+    "status": "pending",
+    "approvedBy": null,
+    "approvedAt": null
+  },
+  "suggestedPublicationDate": "",
+  "publishNotes": "Evergreen.",
+  "repurposing": {
+    "carousel": [],
+    "followUpReel": "",
+    "linkedin": ""
+  },
+  "metricsToCapture": [
+    "reach",
+    "non_follower_reach",
+    "plays",
+    "avg_watch_time_sec",
+    "avg_watch_time_pct_of_duration",
+    "skip_rate (if shown)",
+    "shares",
+    "saves",
+    "comments_meaningful (manually counted)",
+    "profile_visits",
+    "follows",
+    "production_time_min"
+  ],
+  "performance": null
+}

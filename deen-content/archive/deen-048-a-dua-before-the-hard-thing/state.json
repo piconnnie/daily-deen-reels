@@ -1,0 +1,52 @@
+{
+  "id": "deen-048-a-dua-before-the-hard-thing",
+  "createdAt": "2026-12-09T11:30:21.936Z",
+  "kind": "carousel",
+  "release": {
+    "tag": "reel-deen-048-a-dua-before-the-hard-thing",
+    "cover": "deen-048-a-dua-before-the-hard-thing.jpg",
+    "contactSheet": "deen-048-a-dua-before-the-hard-thing-contact-sheet.png",
+    "slides": [
+      "deen-048-a-dua-before-the-hard-thing-slide-01.jpg",
+      "deen-048-a-dua-before-the-hard-thing-slide-02.jpg",
+      "deen-048-a-dua-before-the-hard-thing-slide-03.jpg",
+      "deen-048-a-dua-before-the-hard-thing-slide-04.jpg",
+      "deen-048-a-dua-before-the-hard-thing-slide-05.jpg",
+      "deen-048-a-dua-before-the-hard-thing-slide-06.jpg"
+    ]
+  },
+  "sha256": {
+    "cover": "3459c55b4211e1075a391accf477fcf11dd0f2d93fc79d6041d515f20f90e573",
+    "slides": [
+      "3459c55b4211e1075a391accf477fcf11dd0f2d93fc79d6041d515f20f90e573",
+      "7bc028df2cf779e93feeb258e65b135b228eaee2f439f70c9de04201638c8fca",
+      "226996eb0a9b6f86c0ca1025e027a157a4f4bc232e3d3b3f1fb577211a3cc098",
+      "069368ae9f749869edcd70ce61062023e33577bd5697b3d9e63ff98c0dcb0adf",
+      "88c5d1b7812e30c76506cc99b20e4ffe5933a095f930c4132a38400b22a078fb",
+      "db959bbd051b47db6306070a0dcccfc99d83d793f454726bb44072c9f9ccb093"
+    ]
+  },
+  "durationSec": null,
+  "qa": {
+    "status": "automated-passed",
+    "errors": 0,
+    "warnings": 0,
+    "checks": 30
+  },
+  "critic": null,
+  "needsAttention": false,
+  "attentionReasons": [],
+  "approval": {
+    "status": "pending",
+    "approvedBy": null,
+    "approvedAt": null
+  },
+  "publish": {
+    "status": "pending",
+    "mediaId": null,
+    "permalink": null,
+    "publishedAt": null,
+    "attempts": 0,
+    "lastError": null
+  }
+}

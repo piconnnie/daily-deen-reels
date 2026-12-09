@@ -1,0 +1,345 @@
+{
+  "id": "deen-048-a-dua-before-the-hard-thing",
+  "version": 1,
+  "status": "qa-passed",
+  "kind": "carousel",
+  "brief": {
+    "topic": "Ta-Ha 20:25-28: Musa's du'a before a hard task",
+    "audience": "Muslims who want a short, trustworthy daily reminder they can act on",
+    "pillar": "D: Dua & Dhikr",
+    "series": "dua-of-the-day",
+    "objective": "saves",
+    "format": "dua-card",
+    "targetDurationSec": 0,
+    "technicalDepth": "beginner",
+    "voiceover": false,
+    "research": "not-required",
+    "constraints": [],
+    "queueId": "q049-dua-of-musa",
+    "backlogId": null,
+    "writer": "queue"
+  },
+  "coreInsight": "In Ta-Ha 20:25-28 Musa asks Allah to expand his breast, ease his task and untie the knot from his tongue: a du'a for any hard conversation or task.",
+  "hooks": [
+    {
+      "text": "A du'a before a hard conversation",
+      "angle": "Benefit",
+      "scores": {
+        "specificity": 5,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 5
+      },
+      "notes": "Specific moment; the du'a fits it exactly."
+    },
+    {
+      "text": "Nervous about today?",
+      "angle": "Personal recognition",
+      "scores": {
+        "specificity": 4,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 5
+      },
+      "notes": "Good, less specific."
+    },
+    {
+      "text": "Musa's du'a",
+      "angle": "Name",
+      "scores": {
+        "specificity": 3,
+        "relevance": 4,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 5
+      },
+      "notes": "Familiar to some, opaque to others."
+    }
+  ],
+  "selectedHook": 0,
+  "selectionRationale": "Most relevant and clearest at a glance; the teaching pays it off.",
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "durationInFrames": 90,
+      "purpose": "Make the viewer pause.",
+      "onScreen": "A du'a before a hard conversation. / Arabic, meaning, transliteration",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "kicker": "DUA OF THE DAY",
+      "lines": [
+        {
+          "text": "A du'a before"
+        },
+        {
+          "text": "a hard"
+        },
+        {
+          "text": "conversation.",
+          "highlight": true
+        }
+      ],
+      "sub": "Arabic, meaning, transliteration"
+    },
+    {
+      "id": "dua",
+      "type": "source",
+      "durationInFrames": 150,
+      "purpose": "Teaching: the source, verbatim, with its reference.",
+      "onScreen": "quran:20:25-26 (pulled from the verified dataset)",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "kicker": "THE QUR'AN · TA-HA 20:25-26",
+      "ref": "quran:20:25-26",
+      "showTransliteration": true,
+      "resolved": {
+        "ref": "quran:20:25-26",
+        "collection": "quran",
+        "collectionName": "The Qur'an",
+        "kind": "quran",
+        "citation": "Qur'an 20:25-26",
+        "url": "https://quran.com/20/25-26",
+        "arabic": "قَالَ رَبِّ ٱشۡرَحۡ لِي صَدۡرِي ٢٥ وَيَسِّرۡ لِيٓ أَمۡرِي ٢٦",
+        "english": "[Moses] said, \"My Lord, expand for me my breast [with assurance] (25) And ease for me my task (26)",
+        "translation": "Saheeh International",
+        "grade": null,
+        "transliteration": "Qala rabbi ishrah lee sadree … Wayassir lee amree"
+      }
+    },
+    {
+      "id": "dua2",
+      "type": "source",
+      "durationInFrames": 150,
+      "purpose": "Teaching: the source, verbatim, with its reference.",
+      "onScreen": "quran:20:27-28 (pulled from the verified dataset)",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "kicker": "TA-HA 20:27-28 · CONTINUED",
+      "ref": "quran:20:27-28",
+      "showTransliteration": true,
+      "resolved": {
+        "ref": "quran:20:27-28",
+        "collection": "quran",
+        "collectionName": "The Qur'an",
+        "kind": "quran",
+        "citation": "Qur'an 20:27-28",
+        "url": "https://quran.com/20/27-28",
+        "arabic": "وَٱحۡلُلۡ عُقۡدَةࣰ مِّن لِّسَانِي ٢٧ يَفۡقَهُواْ قَوۡلِي ٢٨",
+        "english": "And untie the knot from my tongue (27) That they may understand my speech (28)",
+        "translation": "Saheeh International",
+        "grade": null,
+        "transliteration": "Waohlul AAuqdatan min lisanee … Yafqahoo qawlee"
+      }
+    },
+    {
+      "id": "context",
+      "type": "source",
+      "durationInFrames": 150,
+      "purpose": "Teaching: the source, verbatim, with its reference.",
+      "onScreen": "quran:20:24 (pulled from the verified dataset)",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "kicker": "CONTEXT · THE AYAH BEFORE",
+      "ref": "quran:20:24",
+      "resolved": {
+        "ref": "quran:20:24",
+        "collection": "quran",
+        "collectionName": "The Qur'an",
+        "kind": "quran",
+        "citation": "Qur'an 20:24",
+        "url": "https://quran.com/20/24",
+        "arabic": "ٱذۡهَبۡ إِلَىٰ فِرۡعَوۡنَ إِنَّهُۥ طَغَىٰ ٢٤",
+        "english": "Go to Pharaoh. Indeed, he has transgressed",
+        "translation": "Saheeh International",
+        "grade": null,
+        "transliteration": "Ithhab ila firAAawna innahu tagha"
+      }
+    },
+    {
+      "id": "moments",
+      "type": "cards",
+      "durationInFrames": 150,
+      "purpose": "Our suggestions, clearly ours.",
+      "onScreen": "WHEN TO SAY IT / Before an exam or interview · Before a hard conversation · Before you speak or present",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "kicker": "WHEN TO SAY IT",
+      "headline": [
+        {
+          "text": "Before the"
+        },
+        {
+          "text": "hard thing.",
+          "highlight": true
+        }
+      ],
+      "enter": "pop",
+      "popStart": 12,
+      "popStagger": 16,
+      "cards": [
+        {
+          "text": "Before an exam or interview",
+          "status": "pass",
+          "tag": "STUDY · WORK"
+        },
+        {
+          "text": "Before a hard conversation",
+          "status": "pass",
+          "tag": "FAMILY"
+        },
+        {
+          "text": "Before you speak or present",
+          "status": "pass",
+          "tag": "ANYTIME"
+        }
+      ]
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "durationInFrames": 150,
+      "purpose": "One action + a gentle CTA.",
+      "onScreen": "Ask Him to ease it. / Save this to learn it",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "lines": [
+        {
+          "text": "Ask Him to"
+        },
+        {
+          "text": "ease it.",
+          "highlight": true
+        }
+      ],
+      "cta": "Save this to learn it",
+      "ctaAt": 10,
+      "endCardAt": 20
+    }
+  ],
+  "cover": {
+    "kicker": "DUA OF THE DAY",
+    "headline": [
+      {
+        "text": "A du'a before"
+      },
+      {
+        "text": "the hard thing",
+        "highlight": true
+      }
+    ]
+  },
+  "caption": {
+    "opening": "The du'a Musa made when he was given a hard task.",
+    "body": [
+      "Ta-Ha 20:25-28: the Arabic, transliteration and meaning, then the ayah before it (20:24) for context.",
+      "Swipe for moments to say it."
+    ],
+    "cta": "Save this to learn it.",
+    "hashtags": [
+      "#IslamicReminder",
+      "#Dua",
+      "#DuaOfTheDay",
+      "#Quran"
+    ]
+  },
+  "primaryCta": {
+    "type": "save",
+    "text": "Save this to learn it"
+  },
+  "claims": [
+    {
+      "text": "What quran:20:25-26 says, quoted verbatim.",
+      "kind": "source",
+      "ref": "quran:20:25-26"
+    },
+    {
+      "text": "What quran:20:27-28 says, quoted verbatim.",
+      "kind": "source",
+      "ref": "quran:20:27-28"
+    },
+    {
+      "text": "What quran:20:24 says, quoted verbatim.",
+      "kind": "source",
+      "ref": "quran:20:24"
+    },
+    {
+      "text": "Suggested moments to say the du'a are our own.",
+      "kind": "reflection"
+    }
+  ],
+  "publish": {
+    "suggestedDate": "",
+    "notes": "Evergreen."
+  },
+  "repurposing": {
+    "carousel": [],
+    "followUpReel": "",
+    "linkedin": ""
+  },
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "style": {
+    "theme": "ink",
+    "layout": "framed",
+    "backdrop": "gradient",
+    "type": "sans",
+    "motion": "rise",
+    "music": "recitation"
+  },
+  "audio": {
+    "bed": null,
+    "bedVolume": 1,
+    "voiceover": null,
+    "voiceoverVolume": 1
+  },
+  "recitation": {
+    "off": true
+  },
+  "sources": [
+    {
+      "ref": "quran:20:25-26",
+      "citation": "Qur'an 20:25-26",
+      "url": "https://quran.com/20/25-26",
+      "translation": "Saheeh International",
+      "grade": null,
+      "english": "[Moses] said, \"My Lord, expand for me my breast [with assurance] (25) And ease for me my task (26)"
+    },
+    {
+      "ref": "quran:20:27-28",
+      "citation": "Qur'an 20:27-28",
+      "url": "https://quran.com/20/27-28",
+      "translation": "Saheeh International",
+      "grade": null,
+      "english": "And untie the knot from my tongue (27) That they may understand my speech (28)"
+    },
+    {
+      "ref": "quran:20:24",
+      "citation": "Qur'an 20:24",
+      "url": "https://quran.com/20/24",
+      "translation": "Saheeh International",
+      "grade": null,
+      "english": "Go to Pharaoh. Indeed, he has transgressed"
+    }
+  ]
+}
