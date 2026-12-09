@@ -43,11 +43,11 @@
     "pr": 49
   },
   "publish": {
-    "status": "pending",
-    "mediaId": null,
-    "permalink": null,
-    "publishedAt": null,
-    "attempts": 0,
+    "status": "published",
+    "mediaId": "17928061317448928",
+    "permalink": "https://www.instagram.com/p/Dgus2cblmxG/",
+    "publishedAt": "2026-12-09T13:37:25.178Z",
+    "attempts": 1,
     "lastError": null
   }
 }
