@@ -1,0 +1,212 @@
+{
+  "contentId": "deen-049-feed-and-greet",
+  "version": 1,
+  "generatedAt": "2026-12-09T19:31:45.582Z",
+  "pillar": "A: Qur'an & Hadith",
+  "format": "hadith-practice",
+  "objective": "shares",
+  "targetAudience": "Muslims who want a short, trustworthy daily reminder they can act on",
+  "topic": "Sahih al-Bukhari 12: feed people and greet those you know and don't know",
+  "coreInsight": "In Sahih al-Bukhari 12 the Prophet ﷺ answers which qualities of Islam are good: feeding people and greeting those you know and those you don't.",
+  "hookVariants": [
+    {
+      "text": "Two good deeds anyone can do",
+      "angle": "Benefit",
+      "scores": {
+        "specificity": 4,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 5
+      },
+      "total": 23
+    },
+    {
+      "text": "Greeting strangers? Yes.",
+      "angle": "Curiosity",
+      "scores": {
+        "specificity": 4,
+        "relevance": 4,
+        "curiosity": 5,
+        "credibility": 5,
+        "comprehension": 4
+      },
+      "total": 22
+    },
+    {
+      "text": "What makes Islam good to see?",
+      "angle": "Question",
+      "scores": {
+        "specificity": 3,
+        "relevance": 4,
+        "curiosity": 4,
+        "credibility": 4,
+        "comprehension": 4
+      },
+      "total": 19
+    }
+  ],
+  "selectedHook": "Two good deeds anyone can do",
+  "selectionRationale": "Most relevant and clearest at a glance; the teaching pays it off.",
+  "script": [
+    {
+      "scene": "hook",
+      "onScreen": "Two good deeds anyone can do today. / Straight from a hadith.",
+      "voiceover": null
+    },
+    {
+      "scene": "hadith",
+      "onScreen": "bukhari:12 (pulled from the verified dataset)",
+      "voiceover": null
+    },
+    {
+      "scene": "practice",
+      "onScreen": "TRY THIS TODAY / Buy or share a meal with someone in need · Say salam to someone you don't know · Bring food for colleagues or classmates",
+      "voiceover": null
+    },
+    {
+      "scene": "takeaway",
+      "onScreen": "Share food. Spread salam. / Share it with a friend",
+      "voiceover": null
+    }
+  ],
+  "sceneTimings": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "startFrame": 0,
+      "endFrame": 90,
+      "startSec": 0,
+      "endSec": 3
+    },
+    {
+      "id": "hadith",
+      "type": "source",
+      "startFrame": 90,
+      "endFrame": 480,
+      "startSec": 3,
+      "endSec": 16
+    },
+    {
+      "id": "practice",
+      "type": "checklist",
+      "startFrame": 480,
+      "endFrame": 776,
+      "startSec": 16,
+      "endSec": 25.87
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "startFrame": 776,
+      "endFrame": 1106,
+      "startSec": 25.87,
+      "endSec": 36.87
+    }
+  ],
+  "caption": "Two good deeds you can do before the day ends.\n\nSahih al-Bukhari 12: asked which qualities of Islam are good, the Prophet ﷺ answered: feeding (the poor) and greeting those you know and those you don't.\n\nTry this today:\n→ share a meal with someone in need\n→ say salam to someone you don't know\n→ bring food for colleagues or classmates\n\nShare it with a friend.\n\n📖 Sources\n• Sahih al-Bukhari 12 (Sahih, tr. Muhsin Khan) — sunnah.com/bukhari:12\nFull text: Narrated 'Abdullah bin 'Amr: A man asked the Prophet (ﷺ) , \"What sort of deeds or (what qualities of) Islam are good?\" The Prophet (ﷺ) replied, 'To feed (the poor) and greet those whom you know and those whom you do not Know (See Hadith No)\n• Recitation: Qur'an 76:8-9 — Mahmoud Khalil Al-Husary (EveryAyah.com) — quran.com/76/8-9\n\n#IslamicReminder #Hadith #Salam #Sadaqah",
+  "hashtags": [
+    "#IslamicReminder",
+    "#Hadith",
+    "#Salam",
+    "#Sadaqah"
+  ],
+  "primaryCta": {
+    "type": "share",
+    "text": "Share it with a friend"
+  },
+  "coverHeadline": "Feed and greet",
+  "sources": [
+    {
+      "ref": "bukhari:12",
+      "citation": "Sahih al-Bukhari 12",
+      "url": "https://sunnah.com/bukhari:12",
+      "translation": "Muhsin Khan",
+      "grade": "Sahih",
+      "english": "Narrated 'Abdullah bin 'Amr: A man asked the Prophet (ﷺ) , \"What sort of deeds or (what qualities of) Islam are good?\" The Prophet (ﷺ) replied, 'To feed (the poor) and greet those whom you know and those whom you do not Know (See Hadith No)"
+    }
+  ],
+  "sourcesNote": "Quotes pulled verbatim from the pinned datasets in sources/sources.json; everything else is our own reflection.",
+  "claims": [
+    {
+      "text": "What bukhari:12 says, quoted verbatim.",
+      "kind": "source",
+      "ref": "bukhari:12"
+    },
+    {
+      "text": "The three ways to practise the hadith are our suggestions.",
+      "kind": "reflection"
+    }
+  ],
+  "estimatedDurationSec": 36.87,
+  "dimensions": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "dependencies": {
+    "fonts": [
+      "public/fonts/InterDisplay-Bold.otf",
+      "public/fonts/InterDisplay-SemiBold.otf",
+      "public/fonts/Inter-Regular.otf",
+      "public/fonts/Inter-Medium.otf",
+      "public/fonts/Inter-SemiBold.otf",
+      "public/fonts/DejaVuSansMono.ttf",
+      "public/fonts/DejaVuSansMono-Bold.ttf"
+    ],
+    "audio": [
+      "public/audio/deen-049-feed-and-greet-bed.wav"
+    ],
+    "externalServices": []
+  },
+  "files": {
+    "reel": "output/reels/deen-049-feed-and-greet.mp4",
+    "cover": "output/covers/deen-049-feed-and-greet.png",
+    "caption": "output/captions/deen-049-feed-and-greet.txt",
+    "storyboard": "output/storyboards/deen-049-feed-and-greet.md",
+    "subtitles": "output/storyboards/deen-049-feed-and-greet.srt"
+  },
+  "qa": {
+    "status": "automated-passed",
+    "ranAt": "2026-12-09T19:31:53.571Z",
+    "errors": 0,
+    "warnings": 0,
+    "report": "output/qa/deen-049-feed-and-greet/report.md",
+    "manualChecks": {
+      "status": "pending",
+      "items": [
+        "Open every source link (quran.com / sunnah.com) and confirm the quote, reference and translation match what is on screen.",
+        "Read our own words (hook, reflection, caption) once more: nothing is attributed to Allah or the Prophet ﷺ that is not in the quoted source, and nothing reads as a ruling.",
+        "Watch the full MP4 at normal speed on a phone (pacing, readability, transitions) and listen to the recitation: it starts cleanly and is never cut.",
+        "Read the caption once more in Instagram's composer before posting."
+      ]
+    }
+  },
+  "approval": {
+    "status": "pending",
+    "approvedBy": null,
+    "approvedAt": null
+  },
+  "suggestedPublicationDate": "",
+  "publishNotes": "Evergreen.",
+  "repurposing": {
+    "carousel": [],
+    "followUpReel": "",
+    "linkedin": ""
+  },
+  "metricsToCapture": [
+    "reach",
+    "non_follower_reach",
+    "plays",
+    "avg_watch_time_sec",
+    "avg_watch_time_pct_of_duration",
+    "skip_rate (if shown)",
+    "shares",
+    "saves",
+    "comments_meaningful (manually counted)",
+    "profile_visits",
+    "follows",
+    "production_time_min"
+  ],
+  "performance": null
+}
