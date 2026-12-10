@@ -1,0 +1,52 @@
+{
+  "id": "deen-050-getting-ready-for-jumuah",
+  "createdAt": "2026-12-10T18:42:25.572Z",
+  "kind": "carousel",
+  "release": {
+    "tag": "reel-deen-050-getting-ready-for-jumuah",
+    "cover": "deen-050-getting-ready-for-jumuah.jpg",
+    "contactSheet": "deen-050-getting-ready-for-jumuah-contact-sheet.png",
+    "slides": [
+      "deen-050-getting-ready-for-jumuah-slide-01.jpg",
+      "deen-050-getting-ready-for-jumuah-slide-02.jpg",
+      "deen-050-getting-ready-for-jumuah-slide-03.jpg",
+      "deen-050-getting-ready-for-jumuah-slide-04.jpg",
+      "deen-050-getting-ready-for-jumuah-slide-05.jpg",
+      "deen-050-getting-ready-for-jumuah-slide-06.jpg"
+    ]
+  },
+  "sha256": {
+    "cover": "15ed3b96b3c8b1165fef60f9f629a4572ae897ce9e1ccfd754ea688615f46eb2",
+    "slides": [
+      "15ed3b96b3c8b1165fef60f9f629a4572ae897ce9e1ccfd754ea688615f46eb2",
+      "0d1f2adb2cf0aaf91264cdc4a41fc1b33fcf3b139c82a292fdb5cef28e49d729",
+      "5a230e8681a59efc06755655f5e6625209db8c944f2a33ef595eed7127a8a488",
+      "cc6fbba9a576939031ce843c96c445878d464b6ae640c7edd1a28a68fe1efc64",
+      "711ed23df2cfa0e080ff54f2926229a73ce4089e958e156053e3cd7e1e0947e9",
+      "3f1f983e6e28ff4a80812a466ba4f66cceb1db19a788f797ac914ab6aac1d7d1"
+    ]
+  },
+  "durationSec": null,
+  "qa": {
+    "status": "automated-passed",
+    "errors": 0,
+    "warnings": 0,
+    "checks": 30
+  },
+  "critic": null,
+  "needsAttention": false,
+  "attentionReasons": [],
+  "approval": {
+    "status": "pending",
+    "approvedBy": null,
+    "approvedAt": null
+  },
+  "publish": {
+    "status": "pending",
+    "mediaId": null,
+    "permalink": null,
+    "publishedAt": null,
+    "attempts": 0,
+    "lastError": null
+  }
+}

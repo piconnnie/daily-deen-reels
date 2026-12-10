@@ -1,0 +1,236 @@
+{
+  "contentId": "deen-050-getting-ready-for-jumuah",
+  "version": 1,
+  "generatedAt": "2026-12-10T18:42:19.589Z",
+  "pillar": "F: Islamic Calendar & Occasions",
+  "format": "check-in",
+  "objective": "saves",
+  "targetAudience": "Muslims who want a short, trustworthy daily reminder they can act on",
+  "topic": "Sahih al-Bukhari 883: getting ready for Jumu'ah",
+  "coreInsight": "Sahih al-Bukhari 883 describes how to come to Jumu'ah: bathe, purify, use oil or perfume, don't separate two people, pray what is written for you, and listen quietly to the khutbah.",
+  "hookVariants": [
+    {
+      "text": "How do you arrive at Jumu'ah?",
+      "angle": "Question",
+      "scores": {
+        "specificity": 4,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 5
+      },
+      "total": 23
+    },
+    {
+      "text": "Jumu'ah, step by step",
+      "angle": "Practical",
+      "scores": {
+        "specificity": 4,
+        "relevance": 4,
+        "curiosity": 3,
+        "credibility": 5,
+        "comprehension": 5
+      },
+      "total": 21
+    },
+    {
+      "text": "Rushing in late again?",
+      "angle": "Personal recognition",
+      "scores": {
+        "specificity": 4,
+        "relevance": 4,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 5
+      },
+      "total": 22
+    }
+  ],
+  "selectedHook": "How do you arrive at Jumu'ah?",
+  "selectionRationale": "Most relevant and gentle; invites a check-in without guilt.",
+  "script": [
+    {
+      "scene": "hook",
+      "onScreen": "How do you arrive at Jumu'ah? / A Friday check-in.",
+      "voiceover": null
+    },
+    {
+      "scene": "hadith",
+      "onScreen": "bukhari:883 (pulled from the verified dataset)",
+      "voiceover": null
+    },
+    {
+      "scene": "hadith2",
+      "onScreen": "bukhari:883 (pulled from the verified dataset)",
+      "voiceover": null
+    },
+    {
+      "scene": "practice",
+      "onScreen": "CHECK-IN / Did I bathe and prepare, not just rush? · Did I wear something clean and smell good? · Did I find a space without squeezing between people? · Did I pray before the khutbah began? · Did I listen with my phone away?",
+      "voiceover": null
+    },
+    {
+      "scene": "reflection",
+      "onScreen": "REFLECTION / Why it matters / This hadith turns Jumu'ah into something we prepare for, not something we squeeze in. Pick the one step you usually skip, and give it attention this Friday.",
+      "voiceover": null
+    },
+    {
+      "scene": "takeaway",
+      "onScreen": "Prepare for it. Then be present. / Save this for next Friday",
+      "voiceover": null
+    }
+  ],
+  "sceneTimings": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "startFrame": 0,
+      "endFrame": 90,
+      "startSec": 0,
+      "endSec": 3
+    },
+    {
+      "id": "hadith",
+      "type": "source",
+      "startFrame": 90,
+      "endFrame": 240,
+      "startSec": 3,
+      "endSec": 8
+    },
+    {
+      "id": "hadith2",
+      "type": "source",
+      "startFrame": 240,
+      "endFrame": 390,
+      "startSec": 8,
+      "endSec": 13
+    },
+    {
+      "id": "practice",
+      "type": "checklist",
+      "startFrame": 390,
+      "endFrame": 540,
+      "startSec": 13,
+      "endSec": 18
+    },
+    {
+      "id": "reflection",
+      "type": "reflection",
+      "startFrame": 540,
+      "endFrame": 690,
+      "startSec": 18,
+      "endSec": 23
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "startFrame": 690,
+      "endFrame": 840,
+      "startSec": 23,
+      "endSec": 28
+    }
+  ],
+  "caption": "Jumu'ah Mubarak. How do you usually arrive at Jumu'ah?\n\nSahih al-Bukhari 883 describes coming to Jumu'ah prepared: bathing, purifying, perfume, not separating two people, praying, then listening quietly to the khutbah.\n\nSwipe for five check-in questions, and pick the one you usually skip.\n\nSave this for next Friday.\n\n📖 Sources\n• Sahih al-Bukhari 883 (Sahih, tr. Muhsin Khan) — sunnah.com/bukhari:883\nFull text: Narrated Salman-Al-Farsi: The Prophet (ﷺ) said, \"Whoever takes a bath on Friday, purifies himself as much as he can, then uses his (hair) oil or perfumes himself with the scent of his house, then proceeds (for the Jumua prayer) and does not separate two persons sitting together (in the mosque), then prays as much as (Allah has) written for him and then remains silent while the Imam is delivering the Khutba, his sins in-between the present and the last Friday would be forgiven\n\n#IslamicReminder #JumuahMubarak #Friday #Hadith",
+  "hashtags": [
+    "#IslamicReminder",
+    "#JumuahMubarak",
+    "#Friday",
+    "#Hadith"
+  ],
+  "primaryCta": {
+    "type": "save",
+    "text": "Save this for next Friday"
+  },
+  "coverHeadline": "Getting ready for Jumu'ah",
+  "sources": [
+    {
+      "ref": "bukhari:883",
+      "citation": "Sahih al-Bukhari 883",
+      "url": "https://sunnah.com/bukhari:883",
+      "translation": "Muhsin Khan",
+      "grade": "Sahih",
+      "english": "Narrated Salman-Al-Farsi: The Prophet (ﷺ) said, \"Whoever takes a bath on Friday, purifies himself as much as he can, then uses his (hair) oil or perfumes himself with the scent of his house, then proceeds (for the Jumua prayer) and does not separate two persons sitting together (in the mosque), then prays as much as (Allah has) written for him and then remains silent while the Imam is delivering the Khutba, his sins in-between the present and the last Friday would be forgiven"
+    }
+  ],
+  "sourcesNote": "Quotes pulled verbatim from the pinned datasets in sources/sources.json; everything else is our own reflection.",
+  "claims": [
+    {
+      "text": "What bukhari:883 says, quoted verbatim.",
+      "kind": "source",
+      "ref": "bukhari:883"
+    },
+    {
+      "text": "The check-in questions and reflection are our own.",
+      "kind": "reflection"
+    }
+  ],
+  "estimatedDurationSec": 28,
+  "dimensions": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "dependencies": {
+    "fonts": [
+      "public/fonts/InterDisplay-Bold.otf",
+      "public/fonts/InterDisplay-SemiBold.otf",
+      "public/fonts/Inter-Regular.otf",
+      "public/fonts/Inter-Medium.otf",
+      "public/fonts/Inter-SemiBold.otf",
+      "public/fonts/DejaVuSansMono.ttf",
+      "public/fonts/DejaVuSansMono-Bold.ttf"
+    ],
+    "audio": [],
+    "externalServices": []
+  },
+  "files": {
+    "reel": "output/reels/deen-050-getting-ready-for-jumuah.mp4",
+    "cover": "output/covers/deen-050-getting-ready-for-jumuah.png",
+    "caption": "output/captions/deen-050-getting-ready-for-jumuah.txt",
+    "storyboard": "output/storyboards/deen-050-getting-ready-for-jumuah.md",
+    "subtitles": "output/storyboards/deen-050-getting-ready-for-jumuah.srt"
+  },
+  "qa": {
+    "status": "automated-passed",
+    "ranAt": "2026-12-10T18:42:25.516Z",
+    "errors": 0,
+    "warnings": 0,
+    "report": "output/qa/deen-050-getting-ready-for-jumuah/report.md",
+    "manualChecks": {
+      "status": "pending",
+      "items": [
+        "Open every source link (quran.com / sunnah.com) and confirm the quote, reference and translation match what is on screen.",
+        "Read our own words (hook, reflection, caption) once more: nothing is attributed to Allah or the Prophet ﷺ that is not in the quoted source, and nothing reads as a ruling.",
+        "Watch the full MP4 at normal speed on a phone (pacing, readability, transitions) and listen to the recitation: it starts cleanly and is never cut.",
+        "Read the caption once more in Instagram's composer before posting."
+      ]
+    }
+  },
+  "approval": {
+    "status": "pending",
+    "approvedBy": null,
+    "approvedAt": null
+  },
+  "suggestedPublicationDate": "",
+  "publishNotes": "Evergreen.",
+  "repurposing": {
+    "carousel": [],
+    "followUpReel": "",
+    "linkedin": ""
+  },
+  "metricsToCapture": [
+    "reach",
+    "non_follower_reach",
+    "plays",
+    "avg_watch_time_sec",
+    "avg_watch_time_pct_of_duration",
+    "skip_rate (if shown)",
+    "shares",
+    "saves",
+    "comments_meaningful (manually counted)",
+    "profile_visits",
+    "follows",
+    "production_time_min"
+  ],
+  "performance": null
+}
