@@ -1,0 +1,38 @@
+{
+  "id": "deen-049-feed-and-greet",
+  "createdAt": "2026-12-09T19:31:53.629Z",
+  "kind": "reel",
+  "release": {
+    "tag": "reel-deen-049-feed-and-greet",
+    "cover": "deen-049-feed-and-greet.jpg",
+    "contactSheet": "deen-049-feed-and-greet-contact-sheet.png",
+    "video": "deen-049-feed-and-greet.mp4"
+  },
+  "sha256": {
+    "video": "89871d54bbf414ac9d3b03319c4f1cc2b661bdcce5b0cf803221987c1f69ec1b",
+    "cover": "a07b39c22047150f6d6902b55c396801cbbb8898f68c8ee51f1a004c6283a957"
+  },
+  "durationSec": 36.87,
+  "qa": {
+    "status": "automated-passed",
+    "errors": 0,
+    "warnings": 0,
+    "checks": 49
+  },
+  "critic": null,
+  "needsAttention": false,
+  "attentionReasons": [],
+  "approval": {
+    "status": "pending",
+    "approvedBy": null,
+    "approvedAt": null
+  },
+  "publish": {
+    "status": "pending",
+    "mediaId": null,
+    "permalink": null,
+    "publishedAt": null,
+    "attempts": 0,
+    "lastError": null
+  }
+}

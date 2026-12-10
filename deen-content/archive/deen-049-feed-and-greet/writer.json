@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-09",
+  "writer": "queue",
+  "plan": {
+    "from": "draft",
+    "backlogId": "t007",
+    "pillar": "A",
+    "pillarName": "A: Qur'an & Hadith",
+    "format": "hadith-practice",
+    "research": false
+  },
+  "reelId": "deen-049-feed-and-greet",
+  "rounds": [],
+  "finalCritic": null,
+  "needsAttention": false,
+  "estimatedCostUsd": 0
+}
