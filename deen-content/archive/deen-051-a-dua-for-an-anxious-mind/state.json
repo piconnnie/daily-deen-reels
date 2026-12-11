@@ -1,0 +1,38 @@
+{
+  "id": "deen-051-a-dua-for-an-anxious-mind",
+  "createdAt": "2026-12-11T19:57:29.905Z",
+  "kind": "reel",
+  "release": {
+    "tag": "reel-deen-051-a-dua-for-an-anxious-mind",
+    "cover": "deen-051-a-dua-for-an-anxious-mind.jpg",
+    "contactSheet": "deen-051-a-dua-for-an-anxious-mind-contact-sheet.png",
+    "video": "deen-051-a-dua-for-an-anxious-mind.mp4"
+  },
+  "sha256": {
+    "video": "c8ebd4426b828c7e76043c6cf0825706607802445c77c29a4aebb2220c72ab9e",
+    "cover": "9a215bb27d0a4d346dc950e8f95386e8b84ef41fdea9918f4b5013204c9be5af"
+  },
+  "durationSec": 28,
+  "qa": {
+    "status": "automated-passed",
+    "errors": 0,
+    "warnings": 0,
+    "checks": 49
+  },
+  "critic": null,
+  "needsAttention": false,
+  "attentionReasons": [],
+  "approval": {
+    "status": "pending",
+    "approvedBy": null,
+    "approvedAt": null
+  },
+  "publish": {
+    "status": "pending",
+    "mediaId": null,
+    "permalink": null,
+    "publishedAt": null,
+    "attempts": 0,
+    "lastError": null
+  }
+}
