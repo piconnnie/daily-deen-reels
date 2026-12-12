@@ -1,0 +1,212 @@
+{
+  "contentId": "deen-051-a-dua-for-an-anxious-mind",
+  "version": 1,
+  "generatedAt": "2026-12-11T19:57:23.211Z",
+  "pillar": "D: Dua & Dhikr",
+  "format": "dua",
+  "objective": "saves",
+  "targetAudience": "Muslims who want a short, trustworthy daily reminder they can act on",
+  "topic": "Sahih al-Bukhari 6369: seeking refuge from worry and grief",
+  "coreInsight": "In Sahih al-Bukhari 6369 the Prophet ﷺ used to seek refuge with Allah from worry and grief, incapacity and laziness, cowardice and miserliness, heavy debt and being overpowered.",
+  "hookVariants": [
+    {
+      "text": "A du'a for an anxious mind",
+      "angle": "Benefit",
+      "scores": {
+        "specificity": 4,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 5
+      },
+      "total": 23
+    },
+    {
+      "text": "Worried about everything lately?",
+      "angle": "Personal recognition",
+      "scores": {
+        "specificity": 4,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 5
+      },
+      "total": 23
+    },
+    {
+      "text": "He ﷺ used to say this",
+      "angle": "Curiosity",
+      "scores": {
+        "specificity": 3,
+        "relevance": 4,
+        "curiosity": 5,
+        "credibility": 5,
+        "comprehension": 4
+      },
+      "total": 21
+    }
+  ],
+  "selectedHook": "A du'a for an anxious mind",
+  "selectionRationale": "Most relevant and clearest at a glance; the teaching pays it off.",
+  "script": [
+    {
+      "scene": "hook",
+      "onScreen": "A du'a for an anxious mind. / The Prophet ﷺ used to say it.",
+      "voiceover": null
+    },
+    {
+      "scene": "dua",
+      "onScreen": "bukhari:6369 (pulled from the verified dataset)",
+      "voiceover": null
+    },
+    {
+      "scene": "moments",
+      "onScreen": "WHEN TO SAY IT / When worry keeps you awake · When a task feels too big · After your salah",
+      "voiceover": null
+    },
+    {
+      "scene": "takeaway",
+      "onScreen": "Hand your worry to Allah. / Save this du'a",
+      "voiceover": null
+    }
+  ],
+  "sceneTimings": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "startFrame": 0,
+      "endFrame": 90,
+      "startSec": 0,
+      "endSec": 3
+    },
+    {
+      "id": "dua",
+      "type": "source",
+      "startFrame": 90,
+      "endFrame": 510,
+      "startSec": 3,
+      "endSec": 17
+    },
+    {
+      "id": "moments",
+      "type": "cards",
+      "startFrame": 510,
+      "endFrame": 690,
+      "startSec": 17,
+      "endSec": 23
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "startFrame": 690,
+      "endFrame": 840,
+      "startSec": 23,
+      "endSec": 28
+    }
+  ],
+  "caption": "A du'a the Prophet ﷺ used to say, for the days your mind won't settle.\n\nSahih al-Bukhari 6369: refuge from worry and grief, incapacity and laziness, cowardice and miserliness, heavy debt and being overpowered by others.\n\nSay it when worry keeps you awake, before a task you keep putting off, or after your salah.\n\nSave this du'a.\n\n📖 Sources\n• Sahih al-Bukhari 6369 (Sahih, tr. Muhsin Khan) — sunnah.com/bukhari:6369\nFull text: Narrated Anas bin Malik: The Prophet (ﷺ) used to say, \"O Allah! I seek refuge with You from worry and grief, from incapacity and laziness, from cowardice and miserliness, from being heavily in debt and from being overpowered by (other) men.\" (See Hadith No)\n• Recitation: Qur'an 9:51 — Mohamed Siddiq Al-Minshawi (Murattal) (EveryAyah.com) — quran.com/9/51\n\n#IslamicReminder #Dua #DuaOfTheDay #Hadith",
+  "hashtags": [
+    "#IslamicReminder",
+    "#Dua",
+    "#DuaOfTheDay",
+    "#Hadith"
+  ],
+  "primaryCta": {
+    "type": "save",
+    "text": "Save this du'a"
+  },
+  "coverHeadline": "A du'a for an anxious mind",
+  "sources": [
+    {
+      "ref": "bukhari:6369",
+      "citation": "Sahih al-Bukhari 6369",
+      "url": "https://sunnah.com/bukhari:6369",
+      "translation": "Muhsin Khan",
+      "grade": "Sahih",
+      "english": "Narrated Anas bin Malik: The Prophet (ﷺ) used to say, \"O Allah! I seek refuge with You from worry and grief, from incapacity and laziness, from cowardice and miserliness, from being heavily in debt and from being overpowered by (other) men.\" (See Hadith No)"
+    }
+  ],
+  "sourcesNote": "Quotes pulled verbatim from the pinned datasets in sources/sources.json; everything else is our own reflection.",
+  "claims": [
+    {
+      "text": "What bukhari:6369 says, quoted verbatim.",
+      "kind": "source",
+      "ref": "bukhari:6369"
+    },
+    {
+      "text": "Suggested moments to say the du'a are our own suggestions.",
+      "kind": "reflection"
+    }
+  ],
+  "estimatedDurationSec": 28,
+  "dimensions": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "dependencies": {
+    "fonts": [
+      "public/fonts/InterDisplay-Bold.otf",
+      "public/fonts/InterDisplay-SemiBold.otf",
+      "public/fonts/Inter-Regular.otf",
+      "public/fonts/Inter-Medium.otf",
+      "public/fonts/Inter-SemiBold.otf",
+      "public/fonts/DejaVuSansMono.ttf",
+      "public/fonts/DejaVuSansMono-Bold.ttf"
+    ],
+    "audio": [
+      "public/audio/deen-051-a-dua-for-an-anxious-mind-bed.wav"
+    ],
+    "externalServices": []
+  },
+  "files": {
+    "reel": "output/reels/deen-051-a-dua-for-an-anxious-mind.mp4",
+    "cover": "output/covers/deen-051-a-dua-for-an-anxious-mind.png",
+    "caption": "output/captions/deen-051-a-dua-for-an-anxious-mind.txt",
+    "storyboard": "output/storyboards/deen-051-a-dua-for-an-anxious-mind.md",
+    "subtitles": "output/storyboards/deen-051-a-dua-for-an-anxious-mind.srt"
+  },
+  "qa": {
+    "status": "automated-passed",
+    "ranAt": "2026-12-11T19:57:29.845Z",
+    "errors": 0,
+    "warnings": 0,
+    "report": "output/qa/deen-051-a-dua-for-an-anxious-mind/report.md",
+    "manualChecks": {
+      "status": "pending",
+      "items": [
+        "Open every source link (quran.com / sunnah.com) and confirm the quote, reference and translation match what is on screen.",
+        "Read our own words (hook, reflection, caption) once more: nothing is attributed to Allah or the Prophet ﷺ that is not in the quoted source, and nothing reads as a ruling.",
+        "Watch the full MP4 at normal speed on a phone (pacing, readability, transitions) and listen to the recitation: it starts cleanly and is never cut.",
+        "Read the caption once more in Instagram's composer before posting."
+      ]
+    }
+  },
+  "approval": {
+    "status": "pending",
+    "approvedBy": null,
+    "approvedAt": null
+  },
+  "suggestedPublicationDate": "",
+  "publishNotes": "Evergreen.",
+  "repurposing": {
+    "carousel": [],
+    "followUpReel": "",
+    "linkedin": ""
+  },
+  "metricsToCapture": [
+    "reach",
+    "non_follower_reach",
+    "plays",
+    "avg_watch_time_sec",
+    "avg_watch_time_pct_of_duration",
+    "skip_rate (if shown)",
+    "shares",
+    "saves",
+    "comments_meaningful (manually counted)",
+    "profile_visits",
+    "follows",
+    "production_time_min"
+  ],
+  "performance": null
+}
