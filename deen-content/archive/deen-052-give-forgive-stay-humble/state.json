@@ -1,0 +1,50 @@
+{
+  "id": "deen-052-give-forgive-stay-humble",
+  "createdAt": "2026-12-12T18:41:54.063Z",
+  "kind": "carousel",
+  "release": {
+    "tag": "reel-deen-052-give-forgive-stay-humble",
+    "cover": "deen-052-give-forgive-stay-humble.jpg",
+    "contactSheet": "deen-052-give-forgive-stay-humble-contact-sheet.png",
+    "slides": [
+      "deen-052-give-forgive-stay-humble-slide-01.jpg",
+      "deen-052-give-forgive-stay-humble-slide-02.jpg",
+      "deen-052-give-forgive-stay-humble-slide-03.jpg",
+      "deen-052-give-forgive-stay-humble-slide-04.jpg",
+      "deen-052-give-forgive-stay-humble-slide-05.jpg"
+    ]
+  },
+  "sha256": {
+    "cover": "7f015f70afe8bb04952fd6abac159262ec4a0e499a51859c97eccc55941b0203",
+    "slides": [
+      "7f015f70afe8bb04952fd6abac159262ec4a0e499a51859c97eccc55941b0203",
+      "cc3eb4dadb010a15fe70d2661372bb776d90e602b12e8d9708f04a659b8d5e95",
+      "87b61459c5ed78ff1b5ce3087aa8ac52dcbeef483f78584f74907124766e82ad",
+      "af90fc00122b52966546d690ef35630a009cd9f4e762ab33d50955740777d822",
+      "8368d4e5c6eaedfeca9b210e6da66afb6e2c62643e073055cdf97944e316bd7c"
+    ]
+  },
+  "durationSec": null,
+  "qa": {
+    "status": "automated-passed",
+    "errors": 0,
+    "warnings": 0,
+    "checks": 30
+  },
+  "critic": null,
+  "needsAttention": false,
+  "attentionReasons": [],
+  "approval": {
+    "status": "pending",
+    "approvedBy": null,
+    "approvedAt": null
+  },
+  "publish": {
+    "status": "pending",
+    "mediaId": null,
+    "permalink": null,
+    "publishedAt": null,
+    "attempts": 0,
+    "lastError": null
+  }
+}
