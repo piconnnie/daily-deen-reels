@@ -1,0 +1,199 @@
+{
+  "contentId": "deen-053-before-you-reply",
+  "version": 1,
+  "generatedAt": "2026-12-13T20:28:32.392Z",
+  "pillar": "A: Qur'an & Hadith",
+  "format": "before-you-scroll",
+  "objective": "reach",
+  "targetAudience": "Muslims who want a short, trustworthy daily reminder they can act on",
+  "topic": "Al-Furqan 25:63: answering harshness with peace",
+  "coreInsight": "Al-Furqan 25:63 describes the servants of the Most Merciful: they walk on the earth easily, and when the ignorant address them harshly, they answer with words of peace.",
+  "hookVariants": [
+    {
+      "text": "Before you reply to that comment…",
+      "angle": "Timely",
+      "scores": {
+        "specificity": 5,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 5
+      },
+      "total": 24
+    },
+    {
+      "text": "Not every comment needs a comeback",
+      "angle": "Reframe",
+      "scores": {
+        "specificity": 4,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 5
+      },
+      "total": 23
+    },
+    {
+      "text": "How the servants of the Most Merciful reply",
+      "angle": "Curiosity",
+      "scores": {
+        "specificity": 4,
+        "relevance": 4,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 3
+      },
+      "total": 20
+    }
+  ],
+  "selectedHook": "Before you reply to that comment…",
+  "selectionRationale": "Most relevant and clearest at a glance; the teaching pays it off.",
+  "script": [
+    {
+      "scene": "hook",
+      "onScreen": "Before you reply to that comment… / Read this ayah first.",
+      "voiceover": null
+    },
+    {
+      "scene": "ayah",
+      "onScreen": "quran:25:63 (pulled from the verified dataset)",
+      "voiceover": null
+    },
+    {
+      "scene": "takeaway",
+      "onScreen": "Answer with peace, or let it go. / Save this for the next heated thread",
+      "voiceover": null
+    }
+  ],
+  "sceneTimings": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "startFrame": 0,
+      "endFrame": 90,
+      "startSec": 0,
+      "endSec": 3
+    },
+    {
+      "id": "ayah",
+      "type": "source",
+      "startFrame": 90,
+      "endFrame": 548,
+      "startSec": 3,
+      "endSec": 18.27
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "startFrame": 548,
+      "endFrame": 698,
+      "startSec": 18.27,
+      "endSec": 23.27
+    }
+  ],
+  "caption": "Before you reply to that comment, read this.\n\nAl-Furqan 25:63 describes the servants of the Most Merciful: when the ignorant address them harshly, they say words of peace.\n\nNext heated thread: answer with peace, or let it go.\n\nSave this for the next heated thread.\n\n📖 Sources\n• Qur'an 25:63 (tr. Saheeh International) — quran.com/25/63\n• Recitation: Qur'an 25:63 — Mishary Rashid Alafasy (EveryAyah.com) — quran.com/25/63\n\n#IslamicReminder #Quran #BeforeYouScroll #Akhlaq",
+  "hashtags": [
+    "#IslamicReminder",
+    "#Quran",
+    "#BeforeYouScroll",
+    "#Akhlaq"
+  ],
+  "primaryCta": {
+    "type": "save",
+    "text": "Save this for the next heated thread"
+  },
+  "coverHeadline": "Before you reply",
+  "sources": [
+    {
+      "ref": "quran:25:63",
+      "citation": "Qur'an 25:63",
+      "url": "https://quran.com/25/63",
+      "translation": "Saheeh International",
+      "grade": null,
+      "english": "And the servants of the Most Merciful are those who walk upon the earth easily, and when the ignorant address them [harshly], they say [words of] peace"
+    }
+  ],
+  "sourcesNote": "Quotes pulled verbatim from the pinned datasets in sources/sources.json; everything else is our own reflection.",
+  "claims": [
+    {
+      "text": "What quran:25:63 says, quoted verbatim.",
+      "kind": "source",
+      "ref": "quran:25:63"
+    },
+    {
+      "text": "Applying the ayah to online replies is our reflection.",
+      "kind": "reflection"
+    }
+  ],
+  "estimatedDurationSec": 23.27,
+  "dimensions": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "dependencies": {
+    "fonts": [
+      "public/fonts/InterDisplay-Bold.otf",
+      "public/fonts/InterDisplay-SemiBold.otf",
+      "public/fonts/Inter-Regular.otf",
+      "public/fonts/Inter-Medium.otf",
+      "public/fonts/Inter-SemiBold.otf",
+      "public/fonts/DejaVuSansMono.ttf",
+      "public/fonts/DejaVuSansMono-Bold.ttf"
+    ],
+    "audio": [
+      "public/audio/deen-053-before-you-reply-bed.wav"
+    ],
+    "externalServices": []
+  },
+  "files": {
+    "reel": "output/reels/deen-053-before-you-reply.mp4",
+    "cover": "output/covers/deen-053-before-you-reply.png",
+    "caption": "output/captions/deen-053-before-you-reply.txt",
+    "storyboard": "output/storyboards/deen-053-before-you-reply.md",
+    "subtitles": "output/storyboards/deen-053-before-you-reply.srt"
+  },
+  "qa": {
+    "status": "automated-passed",
+    "ranAt": "2026-12-13T20:28:37.224Z",
+    "errors": 0,
+    "warnings": 0,
+    "report": "output/qa/deen-053-before-you-reply/report.md",
+    "manualChecks": {
+      "status": "pending",
+      "items": [
+        "Open every source link (quran.com / sunnah.com) and confirm the quote, reference and translation match what is on screen.",
+        "Read our own words (hook, reflection, caption) once more: nothing is attributed to Allah or the Prophet ﷺ that is not in the quoted source, and nothing reads as a ruling.",
+        "Watch the full MP4 at normal speed on a phone (pacing, readability, transitions) and listen to the recitation: it starts cleanly and is never cut.",
+        "Read the caption once more in Instagram's composer before posting."
+      ]
+    }
+  },
+  "approval": {
+    "status": "pending",
+    "approvedBy": null,
+    "approvedAt": null
+  },
+  "suggestedPublicationDate": "",
+  "publishNotes": "Evergreen.",
+  "repurposing": {
+    "carousel": [],
+    "followUpReel": "",
+    "linkedin": ""
+  },
+  "metricsToCapture": [
+    "reach",
+    "non_follower_reach",
+    "plays",
+    "avg_watch_time_sec",
+    "avg_watch_time_pct_of_duration",
+    "skip_rate (if shown)",
+    "shares",
+    "saves",
+    "comments_meaningful (manually counted)",
+    "profile_visits",
+    "follows",
+    "production_time_min"
+  ],
+  "performance": null
+}

@@ -1,0 +1,38 @@
+{
+  "id": "deen-053-before-you-reply",
+  "createdAt": "2026-12-13T20:28:37.327Z",
+  "kind": "reel",
+  "release": {
+    "tag": "reel-deen-053-before-you-reply",
+    "cover": "deen-053-before-you-reply.jpg",
+    "contactSheet": "deen-053-before-you-reply-contact-sheet.png",
+    "video": "deen-053-before-you-reply.mp4"
+  },
+  "sha256": {
+    "video": "02a803a09984fcee5c0bcae19e5f239483936859858de4adee59fd459a56e5ed",
+    "cover": "dbdf8cc4d9e8f725aa150bcaf6fe88f90146e6f8ddb810a45b5bff5a726e79e6"
+  },
+  "durationSec": 23.27,
+  "qa": {
+    "status": "automated-passed",
+    "errors": 0,
+    "warnings": 0,
+    "checks": 49
+  },
+  "critic": null,
+  "needsAttention": false,
+  "attentionReasons": [],
+  "approval": {
+    "status": "pending",
+    "approvedBy": null,
+    "approvedAt": null
+  },
+  "publish": {
+    "status": "pending",
+    "mediaId": null,
+    "permalink": null,
+    "publishedAt": null,
+    "attempts": 0,
+    "lastError": null
+  }
+}
