@@ -1,0 +1,212 @@
+{
+  "contentId": "deen-054-when-no-one-notices",
+  "version": 1,
+  "generatedAt": "2026-12-14T19:50:38.464Z",
+  "pillar": "B: Heart-Softening Reminders",
+  "format": "heart-reminder",
+  "objective": "shares",
+  "targetAudience": "Muslims who want a short, trustworthy daily reminder they can act on",
+  "topic": "Al-Kahf 18:30: good done well is not lost",
+  "coreInsight": "Al-Kahf 18:30 says the reward of those who believe and do good deeds well is not lost, even when no one around us notices the effort.",
+  "hookVariants": [
+    {
+      "text": "When no one notices your effort",
+      "angle": "Personal recognition",
+      "scores": {
+        "specificity": 5,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 5
+      },
+      "total": 24
+    },
+    {
+      "text": "Nobody saw it. It still counted.",
+      "angle": "Reframe",
+      "scores": {
+        "specificity": 4,
+        "relevance": 5,
+        "curiosity": 5,
+        "credibility": 4,
+        "comprehension": 5
+      },
+      "total": 23
+    },
+    {
+      "text": "Tired of being unseen?",
+      "angle": "Question",
+      "scores": {
+        "specificity": 3,
+        "relevance": 4,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 5
+      },
+      "total": 21
+    }
+  ],
+  "selectedHook": "When no one notices your effort",
+  "selectionRationale": "Most relevant and clearest at a glance; the teaching pays it off.",
+  "script": [
+    {
+      "scene": "hook",
+      "onScreen": "When no one notices your effort… / This ayah is for you.",
+      "voiceover": null
+    },
+    {
+      "scene": "ayah",
+      "onScreen": "quran:18:30 (pulled from the verified dataset)",
+      "voiceover": null
+    },
+    {
+      "scene": "reflection",
+      "onScreen": "REFLECTION / Not lost. / The patience no one thanked, the prayer no one saw, the help no one mentioned. This ayah is clear: with Allah, good done well is not lost, even when people miss it.",
+      "voiceover": null
+    },
+    {
+      "scene": "takeaway",
+      "onScreen": "Keep doing it well. Allah sees it. / Share with someone who gives quietly",
+      "voiceover": null
+    }
+  ],
+  "sceneTimings": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "startFrame": 0,
+      "endFrame": 90,
+      "startSec": 0,
+      "endSec": 3
+    },
+    {
+      "id": "ayah",
+      "type": "source",
+      "startFrame": 90,
+      "endFrame": 556,
+      "startSec": 3,
+      "endSec": 18.53
+    },
+    {
+      "id": "reflection",
+      "type": "reflection",
+      "startFrame": 556,
+      "endFrame": 811,
+      "startSec": 18.53,
+      "endSec": 27.03
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "startFrame": 811,
+      "endFrame": 961,
+      "startSec": 27.03,
+      "endSec": 32.03
+    }
+  ],
+  "caption": "For the effort no one noticed.\n\nAl-Kahf 18:30: the reward of those who believe and do good deeds well is not allowed to be lost.\n\nKeep giving your best, for Allah, even when no one thanks you.\n\nShare with someone who gives quietly.\n\n📖 Sources\n• Qur'an 18:30 (tr. Saheeh International) — quran.com/18/30\n• Recitation: Qur'an 18:30 — Abdul Basit Abdus Samad (Murattal) (EveryAyah.com) — quran.com/18/30\n\n#IslamicReminder #Quran #Ikhlas #HeartReminder",
+  "hashtags": [
+    "#IslamicReminder",
+    "#Quran",
+    "#Ikhlas",
+    "#HeartReminder"
+  ],
+  "primaryCta": {
+    "type": "share",
+    "text": "Share with someone who gives quietly"
+  },
+  "coverHeadline": "When no one notices",
+  "sources": [
+    {
+      "ref": "quran:18:30",
+      "citation": "Qur'an 18:30",
+      "url": "https://quran.com/18/30",
+      "translation": "Saheeh International",
+      "grade": null,
+      "english": "Indeed, those who have believed and done righteous deeds - indeed, We will not allow to be lost the reward of any who did well in deeds"
+    }
+  ],
+  "sourcesNote": "Quotes pulled verbatim from the pinned datasets in sources/sources.json; everything else is our own reflection.",
+  "claims": [
+    {
+      "text": "What quran:18:30 says, quoted verbatim.",
+      "kind": "source",
+      "ref": "quran:18:30"
+    },
+    {
+      "text": "Applying the ayah to unnoticed effort and quiet good deeds is our reflection.",
+      "kind": "reflection"
+    }
+  ],
+  "estimatedDurationSec": 32.03,
+  "dimensions": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "dependencies": {
+    "fonts": [
+      "public/fonts/InterDisplay-Bold.otf",
+      "public/fonts/InterDisplay-SemiBold.otf",
+      "public/fonts/Inter-Regular.otf",
+      "public/fonts/Inter-Medium.otf",
+      "public/fonts/Inter-SemiBold.otf",
+      "public/fonts/DejaVuSansMono.ttf",
+      "public/fonts/DejaVuSansMono-Bold.ttf"
+    ],
+    "audio": [
+      "public/audio/deen-054-when-no-one-notices-bed.wav"
+    ],
+    "externalServices": []
+  },
+  "files": {
+    "reel": "output/reels/deen-054-when-no-one-notices.mp4",
+    "cover": "output/covers/deen-054-when-no-one-notices.png",
+    "caption": "output/captions/deen-054-when-no-one-notices.txt",
+    "storyboard": "output/storyboards/deen-054-when-no-one-notices.md",
+    "subtitles": "output/storyboards/deen-054-when-no-one-notices.srt"
+  },
+  "qa": {
+    "status": "automated-passed",
+    "ranAt": "2026-12-14T19:50:42.948Z",
+    "errors": 0,
+    "warnings": 0,
+    "report": "output/qa/deen-054-when-no-one-notices/report.md",
+    "manualChecks": {
+      "status": "pending",
+      "items": [
+        "Open every source link (quran.com / sunnah.com) and confirm the quote, reference and translation match what is on screen.",
+        "Read our own words (hook, reflection, caption) once more: nothing is attributed to Allah or the Prophet ﷺ that is not in the quoted source, and nothing reads as a ruling.",
+        "Watch the full MP4 at normal speed on a phone (pacing, readability, transitions) and listen to the recitation: it starts cleanly and is never cut.",
+        "Read the caption once more in Instagram's composer before posting."
+      ]
+    }
+  },
+  "approval": {
+    "status": "pending",
+    "approvedBy": null,
+    "approvedAt": null
+  },
+  "suggestedPublicationDate": "",
+  "publishNotes": "Evergreen.",
+  "repurposing": {
+    "carousel": [],
+    "followUpReel": "",
+    "linkedin": ""
+  },
+  "metricsToCapture": [
+    "reach",
+    "non_follower_reach",
+    "plays",
+    "avg_watch_time_sec",
+    "avg_watch_time_pct_of_duration",
+    "skip_rate (if shown)",
+    "shares",
+    "saves",
+    "comments_meaningful (manually counted)",
+    "profile_visits",
+    "follows",
+    "production_time_min"
+  ],
+  "performance": null
+}

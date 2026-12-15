@@ -1,0 +1,38 @@
+{
+  "id": "deen-054-when-no-one-notices",
+  "createdAt": "2026-12-14T19:50:42.986Z",
+  "kind": "reel",
+  "release": {
+    "tag": "reel-deen-054-when-no-one-notices",
+    "cover": "deen-054-when-no-one-notices.jpg",
+    "contactSheet": "deen-054-when-no-one-notices-contact-sheet.png",
+    "video": "deen-054-when-no-one-notices.mp4"
+  },
+  "sha256": {
+    "video": "3c043023d24bfd24350da92ba10a439b8211975d9507510609af21164358aab4",
+    "cover": "5bd51b022c11c9e9bc85dd339f62104132062069b6bdc618835101b7d2b20b4a"
+  },
+  "durationSec": 32.03,
+  "qa": {
+    "status": "automated-passed",
+    "errors": 0,
+    "warnings": 0,
+    "checks": 49
+  },
+  "critic": null,
+  "needsAttention": false,
+  "attentionReasons": [],
+  "approval": {
+    "status": "pending",
+    "approvedBy": null,
+    "approvedAt": null
+  },
+  "publish": {
+    "status": "pending",
+    "mediaId": null,
+    "permalink": null,
+    "publishedAt": null,
+    "attempts": 0,
+    "lastError": null
+  }
+}
