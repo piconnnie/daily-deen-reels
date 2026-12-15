@@ -1,0 +1,52 @@
+{
+  "id": "deen-055-lost-something-you-wanted",
+  "createdAt": "2026-12-15T19:46:29.747Z",
+  "kind": "carousel",
+  "release": {
+    "tag": "reel-deen-055-lost-something-you-wanted",
+    "cover": "deen-055-lost-something-you-wanted.jpg",
+    "contactSheet": "deen-055-lost-something-you-wanted-contact-sheet.png",
+    "slides": [
+      "deen-055-lost-something-you-wanted-slide-01.jpg",
+      "deen-055-lost-something-you-wanted-slide-02.jpg",
+      "deen-055-lost-something-you-wanted-slide-03.jpg",
+      "deen-055-lost-something-you-wanted-slide-04.jpg",
+      "deen-055-lost-something-you-wanted-slide-05.jpg",
+      "deen-055-lost-something-you-wanted-slide-06.jpg"
+    ]
+  },
+  "sha256": {
+    "cover": "08f586d647959c1845c4263645ae6406edf86380c5a18d352d03e5e357c93afb",
+    "slides": [
+      "08f586d647959c1845c4263645ae6406edf86380c5a18d352d03e5e357c93afb",
+      "ed1844b289c218488b1284b4558564d9fa317e292708fed897f7eb6a387140be",
+      "ba683b9c1f8f59ddcf1285801c395ebda5f034ffa36a92c45c2b9ce830f6058c",
+      "53d66a76c34c6bcd9bf7254c63a6e438633fb5535017577128e283e9a7597657",
+      "65b2fb0e95d04835e8f44457700bdaaa507a608669c73861187ef872ef0dcaeb",
+      "af11dd0462016ce9d205d64c2d3e341a88ea34bd81d08126aeb68c66cd29546e"
+    ]
+  },
+  "durationSec": null,
+  "qa": {
+    "status": "automated-passed",
+    "errors": 0,
+    "warnings": 0,
+    "checks": 30
+  },
+  "critic": null,
+  "needsAttention": false,
+  "attentionReasons": [],
+  "approval": {
+    "status": "pending",
+    "approvedBy": null,
+    "approvedAt": null
+  },
+  "publish": {
+    "status": "pending",
+    "mediaId": null,
+    "permalink": null,
+    "publishedAt": null,
+    "attempts": 0,
+    "lastError": null
+  }
+}
