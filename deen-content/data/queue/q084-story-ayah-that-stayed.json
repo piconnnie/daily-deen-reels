@@ -1,0 +1,131 @@
+{
+  "kind": "story",
+  "brief": {
+    "topic": "Which ayah has stayed with you lately?",
+    "audience": "Muslims who want a short, trustworthy daily reminder they can act on",
+    "pillar": "A: Qur'an & Hadith",
+    "series": null,
+    "objective": "replies",
+    "format": "story-question",
+    "targetDurationSec": 0,
+    "technicalDepth": "beginner",
+    "voiceover": false,
+    "research": "not-required",
+    "constraints": []
+  },
+  "coreInsight": "A gentle question so followers can share an ayah that has stayed with them, and others can find one to reflect on.",
+  "hooks": [
+    {
+      "text": "Which ayah has stayed with you lately?",
+      "angle": "Question",
+      "scores": {
+        "specificity": 4,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 5
+      },
+      "notes": "Easy to answer, shares something good."
+    },
+    {
+      "text": "Your ayah this week",
+      "angle": "Prompt",
+      "scores": {
+        "specificity": 3,
+        "relevance": 4,
+        "curiosity": 3,
+        "credibility": 5,
+        "comprehension": 4
+      },
+      "notes": "Less inviting."
+    },
+    {
+      "text": "What did you hear in salah?",
+      "angle": "Question",
+      "scores": {
+        "specificity": 4,
+        "relevance": 4,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 3
+      },
+      "notes": "Narrower."
+    }
+  ],
+  "selectedHook": 0,
+  "selectionRationale": "Most relevant and gentle; invites a reply without pressure.",
+  "scenes": [
+    {
+      "id": "question",
+      "type": "hook",
+      "durationInFrames": 90,
+      "purpose": "Make the viewer pause.",
+      "onScreen": "Which ayah has stayed with you lately? / Your answer may help someone.",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "kicker": "DAILY REMINDER",
+      "lines": [
+        {
+          "text": "Which ayah"
+        },
+        {
+          "text": "has stayed"
+        },
+        {
+          "text": "with you"
+        },
+        {
+          "text": "lately?",
+          "highlight": true
+        }
+      ],
+      "sub": "Your answer may help someone."
+    }
+  ],
+  "cover": {
+    "kicker": "YOUR ANSWERS",
+    "headline": [
+      {
+        "text": "The ayah"
+      },
+      {
+        "text": "that stayed",
+        "highlight": true
+      }
+    ]
+  },
+  "caption": {
+    "opening": "Which ayah has stayed with you lately?",
+    "body": [
+      "From salah, a khutbah, or a page you read."
+    ],
+    "cta": "Reply and share it.",
+    "hashtags": [
+      "#IslamicReminder",
+      "#Quran",
+      "#DailyDeen"
+    ]
+  },
+  "primaryCta": {
+    "type": "question",
+    "text": "Reply: which ayah stayed with you?"
+  },
+  "claims": [
+    {
+      "text": "This is a question to followers, not a teaching.",
+      "kind": "reflection"
+    }
+  ],
+  "publish": {
+    "suggestedDate": "",
+    "notes": "Evergreen."
+  },
+  "repurposing": {
+    "carousel": [],
+    "followUpReel": "",
+    "linkedin": ""
+  },
+  "replyPrompt": "Reply: which ayah stayed with you?"
+}

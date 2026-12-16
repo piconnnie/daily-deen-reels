@@ -1,0 +1,203 @@
+{
+  "kind": "reel",
+  "brief": {
+    "topic": "Sahih Muslim 408: blessings on the Prophet ﷺ",
+    "audience": "Muslims who want a short, trustworthy daily reminder they can act on",
+    "pillar": "F: Islamic Calendar & Occasions",
+    "series": null,
+    "objective": "shares",
+    "format": "hadith-practice",
+    "targetDurationSec": 20,
+    "technicalDepth": "beginner",
+    "voiceover": false,
+    "research": "not-required",
+    "constraints": [],
+    "backlogId": "t029"
+  },
+  "coreInsight": "In Sahih Muslim 408, whoever sends blessings on the Prophet ﷺ once is blessed by Allah ten times: a small habit to start this Friday.",
+  "hooks": [
+    {
+      "text": "One small Friday habit",
+      "angle": "Utility",
+      "scores": {
+        "specificity": 4,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 5
+      },
+      "notes": "Simple, fits the day."
+    },
+    {
+      "text": "Once, and ten in return",
+      "angle": "Curiosity",
+      "scores": {
+        "specificity": 5,
+        "relevance": 4,
+        "curiosity": 5,
+        "credibility": 4,
+        "comprehension": 4
+      },
+      "notes": "Could read as a sales line."
+    },
+    {
+      "text": "Did you send salawat today?",
+      "angle": "Question",
+      "scores": {
+        "specificity": 4,
+        "relevance": 4,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 4
+      },
+      "notes": "Could feel like a test."
+    }
+  ],
+  "selectedHook": 0,
+  "selectionRationale": "Most relevant and clearest at a glance; the teaching pays it off.",
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "durationInFrames": 90,
+      "purpose": "Make the viewer pause.",
+      "onScreen": "One small Friday habit / Read this first.",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "kicker": "DAILY REMINDER",
+      "lines": [
+        {
+          "text": "One small"
+        },
+        {
+          "text": "Friday habit",
+          "highlight": true
+        }
+      ],
+      "sub": "Read this first."
+    },
+    {
+      "id": "hadith",
+      "type": "source",
+      "durationInFrames": 300,
+      "purpose": "Teaching: the source, verbatim, with its reference.",
+      "onScreen": "muslim:408 (pulled from the verified dataset)",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "kicker": "SAHIH MUSLIM 408",
+      "ref": "muslim:408"
+    },
+    {
+      "id": "practice",
+      "type": "checklist",
+      "durationInFrames": 255,
+      "purpose": "Takeaway in practice (our suggestions).",
+      "onScreen": "TRY THIS TODAY / Send salawat on the Prophet ﷺ on your way to Jumu'ah · Send salawat when you hear his name ﷺ · Teach it to someone at home",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "kicker": "TRY THIS TODAY",
+      "headline": [
+        {
+          "text": "Make it"
+        },
+        {
+          "text": "a habit.",
+          "highlight": true
+        }
+      ],
+      "items": [
+        "Send salawat on the Prophet ﷺ on your way to Jumu'ah",
+        "Send salawat when you hear his name ﷺ",
+        "Teach it to someone at home"
+      ],
+      "itemStart": 10,
+      "itemStagger": 10
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "durationInFrames": 150,
+      "purpose": "One action + a gentle CTA.",
+      "onScreen": "Send salawat today. / Share it with someone this Friday",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "lines": [
+        {
+          "text": "Send salawat"
+        },
+        {
+          "text": "today.",
+          "highlight": true
+        }
+      ],
+      "cta": "Share it with someone this Friday",
+      "ctaAt": 40,
+      "endCardAt": 70
+    }
+  ],
+  "cover": {
+    "kicker": "DAILY REMINDER",
+    "headline": [
+      {
+        "text": "One small"
+      },
+      {
+        "text": "Friday habit",
+        "highlight": true
+      }
+    ]
+  },
+  "caption": {
+    "opening": "Jumu'ah Mubarak. One small habit for today.",
+    "body": [
+      "In Sahih Muslim 408, whoever sends blessings (salawat) on the Prophet ﷺ once is blessed by Allah ten times.",
+      "Start today: on the way to Jumu'ah, and whenever you hear his name ﷺ."
+    ],
+    "cta": "Share it with someone this Friday.",
+    "hashtags": [
+      "#IslamicReminder",
+      "#JumuahMubarak",
+      "#Hadith",
+      "#Salawat"
+    ]
+  },
+  "primaryCta": {
+    "type": "share",
+    "text": "Share it with someone this Friday"
+  },
+  "claims": [
+    {
+      "text": "What muslim:408 says, quoted verbatim.",
+      "kind": "source",
+      "ref": "muslim:408"
+    },
+    {
+      "text": "The moments to send salawat are our suggestions.",
+      "kind": "reflection"
+    }
+  ],
+  "publish": {
+    "suggestedDate": "",
+    "notes": "Waits for its day.",
+    "occasion": "friday"
+  },
+  "repurposing": {
+    "carousel": [],
+    "followUpReel": "",
+    "linkedin": ""
+  },
+  "recitation": {
+    "ref": "quran:33:56"
+  }
+}

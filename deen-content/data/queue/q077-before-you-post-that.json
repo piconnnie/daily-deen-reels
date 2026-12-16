@@ -1,0 +1,174 @@
+{
+  "kind": "reel",
+  "brief": {
+    "topic": "Sahih al-Bukhari 10: safe from your tongue and hands",
+    "audience": "Muslims who want a short, trustworthy daily reminder they can act on",
+    "pillar": "E: Islam in Everyday Life",
+    "series": "before-you-scroll",
+    "objective": "reach",
+    "format": "before-you-scroll",
+    "targetDurationSec": 20,
+    "technicalDepth": "beginner",
+    "voiceover": false,
+    "research": "not-required",
+    "constraints": [],
+    "backlogId": "t031"
+  },
+  "coreInsight": "Sahih al-Bukhari 10 describes a Muslim as the one who avoids harming Muslims with his tongue and hands; online, our thumbs speak too, so leave the hurtful comment unsent.",
+  "hooks": [
+    {
+      "text": "Before you post that…",
+      "angle": "Interrupt",
+      "scores": {
+        "specificity": 5,
+        "relevance": 5,
+        "curiosity": 5,
+        "credibility": 5,
+        "comprehension": 5
+      },
+      "notes": "Fits the series and the moment."
+    },
+    {
+      "text": "Your thumbs speak too",
+      "angle": "Reframe",
+      "scores": {
+        "specificity": 4,
+        "relevance": 4,
+        "curiosity": 5,
+        "credibility": 4,
+        "comprehension": 4
+      },
+      "notes": "Good for the caption."
+    },
+    {
+      "text": "Is your comment safe?",
+      "angle": "Question",
+      "scores": {
+        "specificity": 3,
+        "relevance": 4,
+        "curiosity": 4,
+        "credibility": 4,
+        "comprehension": 4
+      },
+      "notes": "Less clear."
+    }
+  ],
+  "selectedHook": 0,
+  "selectionRationale": "Most relevant and clearest at a glance; the teaching pays it off.",
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "durationInFrames": 90,
+      "purpose": "Make the viewer pause.",
+      "onScreen": "Before you post that… / Read this first.",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "kicker": "DAILY REMINDER",
+      "lines": [
+        {
+          "text": "Before you"
+        },
+        {
+          "text": "post that…",
+          "highlight": true
+        }
+      ],
+      "sub": "Read this first."
+    },
+    {
+      "id": "hadith",
+      "type": "source",
+      "durationInFrames": 300,
+      "purpose": "Teaching: the source, verbatim, with its reference.",
+      "onScreen": "bukhari:10 (pulled from the verified dataset)",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "kicker": "THE PROPHET ﷺ SAID",
+      "ref": "bukhari:10",
+      "excerpt": "A Muslim is the one who avoids harming Muslims with his tongue and hands"
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "durationInFrames": 150,
+      "purpose": "One action + a gentle CTA.",
+      "onScreen": "If it harms, don't hit send. / Save this before you post",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "lines": [
+        {
+          "text": "If it harms,"
+        },
+        {
+          "text": "don't hit send.",
+          "highlight": true
+        }
+      ],
+      "cta": "Save this before you post",
+      "ctaAt": 40,
+      "endCardAt": 70
+    }
+  ],
+  "cover": {
+    "kicker": "BEFORE YOU SCROLL",
+    "headline": [
+      {
+        "text": "Before you"
+      },
+      {
+        "text": "post that",
+        "highlight": true
+      }
+    ]
+  },
+  "caption": {
+    "opening": "Before you post, comment or forward it, read this.",
+    "body": [
+      "Sahih al-Bukhari 10: a Muslim is the one who avoids harming Muslims with his tongue and hands.",
+      "Today our tongues include our thumbs. If a comment would hurt, leave it unsent."
+    ],
+    "cta": "Save this before you post.",
+    "hashtags": [
+      "#IslamicReminder",
+      "#Hadith",
+      "#BeforeYouScroll",
+      "#GuardYourTongue"
+    ]
+  },
+  "primaryCta": {
+    "type": "save",
+    "text": "Save this before you post"
+  },
+  "claims": [
+    {
+      "text": "What bukhari:10 says, quoted verbatim.",
+      "kind": "source",
+      "ref": "bukhari:10"
+    },
+    {
+      "text": "Applying it to comments and posts online is our reflection.",
+      "kind": "reflection"
+    }
+  ],
+  "publish": {
+    "suggestedDate": "",
+    "notes": "Evergreen."
+  },
+  "repurposing": {
+    "carousel": [],
+    "followUpReel": "",
+    "linkedin": ""
+  },
+  "recitation": {
+    "ref": "quran:33:70"
+  }
+}

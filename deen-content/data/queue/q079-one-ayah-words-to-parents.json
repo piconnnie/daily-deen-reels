@@ -1,0 +1,244 @@
+{
+  "kind": "carousel",
+  "brief": {
+    "topic": "Al-Isra 17:23: a noble word as parents grow older",
+    "audience": "Muslims who want a short, trustworthy daily reminder they can act on",
+    "pillar": "E: Islam in Everyday Life",
+    "series": "one-ayah-one-lesson",
+    "objective": "shares",
+    "format": "ayah-lesson",
+    "targetDurationSec": 0,
+    "technicalDepth": "beginner",
+    "voiceover": false,
+    "research": "not-required",
+    "constraints": [],
+    "backlogId": "t016"
+  },
+  "coreInsight": "Al-Isra 17:23 asks for good treatment of parents, especially as they grow old: no word of irritation, no harshness, only noble speech.",
+  "hooks": [
+    {
+      "text": "Your tone, as they grow older",
+      "angle": "Situation",
+      "scores": {
+        "specificity": 5,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 5
+      },
+      "notes": "Personal, and the ayah is about speech in old age."
+    },
+    {
+      "text": "Not even a sigh",
+      "angle": "Curiosity",
+      "scores": {
+        "specificity": 4,
+        "relevance": 4,
+        "curiosity": 5,
+        "credibility": 4,
+        "comprehension": 4
+      },
+      "notes": "Paraphrases the ayah too closely."
+    },
+    {
+      "text": "How do you speak to them?",
+      "angle": "Question",
+      "scores": {
+        "specificity": 4,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 4
+      },
+      "notes": "Good, but close to an earlier post."
+    }
+  ],
+  "selectedHook": 0,
+  "selectionRationale": "Most relevant and clearest at a glance; the teaching pays it off.",
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "durationInFrames": 90,
+      "purpose": "Make the viewer pause.",
+      "onScreen": "Your tone, as they grow older / One ayah. One lesson.",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "kicker": "DAILY REMINDER",
+      "lines": [
+        {
+          "text": "Your tone,"
+        },
+        {
+          "text": "as they"
+        },
+        {
+          "text": "grow older",
+          "highlight": true
+        }
+      ],
+      "sub": "One ayah. One lesson."
+    },
+    {
+      "id": "ayah",
+      "type": "source",
+      "durationInFrames": 150,
+      "purpose": "Teaching: the source, verbatim, with its reference.",
+      "onScreen": "quran:17:23 (pulled from the verified dataset)",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "kicker": "THE QUR'AN · AL-ISRA 17:23",
+      "ref": "quran:17:23"
+    },
+    {
+      "id": "context",
+      "type": "source",
+      "durationInFrames": 150,
+      "purpose": "Teaching: the source, verbatim, with its reference.",
+      "onScreen": "quran:17:24 (pulled from the verified dataset)",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "kicker": "CONTEXT · THE AYAH AFTER",
+      "ref": "quran:17:24"
+    },
+    {
+      "id": "reflection",
+      "type": "reflection",
+      "durationInFrames": 150,
+      "purpose": "Reflection: our words, clearly labelled.",
+      "onScreen": "REFLECTION / The lesson / Good treatment of parents shows in small things: our tone, our patience, the words we choose. And it ends in a du'a: asking Allah to have mercy on them, as they raised us when we were small.",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "kicker": "REFLECTION",
+      "headline": [
+        {
+          "text": "The lesson",
+          "highlight": true
+        }
+      ],
+      "body": [
+        "Good treatment of parents shows in small things: our tone, our patience, the words we choose.",
+        "And it ends in a du'a: asking Allah to have mercy on them, as they raised us when we were small."
+      ]
+    },
+    {
+      "id": "practice",
+      "type": "checklist",
+      "durationInFrames": 150,
+      "purpose": "Takeaway in practice (our suggestions).",
+      "onScreen": "LIVE IT TODAY / Answer their call without a sigh · Keep your voice low, even when you disagree · Call or visit them this week, just to talk",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "kicker": "LIVE IT TODAY",
+      "headline": [
+        {
+          "text": "Three small"
+        },
+        {
+          "text": "signs.",
+          "highlight": true
+        }
+      ],
+      "items": [
+        "Answer their call without a sigh",
+        "Keep your voice low, even when you disagree",
+        "Call or visit them this week, just to talk"
+      ],
+      "itemStart": 10,
+      "itemStagger": 10
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "durationInFrames": 150,
+      "purpose": "One action + a gentle CTA.",
+      "onScreen": "Speak to them with honour. / Share it with a son or daughter",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "lines": [
+        {
+          "text": "Speak to them"
+        },
+        {
+          "text": "with honour.",
+          "highlight": true
+        }
+      ],
+      "cta": "Share it with a son or daughter",
+      "ctaAt": 10,
+      "endCardAt": 20
+    }
+  ],
+  "cover": {
+    "kicker": "ONE AYAH. ONE LESSON.",
+    "headline": [
+      {
+        "text": "Your words to"
+      },
+      {
+        "text": "your parents",
+        "highlight": true
+      }
+    ]
+  },
+  "caption": {
+    "opening": "How do we speak to our parents?",
+    "body": [
+      "Al-Isra 17:23, with the ayah after it (17:24): good treatment of parents, gentle and noble words as they grow old, and a du'a for mercy on them.",
+      "Swipe for the lesson and three small signs to practise today."
+    ],
+    "cta": "Share it with a son or daughter.",
+    "hashtags": [
+      "#IslamicReminder",
+      "#Quran",
+      "#OneAyahOneLesson",
+      "#Parents"
+    ]
+  },
+  "primaryCta": {
+    "type": "share",
+    "text": "Share it with a son or daughter"
+  },
+  "claims": [
+    {
+      "text": "What quran:17:23 says, quoted verbatim.",
+      "kind": "source",
+      "ref": "quran:17:23"
+    },
+    {
+      "text": "What quran:17:24 says, quoted verbatim.",
+      "kind": "source",
+      "ref": "quran:17:24"
+    },
+    {
+      "text": "The lesson and the three signs are our reflection on the ayat.",
+      "kind": "reflection"
+    }
+  ],
+  "publish": {
+    "suggestedDate": "",
+    "notes": "Evergreen."
+  },
+  "repurposing": {
+    "carousel": [],
+    "followUpReel": "",
+    "linkedin": ""
+  }
+}

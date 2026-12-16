@@ -1,0 +1,202 @@
+{
+  "kind": "reel",
+  "brief": {
+    "topic": "Ta-Ha 20:45–46: fear not, I am with you both",
+    "audience": "Muslims who want a short, trustworthy daily reminder they can act on",
+    "pillar": "B: Heart-Softening Reminders",
+    "series": "heart-reminder",
+    "objective": "shares",
+    "format": "heart-reminder",
+    "targetDurationSec": 25,
+    "technicalDepth": "beginner",
+    "voiceover": false,
+    "research": "not-required",
+    "constraints": [],
+    "backlogId": "t026"
+  },
+  "coreInsight": "In Ta-Ha 20:45–46, Musa and Harun admit their fear of facing Pharaoh and the answer is that Allah is with them, hearing and seeing, so a hard right step can be taken with du'a and trust.",
+  "hooks": [
+    {
+      "text": "Scared to do the right thing?",
+      "angle": "Personal recognition",
+      "scores": {
+        "specificity": 5,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 5
+      },
+      "notes": "Names a real feeling; the ayah answers it."
+    },
+    {
+      "text": "Even prophets felt afraid",
+      "angle": "Surprise",
+      "scores": {
+        "specificity": 4,
+        "relevance": 4,
+        "curiosity": 5,
+        "credibility": 4,
+        "comprehension": 4
+      },
+      "notes": "Curious, but leads with the people rather than the reader."
+    },
+    {
+      "text": "The conversation you keep avoiding",
+      "angle": "Specific situation",
+      "scores": {
+        "specificity": 5,
+        "relevance": 4,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 4
+      },
+      "notes": "Good for the caption opening."
+    }
+  ],
+  "selectedHook": 0,
+  "selectionRationale": "Most relevant and clearest at a glance; the teaching pays it off.",
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "durationInFrames": 90,
+      "purpose": "Make the viewer pause.",
+      "onScreen": "Scared to do the right thing? / Read this slowly.",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "kicker": "DAILY REMINDER",
+      "lines": [
+        {
+          "text": "Scared to"
+        },
+        {
+          "text": "do the"
+        },
+        {
+          "text": "right thing?",
+          "highlight": true
+        }
+      ],
+      "sub": "Read this slowly."
+    },
+    {
+      "id": "ayah",
+      "type": "source",
+      "durationInFrames": 420,
+      "purpose": "Teaching: the source, verbatim, with its reference.",
+      "onScreen": "quran:20:45-46 (pulled from the verified dataset)",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "kicker": "THE QUR'AN · TA-HA 20:45–46",
+      "ref": "quran:20:45-46"
+    },
+    {
+      "id": "reflection",
+      "type": "reflection",
+      "durationInFrames": 255,
+      "purpose": "Reflection: our words, clearly labelled.",
+      "onScreen": "REFLECTION / Fear is not the end of it. / Musa and Harun were sent to face Pharaoh, and they admitted they were afraid. Bring your fear to Allah in du'a, then take the step gently and honestly.",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "kicker": "REFLECTION",
+      "headline": [
+        {
+          "text": "Fear is not"
+        },
+        {
+          "text": "the end of it.",
+          "highlight": true
+        }
+      ],
+      "body": [
+        "Musa and Harun were sent to face Pharaoh, and they admitted they were afraid.",
+        "Bring your fear to Allah in du'a, then take the step gently and honestly."
+      ]
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "durationInFrames": 150,
+      "purpose": "One action + a gentle CTA.",
+      "onScreen": "Take the hard step, with du'a. / Share it with someone facing it",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "lines": [
+        {
+          "text": "Take the"
+        },
+        {
+          "text": "hard step,"
+        },
+        {
+          "text": "with du'a.",
+          "highlight": true
+        }
+      ],
+      "cta": "Share it with someone facing it",
+      "ctaAt": 40,
+      "endCardAt": 70
+    }
+  ],
+  "cover": {
+    "kicker": "A REMINDER YOUR HEART NEEDS",
+    "headline": [
+      {
+        "text": "Scared to do"
+      },
+      {
+        "text": "what's right?",
+        "highlight": true
+      }
+    ]
+  },
+  "caption": {
+    "opening": "For the conversation you keep putting off.",
+    "body": [
+      "In Ta-Ha 20:45–46, Musa and Harun tell their Lord they are afraid of Pharaoh, and the second ayah answers that fear.",
+      "Before your hard step today, make du'a, then speak gently and honestly."
+    ],
+    "cta": "Share it with someone facing it.",
+    "hashtags": [
+      "#IslamicReminder",
+      "#Quran",
+      "#Tawakkul",
+      "#HeartReminder"
+    ]
+  },
+  "primaryCta": {
+    "type": "share",
+    "text": "Share it with someone facing it"
+  },
+  "claims": [
+    {
+      "text": "What quran:20:45-46 says, quoted verbatim.",
+      "kind": "source",
+      "ref": "quran:20:45-46"
+    },
+    {
+      "text": "Making du'a and taking the step gently and honestly is our reflection.",
+      "kind": "reflection"
+    }
+  ],
+  "publish": {
+    "suggestedDate": "",
+    "notes": "Evergreen."
+  },
+  "repurposing": {
+    "carousel": [],
+    "followUpReel": "",
+    "linkedin": ""
+  }
+}

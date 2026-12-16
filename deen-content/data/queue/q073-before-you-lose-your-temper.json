@@ -1,0 +1,176 @@
+{
+  "kind": "reel",
+  "brief": {
+    "topic": "Sahih al-Bukhari 6116: don't become angry",
+    "audience": "Muslims who want a short, trustworthy daily reminder they can act on",
+    "pillar": "C: Daily Deen & Practical Islam",
+    "series": "before-you-scroll",
+    "objective": "reach",
+    "format": "before-you-scroll",
+    "targetDurationSec": 20,
+    "technicalDepth": "beginner",
+    "voiceover": false,
+    "research": "not-required",
+    "constraints": [],
+    "backlogId": "t010"
+  },
+  "coreInsight": "In Sahih al-Bukhari 6116, a man asks the Prophet ﷺ for advice again and again and receives the same answer each time, so pause before you react.",
+  "hooks": [
+    {
+      "text": "Before you lose your temper…",
+      "angle": "Interrupt",
+      "scores": {
+        "specificity": 5,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 5
+      },
+      "notes": "Fits the series and a real moment."
+    },
+    {
+      "text": "Advice in three words",
+      "angle": "Curiosity",
+      "scores": {
+        "specificity": 4,
+        "relevance": 4,
+        "curiosity": 5,
+        "credibility": 5,
+        "comprehension": 4
+      },
+      "notes": "Good, but the English translation is longer."
+    },
+    {
+      "text": "The advice he kept repeating",
+      "angle": "Story",
+      "scores": {
+        "specificity": 4,
+        "relevance": 4,
+        "curiosity": 5,
+        "credibility": 5,
+        "comprehension": 4
+      },
+      "notes": "Better in the caption."
+    }
+  ],
+  "selectedHook": 0,
+  "selectionRationale": "Most relevant and clearest at a glance; the teaching pays it off.",
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "durationInFrames": 90,
+      "purpose": "Make the viewer pause.",
+      "onScreen": "Before you lose your temper… / Read this first.",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "kicker": "DAILY REMINDER",
+      "lines": [
+        {
+          "text": "Before you"
+        },
+        {
+          "text": "lose your"
+        },
+        {
+          "text": "temper…",
+          "highlight": true
+        }
+      ],
+      "sub": "Read this first."
+    },
+    {
+      "id": "hadith",
+      "type": "source",
+      "durationInFrames": 450,
+      "purpose": "Teaching: the source, verbatim, with its reference.",
+      "onScreen": "bukhari:6116 (pulled from the verified dataset)",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "kicker": "SAHIH AL-BUKHARI 6116",
+      "ref": "bukhari:6116"
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "durationInFrames": 150,
+      "purpose": "One action + a gentle CTA.",
+      "onScreen": "Pause. Breathe. Then reply. / Save this for a heated moment",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "lines": [
+        {
+          "text": "Pause. Breathe."
+        },
+        {
+          "text": "Then reply.",
+          "highlight": true
+        }
+      ],
+      "cta": "Save this for a heated moment",
+      "ctaAt": 40,
+      "endCardAt": 70
+    }
+  ],
+  "cover": {
+    "kicker": "BEFORE YOU SCROLL",
+    "headline": [
+      {
+        "text": "Before you"
+      },
+      {
+        "text": "get angry",
+        "highlight": true
+      }
+    ]
+  },
+  "caption": {
+    "opening": "Before you lose your temper, read this.",
+    "body": [
+      "In Sahih al-Bukhari 6116, a man asks the Prophet ﷺ for advice more than once, and each time the answer is the same.",
+      "Next time you feel it rising: pause, breathe, and wait before you reply."
+    ],
+    "cta": "Save this for a heated moment.",
+    "hashtags": [
+      "#IslamicReminder",
+      "#Hadith",
+      "#BeforeYouScroll",
+      "#Anger"
+    ]
+  },
+  "primaryCta": {
+    "type": "save",
+    "text": "Save this for a heated moment"
+  },
+  "claims": [
+    {
+      "text": "What bukhari:6116 says, quoted verbatim.",
+      "kind": "source",
+      "ref": "bukhari:6116"
+    },
+    {
+      "text": "Pausing and breathing before replying is our suggestion.",
+      "kind": "reflection"
+    }
+  ],
+  "publish": {
+    "suggestedDate": "",
+    "notes": "Evergreen."
+  },
+  "repurposing": {
+    "carousel": [],
+    "followUpReel": "",
+    "linkedin": ""
+  },
+  "recitation": {
+    "ref": "quran:42:37"
+  }
+}

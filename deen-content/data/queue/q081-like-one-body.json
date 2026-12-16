@@ -1,0 +1,238 @@
+{
+  "kind": "carousel",
+  "brief": {
+    "topic": "Sahih Muslim 2586: the believers are like one body",
+    "audience": "Muslims who want a short, trustworthy daily reminder they can act on",
+    "pillar": "A: Qur'an & Hadith",
+    "series": null,
+    "objective": "shares",
+    "format": "hadith-explained",
+    "targetDurationSec": 0,
+    "technicalDepth": "beginner",
+    "voiceover": false,
+    "research": "not-required",
+    "constraints": [],
+    "backlogId": "t022"
+  },
+  "coreInsight": "Sahih Muslim 2586 likens the believers, in their mutual love, affection and fellow-feeling, to one body in which one aching limb makes the whole body ache, so we feel for each other and show it.",
+  "hooks": [
+    {
+      "text": "When one of us hurts…",
+      "angle": "Recognition",
+      "scores": {
+        "specificity": 4,
+        "relevance": 5,
+        "curiosity": 5,
+        "credibility": 5,
+        "comprehension": 5
+      },
+      "notes": "Opens the image of the hadith."
+    },
+    {
+      "text": "Like one body",
+      "angle": "Image",
+      "scores": {
+        "specificity": 3,
+        "relevance": 4,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 4
+      },
+      "notes": "Better as the cover."
+    },
+    {
+      "text": "Who checked on you last?",
+      "angle": "Question",
+      "scores": {
+        "specificity": 4,
+        "relevance": 4,
+        "curiosity": 5,
+        "credibility": 4,
+        "comprehension": 4
+      },
+      "notes": "Could feel accusatory."
+    }
+  ],
+  "selectedHook": 0,
+  "selectionRationale": "Most relevant and clearest at a glance; the teaching pays it off.",
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "durationInFrames": 90,
+      "purpose": "Make the viewer pause.",
+      "onScreen": "When one of us hurts… / A hadith, explained simply.",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "kicker": "DAILY REMINDER",
+      "lines": [
+        {
+          "text": "When one"
+        },
+        {
+          "text": "of us hurts…",
+          "highlight": true
+        }
+      ],
+      "sub": "A hadith, explained simply."
+    },
+    {
+      "id": "hadith",
+      "type": "source",
+      "durationInFrames": 150,
+      "purpose": "Teaching: the source, verbatim, with its reference.",
+      "onScreen": "muslim:2586a (pulled from the verified dataset)",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "kicker": "ALLAH'S MESSENGER ﷺ SAID",
+      "ref": "muslim:2586a"
+    },
+    {
+      "id": "reflection",
+      "type": "reflection",
+      "durationInFrames": 150,
+      "purpose": "Reflection: our words, clearly labelled.",
+      "onScreen": "REFLECTION / What it teaches / In a body, one aching limb keeps the rest awake. This hadith describes the believers' love, affection and fellow-feeling for each other in the same way.",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "kicker": "REFLECTION",
+      "headline": [
+        {
+          "text": "What it teaches",
+          "highlight": true
+        }
+      ],
+      "body": [
+        "In a body, one aching limb keeps the rest awake.",
+        "This hadith describes the believers' love, affection and fellow-feeling for each other in the same way."
+      ]
+    },
+    {
+      "id": "moments",
+      "type": "cards",
+      "durationInFrames": 150,
+      "purpose": "Our suggestions, clearly ours.",
+      "onScreen": "IN PRACTICE / Visit someone who's unwell · Make du'a for someone hurting · Offer help, not just sympathy",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "kicker": "IN PRACTICE",
+      "headline": [
+        {
+          "text": "Feel it."
+        },
+        {
+          "text": "Then show it.",
+          "highlight": true
+        }
+      ],
+      "enter": "pop",
+      "popStart": 12,
+      "popStagger": 16,
+      "cards": [
+        {
+          "text": "Visit someone who's unwell",
+          "status": "pass",
+          "tag": "VISIT"
+        },
+        {
+          "text": "Make du'a for someone hurting",
+          "status": "pass",
+          "tag": "DU'A"
+        },
+        {
+          "text": "Offer help, not just sympathy",
+          "status": "pass",
+          "tag": "HELP"
+        }
+      ]
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "durationInFrames": 150,
+      "purpose": "One action + a gentle CTA.",
+      "onScreen": "Check in on one person today. / Share it with someone who checks in",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "lines": [
+        {
+          "text": "Check in on"
+        },
+        {
+          "text": "one person"
+        },
+        {
+          "text": "today.",
+          "highlight": true
+        }
+      ],
+      "cta": "Share it with someone who checks in",
+      "ctaAt": 10,
+      "endCardAt": 20
+    }
+  ],
+  "cover": {
+    "kicker": "HADITH EXPLAINED",
+    "headline": [
+      {
+        "text": "Like"
+      },
+      {
+        "text": "one body",
+        "highlight": true
+      }
+    ]
+  },
+  "caption": {
+    "opening": "When one of us hurts, the rest should feel it.",
+    "body": [
+      "Sahih Muslim 2586: in their mutual love, affection and fellow-feeling, the believers are like one body; when any limb aches, the whole body aches with sleeplessness and fever.",
+      "Swipe for three ways to show it today."
+    ],
+    "cta": "Share it with someone who checks in.",
+    "hashtags": [
+      "#IslamicReminder",
+      "#Hadith",
+      "#Ummah",
+      "#Kindness"
+    ]
+  },
+  "primaryCta": {
+    "type": "share",
+    "text": "Share it with someone who checks in"
+  },
+  "claims": [
+    {
+      "text": "What muslim:2586a says, quoted verbatim.",
+      "kind": "source",
+      "ref": "muslim:2586a"
+    },
+    {
+      "text": "The explanation and practice cards are our own reflection on the hadith.",
+      "kind": "reflection"
+    }
+  ],
+  "publish": {
+    "suggestedDate": "",
+    "notes": "Evergreen."
+  },
+  "repurposing": {
+    "carousel": [],
+    "followUpReel": "",
+    "linkedin": ""
+  }
+}

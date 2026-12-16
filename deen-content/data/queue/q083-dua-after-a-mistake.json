@@ -1,0 +1,236 @@
+{
+  "kind": "carousel",
+  "brief": {
+    "topic": "Al-A'raf 7:23: the du'a of Adam and his wife",
+    "audience": "Muslims who want a short, trustworthy daily reminder they can act on",
+    "pillar": "D: Dua & Dhikr",
+    "series": "dua-of-the-day",
+    "objective": "saves",
+    "format": "dua-card",
+    "targetDurationSec": 0,
+    "technicalDepth": "beginner",
+    "voiceover": false,
+    "research": "not-required",
+    "constraints": [],
+    "backlogId": "t021"
+  },
+  "coreInsight": "Al-A'raf 7:23 is the du'a of Adam and his wife after their mistake: owning that they wronged themselves and asking their Lord for forgiveness and mercy.",
+  "hooks": [
+    {
+      "text": "After a mistake",
+      "angle": "Situation",
+      "scores": {
+        "specificity": 5,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 5
+      },
+      "notes": "Simple and universal."
+    },
+    {
+      "text": "The first du'a of tawbah",
+      "angle": "Curiosity",
+      "scores": {
+        "specificity": 4,
+        "relevance": 4,
+        "curiosity": 5,
+        "credibility": 3,
+        "comprehension": 4
+      },
+      "notes": "Claims more than the ayah says."
+    },
+    {
+      "text": "When you know you got it wrong",
+      "angle": "Recognition",
+      "scores": {
+        "specificity": 4,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 4
+      },
+      "notes": "Good, but longer."
+    }
+  ],
+  "selectedHook": 0,
+  "selectionRationale": "Most relevant and clearest at a glance; the teaching pays it off.",
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "durationInFrames": 90,
+      "purpose": "Make the viewer pause.",
+      "onScreen": "After a mistake / The du'a of Adam and his wife.",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "kicker": "DAILY REMINDER",
+      "lines": [
+        {
+          "text": "After a"
+        },
+        {
+          "text": "mistake",
+          "highlight": true
+        }
+      ],
+      "sub": "The du'a of Adam and his wife."
+    },
+    {
+      "id": "dua",
+      "type": "source",
+      "durationInFrames": 150,
+      "purpose": "Teaching: the source, verbatim, with its reference.",
+      "onScreen": "quran:7:23 (pulled from the verified dataset)",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "kicker": "THE QUR'AN · AL-A'RAF 7:23",
+      "ref": "quran:7:23",
+      "showTransliteration": true
+    },
+    {
+      "id": "reflection",
+      "type": "reflection",
+      "durationInFrames": 150,
+      "purpose": "Reflection: our words, clearly labelled.",
+      "onScreen": "REFLECTION / Why this du'a / It doesn't make excuses or blame anyone else. It owns the mistake, then asks for forgiveness and mercy.",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "kicker": "REFLECTION",
+      "headline": [
+        {
+          "text": "Why this du'a",
+          "highlight": true
+        }
+      ],
+      "body": [
+        "It doesn't make excuses or blame anyone else.",
+        "It owns the mistake, then asks for forgiveness and mercy."
+      ]
+    },
+    {
+      "id": "moments",
+      "type": "cards",
+      "durationInFrames": 150,
+      "purpose": "Our suggestions, clearly ours.",
+      "onScreen": "WHEN TO SAY IT / After a mistake you regret · When you've hurt someone · In sujud, in your own words",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "kicker": "WHEN TO SAY IT",
+      "headline": [
+        {
+          "text": "After you've"
+        },
+        {
+          "text": "slipped.",
+          "highlight": true
+        }
+      ],
+      "enter": "pop",
+      "popStart": 12,
+      "popStagger": 16,
+      "cards": [
+        {
+          "text": "After a mistake you regret",
+          "status": "pass",
+          "tag": "TAWBAH"
+        },
+        {
+          "text": "When you've hurt someone",
+          "status": "pass",
+          "tag": "OWN IT"
+        },
+        {
+          "text": "In sujud, in your own words",
+          "status": "pass",
+          "tag": "SALAH"
+        }
+      ]
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "durationInFrames": 150,
+      "purpose": "One action + a gentle CTA.",
+      "onScreen": "Own it. Then ask. / Save this du'a for after a mistake",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "lines": [
+        {
+          "text": "Own it."
+        },
+        {
+          "text": "Then ask.",
+          "highlight": true
+        }
+      ],
+      "cta": "Save this du'a for after a mistake",
+      "ctaAt": 10,
+      "endCardAt": 20
+    }
+  ],
+  "cover": {
+    "kicker": "DUA OF THE DAY",
+    "headline": [
+      {
+        "text": "After a"
+      },
+      {
+        "text": "mistake",
+        "highlight": true
+      }
+    ]
+  },
+  "caption": {
+    "opening": "A du'a for after a mistake.",
+    "body": [
+      "Al-A'raf 7:23 is the du'a of Adam and his wife: owning that they wronged themselves, and asking their Lord for forgiveness and mercy.",
+      "Swipe for the Arabic, transliteration, meaning and moments to say it."
+    ],
+    "cta": "Save this du'a for after a mistake.",
+    "hashtags": [
+      "#IslamicReminder",
+      "#Dua",
+      "#DuaOfTheDay",
+      "#Tawbah"
+    ]
+  },
+  "primaryCta": {
+    "type": "save",
+    "text": "Save this du'a for after a mistake"
+  },
+  "claims": [
+    {
+      "text": "What quran:7:23 says, quoted verbatim.",
+      "kind": "source",
+      "ref": "quran:7:23"
+    },
+    {
+      "text": "Why this du'a matters and the moments to say it are our reflection.",
+      "kind": "reflection"
+    }
+  ],
+  "publish": {
+    "suggestedDate": "",
+    "notes": "Evergreen."
+  },
+  "repurposing": {
+    "carousel": [],
+    "followUpReel": "",
+    "linkedin": ""
+  }
+}

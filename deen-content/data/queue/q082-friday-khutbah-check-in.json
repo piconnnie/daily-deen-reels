@@ -1,0 +1,228 @@
+{
+  "kind": "carousel",
+  "brief": {
+    "topic": "Sahih Muslim 857: wudu, listen and keep silent on Friday",
+    "audience": "Muslims who want a short, trustworthy daily reminder they can act on",
+    "pillar": "F: Islamic Calendar & Occasions",
+    "series": "daily-check-in",
+    "objective": "saves",
+    "format": "check-in",
+    "targetDurationSec": 0,
+    "technicalDepth": "beginner",
+    "voiceover": false,
+    "research": "not-required",
+    "constraints": [],
+    "backlogId": "t032"
+  },
+  "coreInsight": "In Sahih Muslim 857, whoever performs ablution well, comes to the Friday prayer, listens and keeps silent is forgiven what is between that and the next Friday, with three days extra: a check-in on how we come to Jumu'ah.",
+  "hooks": [
+    {
+      "text": "Phone off for the khutbah?",
+      "angle": "Question",
+      "scores": {
+        "specificity": 5,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 5
+      },
+      "notes": "Specific and modern."
+    },
+    {
+      "text": "How do you come to Jumu'ah?",
+      "angle": "Question",
+      "scores": {
+        "specificity": 4,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 4
+      },
+      "notes": "Broader."
+    },
+    {
+      "text": "Listen like it's for you",
+      "angle": "Reframe",
+      "scores": {
+        "specificity": 3,
+        "relevance": 4,
+        "curiosity": 4,
+        "credibility": 4,
+        "comprehension": 4
+      },
+      "notes": "Better as the takeaway."
+    }
+  ],
+  "selectedHook": 0,
+  "selectionRationale": "Most relevant and clearest at a glance; the teaching pays it off.",
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "durationInFrames": 90,
+      "purpose": "Make the viewer pause.",
+      "onScreen": "Phone off for the khutbah? / A Friday check-in.",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "kicker": "DAILY REMINDER",
+      "lines": [
+        {
+          "text": "Phone off"
+        },
+        {
+          "text": "for the"
+        },
+        {
+          "text": "khutbah?",
+          "highlight": true
+        }
+      ],
+      "sub": "A Friday check-in."
+    },
+    {
+      "id": "hadith",
+      "type": "source",
+      "durationInFrames": 150,
+      "purpose": "Teaching: the source, verbatim, with its reference.",
+      "onScreen": "muslim:857b (pulled from the verified dataset)",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "kicker": "SAHIH MUSLIM 857",
+      "ref": "muslim:857b",
+      "excerpt": "He who performed ablution well, then came to Friday prayer, listened (to the sermon), kept silence all (his sins) between that time and the next Friday would be forgiven with three days extra"
+    },
+    {
+      "id": "practice",
+      "type": "checklist",
+      "durationInFrames": 150,
+      "purpose": "Check-in questions (our prompts).",
+      "onScreen": "CHECK-IN / Did I make wudu with care, not in a rush? · Did I arrive with time to settle? · Did I put my phone away for the khutbah? · What is one thing from the khutbah I remember?",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "kicker": "CHECK-IN",
+      "headline": [
+        {
+          "text": "Today's"
+        },
+        {
+          "text": "check-in.",
+          "highlight": true
+        }
+      ],
+      "items": [
+        "Did I make wudu with care, not in a rush?",
+        "Did I arrive with time to settle?",
+        "Did I put my phone away for the khutbah?",
+        "What is one thing from the khutbah I remember?"
+      ],
+      "itemStart": 10,
+      "itemStagger": 10
+    },
+    {
+      "id": "reflection",
+      "type": "reflection",
+      "durationInFrames": 150,
+      "purpose": "Reflection: our words, clearly labelled.",
+      "onScreen": "REFLECTION / Why it matters / The hadith describes small things: wudu done well, coming, listening, staying silent. None of it is hard. It just asks for our attention.",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "kicker": "REFLECTION",
+      "headline": [
+        {
+          "text": "Why it matters",
+          "highlight": true
+        }
+      ],
+      "body": [
+        "The hadith describes small things: wudu done well, coming, listening, staying silent.",
+        "None of it is hard. It just asks for our attention."
+      ]
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "durationInFrames": 150,
+      "purpose": "One action + a gentle CTA.",
+      "onScreen": "Listen like it's for you. / Save this for Friday mornings",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "lines": [
+        {
+          "text": "Listen like"
+        },
+        {
+          "text": "it's for you.",
+          "highlight": true
+        }
+      ],
+      "cta": "Save this for Friday mornings",
+      "ctaAt": 10,
+      "endCardAt": 20
+    }
+  ],
+  "cover": {
+    "kicker": "A MUSLIM'S DAILY CHECK-IN",
+    "headline": [
+      {
+        "text": "Phone off for"
+      },
+      {
+        "text": "the khutbah?",
+        "highlight": true
+      }
+    ]
+  },
+  "caption": {
+    "opening": "Jumu'ah Mubarak. A check-in for the khutbah.",
+    "body": [
+      "Sahih Muslim 857: whoever performs ablution well, comes to the Friday prayer, listens and keeps silent is forgiven what is between that and the next Friday, with three days extra.",
+      "Swipe for four honest questions for today."
+    ],
+    "cta": "Save this for Friday mornings.",
+    "hashtags": [
+      "#IslamicReminder",
+      "#JumuahMubarak",
+      "#Hadith",
+      "#DailyCheckIn"
+    ]
+  },
+  "primaryCta": {
+    "type": "save",
+    "text": "Save this for Friday mornings"
+  },
+  "claims": [
+    {
+      "text": "What muslim:857b says, quoted verbatim.",
+      "kind": "source",
+      "ref": "muslim:857b"
+    },
+    {
+      "text": "The check-in questions and the reflection are our own prompts.",
+      "kind": "reflection"
+    }
+  ],
+  "publish": {
+    "suggestedDate": "",
+    "notes": "Waits for its day.",
+    "occasion": "friday"
+  },
+  "repurposing": {
+    "carousel": [],
+    "followUpReel": "",
+    "linkedin": ""
+  }
+}

@@ -1,0 +1,206 @@
+{
+  "kind": "reel",
+  "brief": {
+    "topic": "Sahih Muslim 223: al-Hamdu Lillah fills the scale",
+    "audience": "Muslims who want a short, trustworthy daily reminder they can act on",
+    "pillar": "C: Daily Deen & Practical Islam",
+    "series": null,
+    "objective": "saves",
+    "format": "habit-checklist",
+    "targetDurationSec": 25,
+    "technicalDepth": "beginner",
+    "voiceover": false,
+    "research": "not-required",
+    "constraints": [],
+    "backlogId": "t024"
+  },
+  "coreInsight": "Sahih Muslim 223 says al-Hamdu Lillah fills the scale, and Subhan Allah and al-Hamdu Lillah fill what is between the heavens and the earth: attach them to small moments of the day.",
+  "hooks": [
+    {
+      "text": "Words that fill the scale",
+      "angle": "Curiosity",
+      "scores": {
+        "specificity": 5,
+        "relevance": 5,
+        "curiosity": 5,
+        "credibility": 5,
+        "comprehension": 4
+      },
+      "notes": "Straight from the hadith; invites the read."
+    },
+    {
+      "text": "Two words for every meal",
+      "angle": "Habit",
+      "scores": {
+        "specificity": 4,
+        "relevance": 4,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 5
+      },
+      "notes": "Narrower than the hadith."
+    },
+    {
+      "text": "Your easiest good deed today",
+      "angle": "Utility",
+      "scores": {
+        "specificity": 3,
+        "relevance": 4,
+        "curiosity": 4,
+        "credibility": 3,
+        "comprehension": 5
+      },
+      "notes": "Too vague."
+    }
+  ],
+  "selectedHook": 0,
+  "selectionRationale": "Most relevant and clearest at a glance; the teaching pays it off.",
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "durationInFrames": 90,
+      "purpose": "Make the viewer pause.",
+      "onScreen": "Words that fill the scale / A hadith to live today.",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "kicker": "DAILY REMINDER",
+      "lines": [
+        {
+          "text": "Words that"
+        },
+        {
+          "text": "fill the"
+        },
+        {
+          "text": "scale",
+          "highlight": true
+        }
+      ],
+      "sub": "A hadith to live today."
+    },
+    {
+      "id": "hadith",
+      "type": "source",
+      "durationInFrames": 420,
+      "purpose": "Teaching: the source, verbatim, with its reference.",
+      "onScreen": "muslim:223 (pulled from the verified dataset)",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "kicker": "SAHIH MUSLIM 223",
+      "ref": "muslim:223",
+      "excerpt": "al-Hamdu Lillah (all praise and gratitude is for Allah alone) fills the scale, and Subhan Allah (Glory be to Allah) and al-Hamdu Lillah fill up what is between the heavens and the earth"
+    },
+    {
+      "id": "practice",
+      "type": "checklist",
+      "durationInFrames": 255,
+      "purpose": "Takeaway in practice (our suggestions).",
+      "onScreen": "TRY THIS TODAY / Alhamdulillah when you wake up · SubhanAllah when something amazes you · Alhamdulillah after every meal",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "kicker": "TRY THIS TODAY",
+      "headline": [
+        {
+          "text": "Three easy"
+        },
+        {
+          "text": "moments.",
+          "highlight": true
+        }
+      ],
+      "items": [
+        "Alhamdulillah when you wake up",
+        "SubhanAllah when something amazes you",
+        "Alhamdulillah after every meal"
+      ],
+      "itemStart": 10,
+      "itemStagger": 10
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "durationInFrames": 150,
+      "purpose": "One action + a gentle CTA.",
+      "onScreen": "Fill today with dhikr. / Save this as a daily reminder",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "lines": [
+        {
+          "text": "Fill today"
+        },
+        {
+          "text": "with dhikr.",
+          "highlight": true
+        }
+      ],
+      "cta": "Save this as a daily reminder",
+      "ctaAt": 40,
+      "endCardAt": 70
+    }
+  ],
+  "cover": {
+    "kicker": "DAILY REMINDER",
+    "headline": [
+      {
+        "text": "Words that"
+      },
+      {
+        "text": "fill the scale",
+        "highlight": true
+      }
+    ]
+  },
+  "caption": {
+    "opening": "Two short words, and what they weigh.",
+    "body": [
+      "Sahih Muslim 223: al-Hamdu Lillah fills the scale, and Subhan Allah and al-Hamdu Lillah fill what is between the heavens and the earth.",
+      "Attach them to three moments today: waking up, something beautiful, and every meal."
+    ],
+    "cta": "Save this as a daily reminder.",
+    "hashtags": [
+      "#IslamicReminder",
+      "#Hadith",
+      "#Dhikr",
+      "#Alhamdulillah"
+    ]
+  },
+  "primaryCta": {
+    "type": "save",
+    "text": "Save this as a daily reminder"
+  },
+  "claims": [
+    {
+      "text": "What muslim:223 says, quoted verbatim.",
+      "kind": "source",
+      "ref": "muslim:223"
+    },
+    {
+      "text": "The three moments to say the dhikr are our suggestions.",
+      "kind": "reflection"
+    }
+  ],
+  "publish": {
+    "suggestedDate": "",
+    "notes": "Evergreen."
+  },
+  "repurposing": {
+    "carousel": [],
+    "followUpReel": "",
+    "linkedin": ""
+  },
+  "recitation": {
+    "ref": "quran:1:2"
+  }
+}

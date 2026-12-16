@@ -300,6 +300,90 @@
       "sources": [
         "quran:31:17"
       ]
+    },
+    {
+      "id": "t026",
+      "pillar": "B",
+      "format": "heart-reminder",
+      "status": "open",
+      "topic": "Fear not, I am with you both",
+      "angle": "Taking a hard right step with du'a and trust",
+      "research": false,
+      "sources": [
+        "quran:20:45-46"
+      ]
+    },
+    {
+      "id": "t027",
+      "pillar": "A",
+      "format": "hadith-practice",
+      "status": "open",
+      "topic": "Whoever fulfils his brother's needs",
+      "angle": "Meeting one real need for someone today",
+      "research": false,
+      "sources": [
+        "bukhari:2442"
+      ]
+    },
+    {
+      "id": "t028",
+      "pillar": "D",
+      "format": "dua",
+      "status": "open",
+      "topic": "Forgive and have mercy",
+      "angle": "A short Qur'anic du'a to learn and say often",
+      "research": false,
+      "sources": [
+        "quran:23:118"
+      ]
+    },
+    {
+      "id": "t029",
+      "pillar": "F",
+      "format": "hadith-practice",
+      "status": "open",
+      "topic": "Sending salawat on the Prophet ﷺ",
+      "angle": "A small Friday habit",
+      "research": false,
+      "sources": [
+        "muslim:408"
+      ]
+    },
+    {
+      "id": "t030",
+      "pillar": "B",
+      "format": "heart-reminder",
+      "status": "open",
+      "topic": "Even the prick of a thorn",
+      "angle": "What we carry with patience is not wasted",
+      "research": false,
+      "sources": [
+        "bukhari:5641"
+      ]
+    },
+    {
+      "id": "t031",
+      "pillar": "E",
+      "format": "before-you-scroll",
+      "status": "open",
+      "topic": "Safe from your tongue and hands",
+      "angle": "Comments and posts online",
+      "research": false,
+      "sources": [
+        "bukhari:10"
+      ]
+    },
+    {
+      "id": "t032",
+      "pillar": "F",
+      "format": "check-in",
+      "status": "open",
+      "topic": "Wudu, listen and keep silent on Friday",
+      "angle": "A khutbah check-in",
+      "research": false,
+      "sources": [
+        "muslim:857b"
+      ]
     }
   ]
 }

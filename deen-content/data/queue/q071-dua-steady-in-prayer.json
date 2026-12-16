@@ -1,0 +1,213 @@
+{
+  "kind": "reel",
+  "brief": {
+    "topic": "Ibrahim 14:40–41: a du'a to establish prayer",
+    "audience": "Muslims who want a short, trustworthy daily reminder they can act on",
+    "pillar": "D: Dua & Dhikr",
+    "series": "dua-of-the-day",
+    "objective": "saves",
+    "format": "dua",
+    "targetDurationSec": 25,
+    "technicalDepth": "beginner",
+    "voiceover": false,
+    "research": "not-required",
+    "constraints": [],
+    "backlogId": "t023"
+  },
+  "coreInsight": "Ibrahim 14:40–41 is part of Ibrahim's du'a: to be one who establishes prayer, for his descendants too, and for forgiveness for himself, his parents and the believers.",
+  "hooks": [
+    {
+      "text": "A du'a for your salah",
+      "angle": "Utility",
+      "scores": {
+        "specificity": 5,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 5
+      },
+      "notes": "Clear and saveable."
+    },
+    {
+      "text": "When prayer feels hard to keep",
+      "angle": "Personal recognition",
+      "scores": {
+        "specificity": 4,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 4
+      },
+      "notes": "Good, slightly heavier."
+    },
+    {
+      "text": "Ibrahim's du'a for his children",
+      "angle": "Story",
+      "scores": {
+        "specificity": 4,
+        "relevance": 4,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 4
+      },
+      "notes": "Better in the caption."
+    }
+  ],
+  "selectedHook": 0,
+  "selectionRationale": "Most relevant and clearest at a glance; the teaching pays it off.",
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "durationInFrames": 90,
+      "purpose": "Make the viewer pause.",
+      "onScreen": "A du'a for your salah / From the du'a of Ibrahim.",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "kicker": "DAILY REMINDER",
+      "lines": [
+        {
+          "text": "A du'a for"
+        },
+        {
+          "text": "your salah",
+          "highlight": true
+        }
+      ],
+      "sub": "From the du'a of Ibrahim."
+    },
+    {
+      "id": "dua",
+      "type": "source",
+      "durationInFrames": 450,
+      "purpose": "Teaching: the source, verbatim, with its reference.",
+      "onScreen": "quran:14:40-41 (pulled from the verified dataset)",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "kicker": "THE QUR'AN · IBRAHIM 14:40–41",
+      "ref": "quran:14:40-41",
+      "showTransliteration": true
+    },
+    {
+      "id": "moments",
+      "type": "cards",
+      "durationInFrames": 180,
+      "purpose": "Our suggestions, clearly ours.",
+      "onScreen": "WHEN TO SAY IT / When prayer feels heavy · For your children's prayer · For your parents, after salah",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "kicker": "WHEN TO SAY IT",
+      "headline": [
+        {
+          "text": "For you and"
+        },
+        {
+          "text": "yours.",
+          "highlight": true
+        }
+      ],
+      "enter": "pop",
+      "popStart": 12,
+      "popStagger": 16,
+      "cards": [
+        {
+          "text": "When prayer feels heavy",
+          "status": "pass",
+          "tag": "SALAH"
+        },
+        {
+          "text": "For your children's prayer",
+          "status": "pass",
+          "tag": "FAMILY"
+        },
+        {
+          "text": "For your parents, after salah",
+          "status": "pass",
+          "tag": "PARENTS"
+        }
+      ]
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "durationInFrames": 150,
+      "purpose": "One action + a gentle CTA.",
+      "onScreen": "Ask Allah for steady prayer. / Save this du'a for every day",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "lines": [
+        {
+          "text": "Ask Allah for"
+        },
+        {
+          "text": "steady prayer.",
+          "highlight": true
+        }
+      ],
+      "cta": "Save this du'a for every day",
+      "ctaAt": 40,
+      "endCardAt": 70
+    }
+  ],
+  "cover": {
+    "kicker": "DUA OF THE DAY",
+    "headline": [
+      {
+        "text": "A du'a for"
+      },
+      {
+        "text": "steady prayer",
+        "highlight": true
+      }
+    ]
+  },
+  "caption": {
+    "opening": "A du'a for when prayer feels hard to hold on to.",
+    "body": [
+      "Ibrahim 14:40–41 is part of Ibrahim's du'a: to be one who establishes prayer, and his descendants too, with forgiveness for himself, his parents and the believers.",
+      "Say it after salah today, and name the people you're praying for."
+    ],
+    "cta": "Save this du'a for every day.",
+    "hashtags": [
+      "#IslamicReminder",
+      "#Dua",
+      "#DuaOfTheDay",
+      "#Salah"
+    ]
+  },
+  "primaryCta": {
+    "type": "save",
+    "text": "Save this du'a for every day"
+  },
+  "claims": [
+    {
+      "text": "What quran:14:40-41 says, quoted verbatim.",
+      "kind": "source",
+      "ref": "quran:14:40-41"
+    },
+    {
+      "text": "The moments to say it are our suggestions.",
+      "kind": "reflection"
+    }
+  ],
+  "publish": {
+    "suggestedDate": "",
+    "notes": "Evergreen."
+  },
+  "repurposing": {
+    "carousel": [],
+    "followUpReel": "",
+    "linkedin": ""
+  }
+}

@@ -1,0 +1,243 @@
+{
+  "kind": "carousel",
+  "brief": {
+    "topic": "Al-Hashr 59:10: no resentment in our hearts",
+    "audience": "Muslims who want a short, trustworthy daily reminder they can act on",
+    "pillar": "A: Qur'an & Hadith",
+    "series": "one-ayah-one-lesson",
+    "objective": "saves",
+    "format": "ayah-lesson",
+    "targetDurationSec": 0,
+    "technicalDepth": "beginner",
+    "voiceover": false,
+    "research": "not-required",
+    "constraints": [],
+    "backlogId": "t020"
+  },
+  "coreInsight": "Al-Hashr 59:10 is a du'a of the believers who came later, asking forgiveness for themselves and those before them and that no resentment be put in their hearts toward those who believe.",
+  "hooks": [
+    {
+      "text": "Holding a grudge?",
+      "angle": "Personal recognition",
+      "scores": {
+        "specificity": 5,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 5
+      },
+      "notes": "Direct and relatable."
+    },
+    {
+      "text": "A du'a for a heavy heart",
+      "angle": "Utility",
+      "scores": {
+        "specificity": 4,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 5
+      },
+      "notes": "Close second."
+    },
+    {
+      "text": "The heart they asked for",
+      "angle": "Curiosity",
+      "scores": {
+        "specificity": 3,
+        "relevance": 4,
+        "curiosity": 5,
+        "credibility": 4,
+        "comprehension": 3
+      },
+      "notes": "Too vague at a glance."
+    }
+  ],
+  "selectedHook": 0,
+  "selectionRationale": "Most relevant and clearest at a glance; the teaching pays it off.",
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "durationInFrames": 90,
+      "purpose": "Make the viewer pause.",
+      "onScreen": "Holding a grudge? / One ayah. One lesson.",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "kicker": "DAILY REMINDER",
+      "lines": [
+        {
+          "text": "Holding a"
+        },
+        {
+          "text": "grudge?",
+          "highlight": true
+        }
+      ],
+      "sub": "One ayah. One lesson."
+    },
+    {
+      "id": "ayah",
+      "type": "source",
+      "durationInFrames": 150,
+      "purpose": "Teaching: the source, verbatim, with its reference.",
+      "onScreen": "quran:59:10 (pulled from the verified dataset)",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "kicker": "THE QUR'AN · AL-HASHR 59:10",
+      "ref": "quran:59:10",
+      "showTransliteration": true
+    },
+    {
+      "id": "context",
+      "type": "source",
+      "durationInFrames": 150,
+      "purpose": "Teaching: the source, verbatim, with its reference.",
+      "onScreen": "quran:59:9 (pulled from the verified dataset)",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "kicker": "CONTEXT · THE AYAH BEFORE",
+      "ref": "quran:59:9",
+      "excerpt": "They love those who emigrated to them and find not any want in their breasts of what the emigrants were given but give [them] preference over themselves, even though they are in privation"
+    },
+    {
+      "id": "reflection",
+      "type": "reflection",
+      "durationInFrames": 150,
+      "purpose": "Reflection: our words, clearly labelled.",
+      "onScreen": "REFLECTION / The lesson / The ayah before describes the people of Madinah, who loved those who came to them and held nothing in their hearts over what others were given. Then the believers after them ask Allah to keep resentment out of their hearts. A clean heart is something we ask for.",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "kicker": "REFLECTION",
+      "headline": [
+        {
+          "text": "The lesson",
+          "highlight": true
+        }
+      ],
+      "body": [
+        "The ayah before describes the people of Madinah, who loved those who came to them and held nothing in their hearts over what others were given.",
+        "Then the believers after them ask Allah to keep resentment out of their hearts. A clean heart is something we ask for."
+      ]
+    },
+    {
+      "id": "practice",
+      "type": "checklist",
+      "durationInFrames": 150,
+      "purpose": "Takeaway in practice (our suggestions).",
+      "onScreen": "LIVE IT TODAY / Make du'a for someone you resent, by name · Don't replay the old argument tonight · Say this ayah's du'a after salah",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "kicker": "LIVE IT TODAY",
+      "headline": [
+        {
+          "text": "Three small"
+        },
+        {
+          "text": "steps.",
+          "highlight": true
+        }
+      ],
+      "items": [
+        "Make du'a for someone you resent, by name",
+        "Don't replay the old argument tonight",
+        "Say this ayah's du'a after salah"
+      ],
+      "itemStart": 10,
+      "itemStagger": 10
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "durationInFrames": 150,
+      "purpose": "One action + a gentle CTA.",
+      "onScreen": "Ask Allah for a clean heart. / Save this du'a for a heavy heart",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "lines": [
+        {
+          "text": "Ask Allah for"
+        },
+        {
+          "text": "a clean heart.",
+          "highlight": true
+        }
+      ],
+      "cta": "Save this du'a for a heavy heart",
+      "ctaAt": 10,
+      "endCardAt": 20
+    }
+  ],
+  "cover": {
+    "kicker": "ONE AYAH. ONE LESSON.",
+    "headline": [
+      {
+        "text": "A heart free"
+      },
+      {
+        "text": "of resentment",
+        "highlight": true
+      }
+    ]
+  },
+  "caption": {
+    "opening": "A du'a for when a grudge won't let go.",
+    "body": [
+      "Al-Hashr 59:10, with the ayah before it (59:9): the believers who came later ask their Lord to forgive them and those before them, and to put no resentment in their hearts.",
+      "Swipe for the lesson and three small steps for today."
+    ],
+    "cta": "Save this du'a for a heavy heart.",
+    "hashtags": [
+      "#IslamicReminder",
+      "#Quran",
+      "#OneAyahOneLesson",
+      "#Forgiveness"
+    ]
+  },
+  "primaryCta": {
+    "type": "save",
+    "text": "Save this du'a for a heavy heart"
+  },
+  "claims": [
+    {
+      "text": "What quran:59:10 says, quoted verbatim.",
+      "kind": "source",
+      "ref": "quran:59:10"
+    },
+    {
+      "text": "What quran:59:9 says, quoted verbatim.",
+      "kind": "source",
+      "ref": "quran:59:9"
+    },
+    {
+      "text": "The lesson and the three steps are our reflection on the ayat.",
+      "kind": "reflection"
+    }
+  ],
+  "publish": {
+    "suggestedDate": "",
+    "notes": "Evergreen."
+  },
+  "repurposing": {
+    "carousel": [],
+    "followUpReel": "",
+    "linkedin": ""
+  }
+}
