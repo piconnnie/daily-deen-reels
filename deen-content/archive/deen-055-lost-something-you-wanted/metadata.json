@@ -1,0 +1,249 @@
+{
+  "contentId": "deen-055-lost-something-you-wanted",
+  "version": 1,
+  "generatedAt": "2026-12-15T19:46:24.376Z",
+  "pillar": "A: Qur'an & Hadith",
+  "format": "ayah-lesson",
+  "objective": "saves",
+  "targetAudience": "Muslims who want a short, trustworthy daily reminder they can act on",
+  "topic": "Al-Hadid 57:23: not despairing over what is missed, not boasting over what is given",
+  "coreInsight": "Al-Hadid 57:22–23: what happens is already known to Allah, so that we do not despair over what we missed or become proud over what we were given.",
+  "hookVariants": [
+    {
+      "text": "Lost something you really wanted?",
+      "angle": "Personal recognition",
+      "scores": {
+        "specificity": 5,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 5
+      },
+      "total": 24
+    },
+    {
+      "text": "How to hold what you have",
+      "angle": "Curiosity",
+      "scores": {
+        "specificity": 3,
+        "relevance": 4,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 4
+      },
+      "total": 20
+    },
+    {
+      "text": "Not too sad. Not too proud.",
+      "angle": "Reframe",
+      "scores": {
+        "specificity": 4,
+        "relevance": 4,
+        "curiosity": 4,
+        "credibility": 4,
+        "comprehension": 5
+      },
+      "total": 21
+    }
+  ],
+  "selectedHook": "Lost something you really wanted?",
+  "selectionRationale": "Most relevant and clearest at a glance; the teaching pays it off.",
+  "script": [
+    {
+      "scene": "hook",
+      "onScreen": "Lost something you wanted? / One ayah. One lesson.",
+      "voiceover": null
+    },
+    {
+      "scene": "ayah",
+      "onScreen": "quran:57:23 (pulled from the verified dataset)",
+      "voiceover": null
+    },
+    {
+      "scene": "context",
+      "onScreen": "quran:57:22 (pulled from the verified dataset)",
+      "voiceover": null
+    },
+    {
+      "scene": "reflection",
+      "onScreen": "REFLECTION / The lesson / The ayah before: what befalls us is already in a register with Allah. This ayah gives the reason: so we don't despair over what we missed, or boast of what we got. Both the loss and the gift are held lightly, in Allah's hands.",
+      "voiceover": null
+    },
+    {
+      "scene": "practice",
+      "onScreen": "LIVE IT TODAY / Name one thing you missed, and let it go to Allah · Name one thing you were given, and say alhamdulillah · Speak of your blessings without boasting",
+      "voiceover": null
+    },
+    {
+      "scene": "takeaway",
+      "onScreen": "Not crushed. Not proud. Grateful. / Save this for the next disappointment",
+      "voiceover": null
+    }
+  ],
+  "sceneTimings": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "startFrame": 0,
+      "endFrame": 90,
+      "startSec": 0,
+      "endSec": 3
+    },
+    {
+      "id": "ayah",
+      "type": "source",
+      "startFrame": 90,
+      "endFrame": 240,
+      "startSec": 3,
+      "endSec": 8
+    },
+    {
+      "id": "context",
+      "type": "source",
+      "startFrame": 240,
+      "endFrame": 390,
+      "startSec": 8,
+      "endSec": 13
+    },
+    {
+      "id": "reflection",
+      "type": "reflection",
+      "startFrame": 390,
+      "endFrame": 540,
+      "startSec": 13,
+      "endSec": 18
+    },
+    {
+      "id": "practice",
+      "type": "checklist",
+      "startFrame": 540,
+      "endFrame": 690,
+      "startSec": 18,
+      "endSec": 23
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "startFrame": 690,
+      "endFrame": 840,
+      "startSec": 23,
+      "endSec": 28
+    }
+  ],
+  "caption": "An ayah for the job you didn't get, and the one you did.\n\nAl-Hadid 57:23, with the ayah before it (57:22).\n\nSwipe for the lesson and three small ways to hold loss and blessing lightly.\n\nSave this for the next disappointment.\n\n📖 Sources\n• Qur'an 57:23 (tr. Saheeh International) — quran.com/57/23\n• Qur'an 57:22 (tr. Saheeh International) — quran.com/57/22\n\n#IslamicReminder #Quran #OneAyahOneLesson #Tawakkul",
+  "hashtags": [
+    "#IslamicReminder",
+    "#Quran",
+    "#OneAyahOneLesson",
+    "#Tawakkul"
+  ],
+  "primaryCta": {
+    "type": "save",
+    "text": "Save this for the next disappointment"
+  },
+  "coverHeadline": "Lost something you wanted?",
+  "sources": [
+    {
+      "ref": "quran:57:23",
+      "citation": "Qur'an 57:23",
+      "url": "https://quran.com/57/23",
+      "translation": "Saheeh International",
+      "grade": null,
+      "english": "In order that you not despair over what has eluded you and not exult [in pride] over what He has given you. And Allah does not like everyone self-deluded and boastful"
+    },
+    {
+      "ref": "quran:57:22",
+      "citation": "Qur'an 57:22",
+      "url": "https://quran.com/57/22",
+      "translation": "Saheeh International",
+      "grade": null,
+      "english": "No disaster strikes upon the earth or among yourselves except that it is in a register before We bring it into being - indeed that, for Allah, is easy"
+    }
+  ],
+  "sourcesNote": "Quotes pulled verbatim from the pinned datasets in sources/sources.json; everything else is our own reflection.",
+  "claims": [
+    {
+      "text": "What quran:57:23 says, quoted verbatim.",
+      "kind": "source",
+      "ref": "quran:57:23"
+    },
+    {
+      "text": "What quran:57:22 says, quoted verbatim.",
+      "kind": "source",
+      "ref": "quran:57:22"
+    },
+    {
+      "text": "The lesson and the three suggestions are our reflection on the ayat.",
+      "kind": "reflection"
+    }
+  ],
+  "estimatedDurationSec": 28,
+  "dimensions": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "dependencies": {
+    "fonts": [
+      "public/fonts/InterDisplay-Bold.otf",
+      "public/fonts/InterDisplay-SemiBold.otf",
+      "public/fonts/Inter-Regular.otf",
+      "public/fonts/Inter-Medium.otf",
+      "public/fonts/Inter-SemiBold.otf",
+      "public/fonts/DejaVuSansMono.ttf",
+      "public/fonts/DejaVuSansMono-Bold.ttf"
+    ],
+    "audio": [],
+    "externalServices": []
+  },
+  "files": {
+    "reel": "output/reels/deen-055-lost-something-you-wanted.mp4",
+    "cover": "output/covers/deen-055-lost-something-you-wanted.png",
+    "caption": "output/captions/deen-055-lost-something-you-wanted.txt",
+    "storyboard": "output/storyboards/deen-055-lost-something-you-wanted.md",
+    "subtitles": "output/storyboards/deen-055-lost-something-you-wanted.srt"
+  },
+  "qa": {
+    "status": "automated-passed",
+    "ranAt": "2026-12-15T19:46:29.700Z",
+    "errors": 0,
+    "warnings": 0,
+    "report": "output/qa/deen-055-lost-something-you-wanted/report.md",
+    "manualChecks": {
+      "status": "pending",
+      "items": [
+        "Open every source link (quran.com / sunnah.com) and confirm the quote, reference and translation match what is on screen.",
+        "Read our own words (hook, reflection, caption) once more: nothing is attributed to Allah or the Prophet ﷺ that is not in the quoted source, and nothing reads as a ruling.",
+        "Watch the full MP4 at normal speed on a phone (pacing, readability, transitions) and listen to the recitation: it starts cleanly and is never cut.",
+        "Read the caption once more in Instagram's composer before posting."
+      ]
+    }
+  },
+  "approval": {
+    "status": "pending",
+    "approvedBy": null,
+    "approvedAt": null
+  },
+  "suggestedPublicationDate": "",
+  "publishNotes": "Evergreen.",
+  "repurposing": {
+    "carousel": [],
+    "followUpReel": "",
+    "linkedin": ""
+  },
+  "metricsToCapture": [
+    "reach",
+    "non_follower_reach",
+    "plays",
+    "avg_watch_time_sec",
+    "avg_watch_time_pct_of_duration",
+    "skip_rate (if shown)",
+    "shares",
+    "saves",
+    "comments_meaningful (manually counted)",
+    "profile_visits",
+    "follows",
+    "production_time_min"
+  ],
+  "performance": null
+}
