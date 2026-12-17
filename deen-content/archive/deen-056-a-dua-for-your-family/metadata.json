@@ -1,0 +1,212 @@
+{
+  "contentId": "deen-056-a-dua-for-your-family",
+  "version": 1,
+  "generatedAt": "2026-12-17T05:56:57.696Z",
+  "pillar": "D: Dua & Dhikr",
+  "format": "dua",
+  "objective": "saves",
+  "targetAudience": "Muslims who want a short, trustworthy daily reminder they can act on",
+  "topic": "Al-Furqan 25:74: a du'a for spouses and children",
+  "coreInsight": "Al-Furqan 25:74 is a du'a for our spouses and children to be a comfort to our eyes, and for us to be an example for the righteous.",
+  "hookVariants": [
+    {
+      "text": "A du'a for your family",
+      "angle": "Practical",
+      "scores": {
+        "specificity": 5,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 5
+      },
+      "total": 24
+    },
+    {
+      "text": "Pray for your home like this",
+      "angle": "Invitation",
+      "scores": {
+        "specificity": 4,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 4
+      },
+      "total": 22
+    },
+    {
+      "text": "Comfort for your eyes",
+      "angle": "Curiosity",
+      "scores": {
+        "specificity": 3,
+        "relevance": 4,
+        "curiosity": 5,
+        "credibility": 5,
+        "comprehension": 3
+      },
+      "total": 20
+    }
+  ],
+  "selectedHook": "A du'a for your family",
+  "selectionRationale": "Most relevant and clearest at a glance; the teaching pays it off.",
+  "script": [
+    {
+      "scene": "hook",
+      "onScreen": "A du'a for your family / Learn it from the Qur'an.",
+      "voiceover": null
+    },
+    {
+      "scene": "dua",
+      "onScreen": "quran:25:74 (pulled from the verified dataset)",
+      "voiceover": null
+    },
+    {
+      "scene": "moments",
+      "onScreen": "WHEN TO SAY IT / For your spouse and children · For the family you hope for · After salah, in your own words",
+      "voiceover": null
+    },
+    {
+      "scene": "takeaway",
+      "onScreen": "Pray for your home by name. / Save this du'a for your family",
+      "voiceover": null
+    }
+  ],
+  "sceneTimings": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "startFrame": 0,
+      "endFrame": 90,
+      "startSec": 0,
+      "endSec": 3
+    },
+    {
+      "id": "dua",
+      "type": "source",
+      "startFrame": 90,
+      "endFrame": 506,
+      "startSec": 3,
+      "endSec": 16.87
+    },
+    {
+      "id": "moments",
+      "type": "cards",
+      "startFrame": 506,
+      "endFrame": 686,
+      "startSec": 16.87,
+      "endSec": 22.87
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "startFrame": 686,
+      "endFrame": 836,
+      "startSec": 22.87,
+      "endSec": 27.87
+    }
+  ],
+  "caption": "A du'a for your family, from the Qur'an.\n\nAl-Furqan 25:74 describes the servants of the Most Merciful asking for their spouses and children to be a comfort to their eyes.\n\nSay it after salah tonight, and mention your family by name.\n\nSave this du'a for your family.\n\n📖 Sources\n• Qur'an 25:74 (tr. Saheeh International) — quran.com/25/74\n• Recitation: Qur'an 25:74 — Maher Al-Muaiqly (EveryAyah.com) — quran.com/25/74\n\n#IslamicReminder #Dua #DuaOfTheDay #MuslimFamily",
+  "hashtags": [
+    "#IslamicReminder",
+    "#Dua",
+    "#DuaOfTheDay",
+    "#MuslimFamily"
+  ],
+  "primaryCta": {
+    "type": "save",
+    "text": "Save this du'a for your family"
+  },
+  "coverHeadline": "A du'a for your family",
+  "sources": [
+    {
+      "ref": "quran:25:74",
+      "citation": "Qur'an 25:74",
+      "url": "https://quran.com/25/74",
+      "translation": "Saheeh International",
+      "grade": null,
+      "english": "And those who say, \"Our Lord, grant us from among our wives and offspring comfort to our eyes and make us an example for the righteous"
+    }
+  ],
+  "sourcesNote": "Quotes pulled verbatim from the pinned datasets in sources/sources.json; everything else is our own reflection.",
+  "claims": [
+    {
+      "text": "What quran:25:74 says, quoted verbatim.",
+      "kind": "source",
+      "ref": "quran:25:74"
+    },
+    {
+      "text": "The moments to say it are our suggestions.",
+      "kind": "reflection"
+    }
+  ],
+  "estimatedDurationSec": 27.87,
+  "dimensions": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "dependencies": {
+    "fonts": [
+      "public/fonts/InterDisplay-Bold.otf",
+      "public/fonts/InterDisplay-SemiBold.otf",
+      "public/fonts/Inter-Regular.otf",
+      "public/fonts/Inter-Medium.otf",
+      "public/fonts/Inter-SemiBold.otf",
+      "public/fonts/DejaVuSansMono.ttf",
+      "public/fonts/DejaVuSansMono-Bold.ttf"
+    ],
+    "audio": [
+      "public/audio/deen-056-a-dua-for-your-family-bed.wav"
+    ],
+    "externalServices": []
+  },
+  "files": {
+    "reel": "output/reels/deen-056-a-dua-for-your-family.mp4",
+    "cover": "output/covers/deen-056-a-dua-for-your-family.png",
+    "caption": "output/captions/deen-056-a-dua-for-your-family.txt",
+    "storyboard": "output/storyboards/deen-056-a-dua-for-your-family.md",
+    "subtitles": "output/storyboards/deen-056-a-dua-for-your-family.srt"
+  },
+  "qa": {
+    "status": "automated-passed",
+    "ranAt": "2026-12-17T05:57:02.798Z",
+    "errors": 0,
+    "warnings": 0,
+    "report": "output/qa/deen-056-a-dua-for-your-family/report.md",
+    "manualChecks": {
+      "status": "pending",
+      "items": [
+        "Open every source link (quran.com / sunnah.com) and confirm the quote, reference and translation match what is on screen.",
+        "Read our own words (hook, reflection, caption) once more: nothing is attributed to Allah or the Prophet ﷺ that is not in the quoted source, and nothing reads as a ruling.",
+        "Watch the full MP4 at normal speed on a phone (pacing, readability, transitions) and listen to the recitation: it starts cleanly and is never cut.",
+        "Read the caption once more in Instagram's composer before posting."
+      ]
+    }
+  },
+  "approval": {
+    "status": "pending",
+    "approvedBy": null,
+    "approvedAt": null
+  },
+  "suggestedPublicationDate": "",
+  "publishNotes": "Evergreen.",
+  "repurposing": {
+    "carousel": [],
+    "followUpReel": "",
+    "linkedin": ""
+  },
+  "metricsToCapture": [
+    "reach",
+    "non_follower_reach",
+    "plays",
+    "avg_watch_time_sec",
+    "avg_watch_time_pct_of_duration",
+    "skip_rate (if shown)",
+    "shares",
+    "saves",
+    "comments_meaningful (manually counted)",
+    "profile_visits",
+    "follows",
+    "production_time_min"
+  ],
+  "performance": null
+}
