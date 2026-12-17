@@ -1,0 +1,38 @@
+{
+  "id": "deen-056-a-dua-for-your-family",
+  "createdAt": "2026-12-17T05:57:02.843Z",
+  "kind": "reel",
+  "release": {
+    "tag": "reel-deen-056-a-dua-for-your-family",
+    "cover": "deen-056-a-dua-for-your-family.jpg",
+    "contactSheet": "deen-056-a-dua-for-your-family-contact-sheet.png",
+    "video": "deen-056-a-dua-for-your-family.mp4"
+  },
+  "sha256": {
+    "video": "48081a87904f82c8dde86f56516208305f7cd75d2e685b28bd165ea89a22a33e",
+    "cover": "85298fcd0104100de446d41debff1790978fe428a7efd2da319aa85479020caf"
+  },
+  "durationSec": 27.87,
+  "qa": {
+    "status": "automated-passed",
+    "errors": 0,
+    "warnings": 0,
+    "checks": 49
+  },
+  "critic": null,
+  "needsAttention": false,
+  "attentionReasons": [],
+  "approval": {
+    "status": "pending",
+    "approvedBy": null,
+    "approvedAt": null
+  },
+  "publish": {
+    "status": "pending",
+    "mediaId": null,
+    "permalink": null,
+    "publishedAt": null,
+    "attempts": 0,
+    "lastError": null
+  }
+}
