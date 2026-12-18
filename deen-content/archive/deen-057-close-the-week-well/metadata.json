@@ -1,0 +1,156 @@
+{
+  "contentId": "deen-057-close-the-week-well",
+  "version": 1,
+  "generatedAt": "2026-12-18T05:28:30.637Z",
+  "pillar": "F: Islamic Calendar & Occasions",
+  "format": "story-check-in",
+  "objective": "replies",
+  "targetAudience": "Muslims who want a short, trustworthy daily reminder they can act on",
+  "topic": "Friday reset: closing the week well",
+  "coreInsight": "A short Friday check-in to close the week: istighfar, letting go, a call home and one intention for next week.",
+  "hookVariants": [
+    {
+      "text": "Close the week well",
+      "angle": "Invitation",
+      "scores": {
+        "specificity": 4,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 5
+      },
+      "total": 23
+    },
+    {
+      "text": "A Friday reset",
+      "angle": "Name",
+      "scores": {
+        "specificity": 3,
+        "relevance": 4,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 5
+      },
+      "total": 21
+    },
+    {
+      "text": "How did this week go?",
+      "angle": "Question",
+      "scores": {
+        "specificity": 3,
+        "relevance": 4,
+        "curiosity": 3,
+        "credibility": 5,
+        "comprehension": 5
+      },
+      "total": 20
+    }
+  ],
+  "selectedHook": "Close the week well",
+  "selectionRationale": "Most relevant and gentle; invites a check-in without guilt.",
+  "script": [
+    {
+      "scene": "check",
+      "onScreen": "FRIDAY RESET / Did I make istighfar for this week? · Is there someone I need to forgive? · Did I call or message my family? · What is one intention for next week?",
+      "voiceover": null
+    }
+  ],
+  "sceneTimings": [
+    {
+      "id": "check",
+      "type": "checklist",
+      "startFrame": 0,
+      "endFrame": 150,
+      "startSec": 0,
+      "endSec": 5
+    }
+  ],
+  "caption": "Jumu'ah Mubarak. A quiet reset before the new week.\n\nIstighfar · forgiveness · family · one intention.\n\nReply with your intention for next week.\n\n#IslamicReminder #JumuahMubarak #DailyDeen",
+  "hashtags": [
+    "#IslamicReminder",
+    "#JumuahMubarak",
+    "#DailyDeen"
+  ],
+  "primaryCta": {
+    "type": "question",
+    "text": "Reply: your one intention for next week?"
+  },
+  "coverHeadline": "Close the week well",
+  "sources": [],
+  "sourcesNote": "Quotes pulled verbatim from the pinned datasets in sources/sources.json; everything else is our own reflection.",
+  "claims": [
+    {
+      "text": "The check-in questions are our own prompts.",
+      "kind": "reflection"
+    }
+  ],
+  "estimatedDurationSec": 5,
+  "dimensions": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "dependencies": {
+    "fonts": [
+      "public/fonts/InterDisplay-Bold.otf",
+      "public/fonts/InterDisplay-SemiBold.otf",
+      "public/fonts/Inter-Regular.otf",
+      "public/fonts/Inter-Medium.otf",
+      "public/fonts/Inter-SemiBold.otf",
+      "public/fonts/DejaVuSansMono.ttf",
+      "public/fonts/DejaVuSansMono-Bold.ttf"
+    ],
+    "audio": [],
+    "externalServices": []
+  },
+  "files": {
+    "reel": "output/reels/deen-057-close-the-week-well.mp4",
+    "cover": "output/covers/deen-057-close-the-week-well.png",
+    "caption": "output/captions/deen-057-close-the-week-well.txt",
+    "storyboard": "output/storyboards/deen-057-close-the-week-well.md",
+    "subtitles": "output/storyboards/deen-057-close-the-week-well.srt"
+  },
+  "qa": {
+    "status": "automated-passed",
+    "ranAt": "2026-12-18T05:28:31.609Z",
+    "errors": 0,
+    "warnings": 0,
+    "report": "output/qa/deen-057-close-the-week-well/report.md",
+    "manualChecks": {
+      "status": "pending",
+      "items": [
+        "Open every source link (quran.com / sunnah.com) and confirm the quote, reference and translation match what is on screen.",
+        "Read our own words (hook, reflection, caption) once more: nothing is attributed to Allah or the Prophet ﷺ that is not in the quoted source, and nothing reads as a ruling.",
+        "Watch the full MP4 at normal speed on a phone (pacing, readability, transitions) and listen to the recitation: it starts cleanly and is never cut.",
+        "Read the caption once more in Instagram's composer before posting."
+      ]
+    }
+  },
+  "approval": {
+    "status": "pending",
+    "approvedBy": null,
+    "approvedAt": null
+  },
+  "suggestedPublicationDate": "",
+  "publishNotes": "Evergreen.",
+  "repurposing": {
+    "carousel": [],
+    "followUpReel": "",
+    "linkedin": ""
+  },
+  "metricsToCapture": [
+    "reach",
+    "non_follower_reach",
+    "plays",
+    "avg_watch_time_sec",
+    "avg_watch_time_pct_of_duration",
+    "skip_rate (if shown)",
+    "shares",
+    "saves",
+    "comments_meaningful (manually counted)",
+    "profile_visits",
+    "follows",
+    "production_time_min"
+  ],
+  "performance": null
+}
