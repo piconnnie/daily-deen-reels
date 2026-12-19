@@ -39,12 +39,12 @@
     "pr": 59
   },
   "publish": {
-    "status": "failed",
-    "mediaId": null,
-    "permalink": null,
-    "publishedAt": null,
-    "attempts": 1,
-    "lastError": "Graph API POST 17841415816230293/media_publish → 400: Media ID is not available (type OAuthException, code 9007, subcode 2207027)",
+    "status": "published",
+    "mediaId": "17968592247010485",
+    "permalink": "https://www.instagram.com/p/DhIdMfpFGaa/",
+    "publishedAt": "2026-12-19T13:40:51.544Z",
+    "attempts": 2,
+    "lastError": null,
     "lastAttemptAt": "2026-12-19T13:35:14.696Z"
   }
 }
