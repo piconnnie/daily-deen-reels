@@ -1,0 +1,48 @@
+{
+  "id": "deen-058-when-youre-unsure",
+  "createdAt": "2026-12-19T05:18:27.661Z",
+  "kind": "carousel",
+  "release": {
+    "tag": "reel-deen-058-when-youre-unsure",
+    "cover": "deen-058-when-youre-unsure.jpg",
+    "contactSheet": "deen-058-when-youre-unsure-contact-sheet.png",
+    "slides": [
+      "deen-058-when-youre-unsure-slide-01.jpg",
+      "deen-058-when-youre-unsure-slide-02.jpg",
+      "deen-058-when-youre-unsure-slide-03.jpg",
+      "deen-058-when-youre-unsure-slide-04.jpg"
+    ]
+  },
+  "sha256": {
+    "cover": "79a2965a8404badcaaa1b8dda07e1f8818aff066957cd61c1b499c9984809c18",
+    "slides": [
+      "79a2965a8404badcaaa1b8dda07e1f8818aff066957cd61c1b499c9984809c18",
+      "1ccc428926196ac27aed0121944628a4781cc4967efd0ce6fbc2d180d01e90e2",
+      "2d03abd9d4dea2f3db8969ec790bc3a3a1225deda51ec7c58e5bec00fef108ff",
+      "98fd6d6f4aad16fa6c433c442f5c1df9fec3339cf9c97d769e0c67b77e1fc21a"
+    ]
+  },
+  "durationSec": null,
+  "qa": {
+    "status": "automated-passed",
+    "errors": 0,
+    "warnings": 1,
+    "checks": 30
+  },
+  "critic": null,
+  "needsAttention": false,
+  "attentionReasons": [],
+  "approval": {
+    "status": "pending",
+    "approvedBy": null,
+    "approvedAt": null
+  },
+  "publish": {
+    "status": "pending",
+    "mediaId": null,
+    "permalink": null,
+    "publishedAt": null,
+    "attempts": 0,
+    "lastError": null
+  }
+}
