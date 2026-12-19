@@ -1,0 +1,210 @@
+{
+  "contentId": "deen-058-when-youre-unsure",
+  "version": 1,
+  "generatedAt": "2026-12-19T05:18:23.991Z",
+  "pillar": "D: Dua & Dhikr",
+  "format": "dua-card",
+  "objective": "saves",
+  "targetAudience": "Muslims who want a short, trustworthy daily reminder they can act on",
+  "topic": "Al-Kahf 18:10: the du'a of the youths of the cave",
+  "coreInsight": "Al-Kahf 18:10 is the du'a of the youths who took refuge in the cave: asking Allah for mercy and right guidance in their affair.",
+  "hookVariants": [
+    {
+      "text": "When you don't know which way to go",
+      "angle": "Personal recognition",
+      "scores": {
+        "specificity": 5,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 5
+      },
+      "total": 24
+    },
+    {
+      "text": "A du'a for big decisions",
+      "angle": "Practical",
+      "scores": {
+        "specificity": 4,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 5
+      },
+      "total": 23
+    },
+    {
+      "text": "The du'a from the cave",
+      "angle": "Curiosity",
+      "scores": {
+        "specificity": 4,
+        "relevance": 4,
+        "curiosity": 5,
+        "credibility": 5,
+        "comprehension": 4
+      },
+      "total": 22
+    }
+  ],
+  "selectedHook": "When you don't know which way to go",
+  "selectionRationale": "Most relevant and clearest at a glance; the teaching pays it off.",
+  "script": [
+    {
+      "scene": "hook",
+      "onScreen": "When you don't know which way to go / A du'a from Surah Al-Kahf.",
+      "voiceover": null
+    },
+    {
+      "scene": "dua",
+      "onScreen": "quran:18:10 (pulled from the verified dataset)",
+      "voiceover": null
+    },
+    {
+      "scene": "moments",
+      "onScreen": "WHEN TO SAY IT / Before a big decision · When the way ahead is unclear · In sujud, in your own words",
+      "voiceover": null
+    },
+    {
+      "scene": "takeaway",
+      "onScreen": "Ask for mercy. Ask for guidance. / Save it for your next big decision",
+      "voiceover": null
+    }
+  ],
+  "sceneTimings": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "startFrame": 0,
+      "endFrame": 90,
+      "startSec": 0,
+      "endSec": 3
+    },
+    {
+      "id": "dua",
+      "type": "source",
+      "startFrame": 90,
+      "endFrame": 240,
+      "startSec": 3,
+      "endSec": 8
+    },
+    {
+      "id": "moments",
+      "type": "cards",
+      "startFrame": 240,
+      "endFrame": 420,
+      "startSec": 8,
+      "endSec": 14
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "startFrame": 420,
+      "endFrame": 570,
+      "startSec": 14,
+      "endSec": 19
+    }
+  ],
+  "caption": "A du'a for the moments you don't know which way to go.\n\nAl-Kahf 18:10: the youths who took refuge in the cave asked their Lord for mercy and right guidance in their affair.\n\nSwipe for the Arabic, transliteration, meaning and moments to say it.\n\nSave it for your next big decision.\n\n📖 Sources\n• Qur'an 18:10 (tr. Saheeh International) — quran.com/18/10\n\n#IslamicReminder #Dua #DuaOfTheDay #SurahKahf",
+  "hashtags": [
+    "#IslamicReminder",
+    "#Dua",
+    "#DuaOfTheDay",
+    "#SurahKahf"
+  ],
+  "primaryCta": {
+    "type": "save",
+    "text": "Save it for your next big decision"
+  },
+  "coverHeadline": "When you're unsure",
+  "sources": [
+    {
+      "ref": "quran:18:10",
+      "citation": "Qur'an 18:10",
+      "url": "https://quran.com/18/10",
+      "translation": "Saheeh International",
+      "grade": null,
+      "english": "[Mention] when the youths retreated to the cave and said, \"Our Lord, grant us from Yourself mercy and prepare for us from our affair right guidance"
+    }
+  ],
+  "sourcesNote": "Quotes pulled verbatim from the pinned datasets in sources/sources.json; everything else is our own reflection.",
+  "claims": [
+    {
+      "text": "What quran:18:10 says, quoted verbatim.",
+      "kind": "source",
+      "ref": "quran:18:10"
+    },
+    {
+      "text": "The moments to say it are our suggestions.",
+      "kind": "reflection"
+    }
+  ],
+  "estimatedDurationSec": 19,
+  "dimensions": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "dependencies": {
+    "fonts": [
+      "public/fonts/InterDisplay-Bold.otf",
+      "public/fonts/InterDisplay-SemiBold.otf",
+      "public/fonts/Inter-Regular.otf",
+      "public/fonts/Inter-Medium.otf",
+      "public/fonts/Inter-SemiBold.otf",
+      "public/fonts/DejaVuSansMono.ttf",
+      "public/fonts/DejaVuSansMono-Bold.ttf"
+    ],
+    "audio": [],
+    "externalServices": []
+  },
+  "files": {
+    "reel": "output/reels/deen-058-when-youre-unsure.mp4",
+    "cover": "output/covers/deen-058-when-youre-unsure.png",
+    "caption": "output/captions/deen-058-when-youre-unsure.txt",
+    "storyboard": "output/storyboards/deen-058-when-youre-unsure.md",
+    "subtitles": "output/storyboards/deen-058-when-youre-unsure.srt"
+  },
+  "qa": {
+    "status": "automated-passed",
+    "ranAt": "2026-12-19T05:18:27.612Z",
+    "errors": 0,
+    "warnings": 1,
+    "report": "output/qa/deen-058-when-youre-unsure/report.md",
+    "manualChecks": {
+      "status": "pending",
+      "items": [
+        "Open every source link (quran.com / sunnah.com) and confirm the quote, reference and translation match what is on screen.",
+        "Read our own words (hook, reflection, caption) once more: nothing is attributed to Allah or the Prophet ﷺ that is not in the quoted source, and nothing reads as a ruling.",
+        "Watch the full MP4 at normal speed on a phone (pacing, readability, transitions) and listen to the recitation: it starts cleanly and is never cut.",
+        "Read the caption once more in Instagram's composer before posting."
+      ]
+    }
+  },
+  "approval": {
+    "status": "pending",
+    "approvedBy": null,
+    "approvedAt": null
+  },
+  "suggestedPublicationDate": "",
+  "publishNotes": "Evergreen.",
+  "repurposing": {
+    "carousel": [],
+    "followUpReel": "",
+    "linkedin": ""
+  },
+  "metricsToCapture": [
+    "reach",
+    "non_follower_reach",
+    "plays",
+    "avg_watch_time_sec",
+    "avg_watch_time_pct_of_duration",
+    "skip_rate (if shown)",
+    "shares",
+    "saves",
+    "comments_meaningful (manually counted)",
+    "profile_visits",
+    "follows",
+    "production_time_min"
+  ],
+  "performance": null
+}
