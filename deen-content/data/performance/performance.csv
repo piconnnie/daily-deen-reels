@@ -1,47 +1,52 @@
 content_id,posted_date,days_since_post,duration_sec,pillar,format,hook_angle,cta_type,reach,non_follower_reach,plays,avg_watch_time_sec,shares,saves,comments_meaningful,profile_visits,follows,production_time_min,notes,kind,series,goal
-deen-001-hardship-is-never-alone,2026-10-21,53,31,F: Hope; Patience and Trust,ayah-reflection,Direct; personal recognition,share,120,,149,6.2,2,1,,,,,auto-imported 2026-12-13; comments total 0,reel,,shares
-deen-002-when-the-path-isnt-clear,2026-10-22,52,30.9,B: Heart-Softening Reminders,heart-reminder,Personal recognition,share,151,,173,4.8,2,2,,,,,auto-imported 2026-12-13; comments total 1,reel,heart-reminder,shares
-deen-003-the-best-day-of-the-week,2026-10-23,51,24.37,F: Islamic Calendar & Occasions,heart-reminder,Personal recognition,share,34,,48,6.4,0,0,,,,,auto-imported 2026-12-13; comments total 0,reel,,shares
-deen-004-hardship-is-never-alone,2026-10-24,50,,A: Qur'an & Hadith,ayah-lesson,Personal recognition,save,10,,31,,5,0,,1,0,,auto-imported 2026-12-13; comments total 0,carousel,one-ayah-one-lesson,saves
-deen-005-a-dua-for-knowledge,2026-10-25,49,28.5,D: Dua & Dhikr,dua,Personal recognition,save,115,,130,3.1,8,1,,,,,auto-imported 2026-12-13; comments total 0,reel,dua-of-the-day,saves
-deen-006-five-ways-to-speak-better,2026-10-26,48,,C: Daily Deen & Practical Islam,check-in,Personal recognition,share,4,,8,,0,0,,1,0,,auto-imported 2026-12-13; comments total 0,carousel,daily-check-in,shares
-deen-007-it-starts-with-intention,2026-10-27,47,19.5,A: Qur'an & Hadith,before-you-scroll,Personal recognition,share,106,,135,4.5,1,1,,,,,auto-imported 2026-12-13; comments total 0,reel,before-you-scroll,reach
-deen-008-before-you-repeat-it,2026-10-28,46,,E: Islam in Everyday Life,hadith-explained,Personal recognition,share,4,,12,,0,0,,0,0,,auto-imported 2026-12-13; comments total 0,carousel,,shares
-deen-010-not-the-end-of-your-return,2026-10-30,44,41.77,B: Heart-Softening Reminders,heart-reminder,Personal recognition,share,102,,118,4.2,1,0,,,,,auto-imported 2026-12-13; comments total 0,reel,heart-reminder,shares
-deen-011-how-we-think-about-others,2026-10-31,43,,A: Qur'an & Hadith,ayah-lesson,Personal recognition,save,5,,12,,0,0,,0,0,,auto-imported 2026-12-13; comments total 0,carousel,one-ayah-one-lesson,saves
-deen-012-the-best-istighfar,2026-11-01,42,,D: Dua & Dhikr,dua-card,Personal recognition,save,5,,16,,0,0,,0,0,,auto-imported 2026-12-13; comments total 0,carousel,dua-of-the-day,saves
-deen-013-gratitude-you-can-see,2026-11-02,41,32.03,C: Daily Deen & Practical Islam,before-you-scroll,Personal recognition,share,59,,71,2.7,0,1,,,,,auto-imported 2026-12-13; comments total 0,reel,before-you-scroll,shares
-deen-014-allah-loves-kindness,2026-11-03,40,,A: Qur'an & Hadith,hadith-explained,Personal recognition,save,8,,25,,0,0,,0,0,,auto-imported 2026-12-13; comments total 0,carousel,,saves
-deen-015-pause-before-you-react,2026-11-04,39,25.3,E: Islam in Everyday Life,before-you-scroll,Personal recognition,save,102,,118,3.3,0,0,,,,,auto-imported 2026-12-13; comments total 0,reel,before-you-scroll,reach
-deen-017-what-allah-looks-at,2026-11-06,37,33.1,B: Heart-Softening Reminders,heart-check,Personal recognition,save,109,,127,3.1,1,0,,,,,auto-imported 2026-12-13; comments total 0,reel,heart-reminder,saves
-deen-018-not-more-than-you-can-carry,2026-11-07,36,23.5,B: Heart-Softening Reminders,ayah-reflection,Personal recognition,share,117,,146,3.9,1,0,,,,,auto-imported 2026-12-13; comments total 0,reel,heart-reminder,shares
-deen-019-a-dua-for-your-parents,2026-11-08,35,34.8,D: Dua & Dhikr,dua,Personal recognition,save,132,,155,2.8,0,2,,,,,auto-imported 2026-12-13; comments total 0,reel,dua-of-the-day,saves
-deen-020-where-hearts-find-rest,2026-11-09,34,36.1,D: Dua & Dhikr,ayah-reflection,Personal recognition,save,36,,46,2.8,0,1,,,,,auto-imported 2026-12-13; comments total 0,reel,,saves
-deen-021-small-deeds-done-daily,2026-11-10,33,25.5,C: Daily Deen & Practical Islam,habit-checklist,Personal recognition,save,12,,18,3.1,0,0,,,,,auto-imported 2026-12-13; comments total 0,reel,,saves
-deen-022-wish-for-them-what-you-want,2026-11-11,32,24.5,E: Islam in Everyday Life,hadith-practice,Personal recognition,share,100,,124,3.7,0,1,,,,,auto-imported 2026-12-13; comments total 0,reel,,shares
-deen-023-a-dua-for-learning,2026-11-12,31,33,D: Dua & Dhikr,dua,Personal recognition,save,124,,145,3.9,0,5,,,,,auto-imported 2026-12-13; comments total 0,reel,dua-of-the-day,saves
-deen-024-have-your-dua-ready,2026-11-13,30,28,F: Islamic Calendar & Occasions,hadith-practice,Timely,share,120,,137,3.4,3,0,,,,,auto-imported 2026-12-13; comments total 0,reel,,shares
-deen-025-mercy-starts-with-you,2026-11-14,29,23,A: Qur'an & Hadith,hadith-practice,Personal recognition,share,101,,121,18.4,0,0,,,,,auto-imported 2026-12-13; comments total 0,reel,,shares
-deen-026-remembrance-goes-both-ways,2026-11-15,28,,A: Qur'an & Hadith,ayah-lesson,Reframe,save,6,,30,,0,1,,0,0,,auto-imported 2026-12-13; comments total 0,carousel,one-ayah-one-lesson,saves
-deen-027-allah-is-near,2026-11-18,25,42.07,B: Heart-Softening Reminders,ayah-reflection,Personal recognition,share,137,,165,5.8,0,1,,,,,auto-imported 2026-12-13; comments total 1,reel,heart-reminder,shares
-deen-028-make-it-easy-not-heavy,2026-11-19,24,,A: Qur'an & Hadith,hadith-explained,Reframe,share,5,,19,,0,0,,1,0,,auto-imported 2026-12-13; comments total 0,carousel,,shares
-deen-029-friday-has-a-pause-in-it,2026-11-20,23,,F: Islamic Calendar & Occasions,ayah-lesson,Reframe,save,5,,17,,0,0,,0,0,,auto-imported 2026-12-13; comments total 0,carousel,one-ayah-one-lesson,saves
-deen-030-a-dua-for-both-worlds,2026-11-21,22,,D: Dua & Dhikr,dua-card,Benefit,save,5,,20,,0,0,,0,0,,auto-imported 2026-12-13; comments total 0,carousel,dua-of-the-day,saves
-deen-031-two-phrases-ten-seconds,2026-11-22,21,25.73,D: Dua & Dhikr,before-you-scroll,Curiosity,save,95,,120,3.5,2,0,,,,,auto-imported 2026-12-13; comments total 0,reel,before-you-scroll,saves
-deen-032-honesty-in-small-things,2026-11-23,20,,C: Daily Deen & Practical Islam,check-in,Reframe,save,6,,33,,1,0,,0,0,,auto-imported 2026-12-13; comments total 0,carousel,daily-check-in,saves
-deen-033-good-in-every-affair,2026-11-24,19,37.63,B: Heart-Softening Reminders,heart-reminder,Personal recognition,share,101,,114,3.0,0,0,,,,,auto-imported 2026-12-13; comments total 0,reel,heart-reminder,shares
-deen-034-respond-with-what-is-better,2026-11-25,18,,A: Qur'an & Hadith,ayah-lesson,Personal recognition,share,7,,18,,0,0,,0,0,,auto-imported 2026-12-13; comments total 0,carousel,one-ayah-one-lesson,shares
-deen-037-look-back-then-look-up,2026-11-28,15,,A: Qur'an & Hadith,ayah-lesson,Personal recognition,save,6,,18,,0,0,,0,0,,auto-imported 2026-12-13; comments total 0,carousel,one-ayah-one-lesson,saves
-deen-039-for-the-grief-no-one-sees,2026-11-30,13,35.77,B: Heart-Softening Reminders,heart-reminder,Personal recognition,share,112,,121,5.0,0,0,,,,,auto-imported 2026-12-13; comments total 0,reel,heart-reminder,shares
-deen-040-what-are-you-sending-ahead,2026-12-01,12,,A: Qur'an & Hadith,ayah-lesson,Question,save,6,,24,,0,0,,0,0,,auto-imported 2026-12-13; comments total 0,carousel,one-ayah-one-lesson,saves
-deen-041-not-too-small,2026-12-02,11,20.87,C: Daily Deen & Practical Islam,before-you-scroll,Challenge,share,88,,97,2.6,0,0,,,,,auto-imported 2026-12-13; comments total 0,reel,before-you-scroll,reach
-deen-042-a-dua-for-a-steady-heart,2026-12-03,10,32.47,D: Dua & Dhikr,dua,Benefit,save,40,,46,7.1,0,1,,,,,auto-imported 2026-12-13; comments total 0,reel,dua-of-the-day,saves
-deen-043-friday-to-friday,2026-12-04,9,31.37,F: Islamic Calendar & Occasions,heart-reminder,Invitation,share,20,,28,9.5,0,0,,,,,auto-imported 2026-12-13; comments total 0,reel,heart-reminder,shares
-deen-044-charity-with-no-money,2026-12-05,8,,A: Qur'an & Hadith,hadith-explained,Benefit,save,7,,18,,0,0,,0,0,,auto-imported 2026-12-13; comments total 0,carousel,,saves
-deen-045-the-people-next-door,2026-12-06,7,29.83,E: Islam in Everyday Life,hadith-practice,Question,share,13,,15,5.2,0,0,,,,,auto-imported 2026-12-13; comments total 0,reel,,shares
-deen-047-where-do-you-turn-first,2026-12-08,5,42.93,B: Heart-Softening Reminders,heart-reminder,Question,share,24,,31,3.4,0,0,,,,,auto-imported 2026-12-13; comments total 0,reel,heart-reminder,shares
-deen-048-a-dua-before-the-hard-thing,2026-12-09,4,,D: Dua & Dhikr,dua-card,Benefit,save,7,,18,,0,0,,0,0,,auto-imported 2026-12-13; comments total 0,carousel,dua-of-the-day,saves
-deen-049-feed-and-greet,2026-12-10,3,36.87,A: Qur'an & Hadith,hadith-practice,Benefit,share,14,,16,4.2,0,0,,,,,auto-imported 2026-12-13; comments total 0,reel,,shares
-deen-050-getting-ready-for-jumuah,2026-12-11,2,,F: Islamic Calendar & Occasions,check-in,Question,save,6,,13,,0,0,,0,0,,auto-imported 2026-12-13; comments total 0,carousel,daily-check-in,saves
-deen-051-a-dua-for-an-anxious-mind,2026-12-12,1,28,D: Dua & Dhikr,dua,Benefit,save,52,,55,4.2,1,0,,,,,auto-imported 2026-12-13; comments total 0,reel,dua-of-the-day,saves
-deen-052-give-forgive-stay-humble,2026-12-13,0,,E: Islam in Everyday Life,hadith-explained,Reframe,share,2,,10,,0,0,,0,0,,auto-imported 2026-12-13; comments total 0,carousel,,shares
+deen-001-hardship-is-never-alone,2026-10-21,59,31,F: Hope; Patience and Trust,ayah-reflection,Direct; personal recognition,share,120,,149,6.2,2,1,,,,,auto-imported 2026-12-20; comments total 0,reel,,shares
+deen-002-when-the-path-isnt-clear,2026-10-22,58,30.9,B: Heart-Softening Reminders,heart-reminder,Personal recognition,share,151,,173,4.8,2,2,,,,,auto-imported 2026-12-20; comments total 1,reel,heart-reminder,shares
+deen-003-the-best-day-of-the-week,2026-10-23,57,24.37,F: Islamic Calendar & Occasions,heart-reminder,Personal recognition,share,34,,48,6.4,0,0,,,,,auto-imported 2026-12-20; comments total 0,reel,,shares
+deen-004-hardship-is-never-alone,2026-10-24,56,,A: Qur'an & Hadith,ayah-lesson,Personal recognition,save,10,,31,,5,0,,1,0,,auto-imported 2026-12-20; comments total 0,carousel,one-ayah-one-lesson,saves
+deen-005-a-dua-for-knowledge,2026-10-25,55,28.5,D: Dua & Dhikr,dua,Personal recognition,save,115,,130,3.1,8,1,,,,,auto-imported 2026-12-20; comments total 0,reel,dua-of-the-day,saves
+deen-006-five-ways-to-speak-better,2026-10-26,54,,C: Daily Deen & Practical Islam,check-in,Personal recognition,share,4,,8,,0,0,,1,0,,auto-imported 2026-12-20; comments total 0,carousel,daily-check-in,shares
+deen-007-it-starts-with-intention,2026-10-27,53,19.5,A: Qur'an & Hadith,before-you-scroll,Personal recognition,share,106,,135,4.5,1,1,,,,,auto-imported 2026-12-20; comments total 0,reel,before-you-scroll,reach
+deen-008-before-you-repeat-it,2026-10-28,52,,E: Islam in Everyday Life,hadith-explained,Personal recognition,share,4,,12,,0,0,,0,0,,auto-imported 2026-12-20; comments total 0,carousel,,shares
+deen-010-not-the-end-of-your-return,2026-10-30,50,41.77,B: Heart-Softening Reminders,heart-reminder,Personal recognition,share,102,,118,4.2,1,0,,,,,auto-imported 2026-12-20; comments total 0,reel,heart-reminder,shares
+deen-011-how-we-think-about-others,2026-10-31,49,,A: Qur'an & Hadith,ayah-lesson,Personal recognition,save,5,,12,,0,0,,0,0,,auto-imported 2026-12-20; comments total 0,carousel,one-ayah-one-lesson,saves
+deen-012-the-best-istighfar,2026-11-01,48,,D: Dua & Dhikr,dua-card,Personal recognition,save,5,,16,,0,0,,0,0,,auto-imported 2026-12-20; comments total 0,carousel,dua-of-the-day,saves
+deen-013-gratitude-you-can-see,2026-11-02,47,32.03,C: Daily Deen & Practical Islam,before-you-scroll,Personal recognition,share,59,,71,2.7,0,1,,,,,auto-imported 2026-12-20; comments total 0,reel,before-you-scroll,shares
+deen-014-allah-loves-kindness,2026-11-03,46,,A: Qur'an & Hadith,hadith-explained,Personal recognition,save,8,,25,,0,0,,0,0,,auto-imported 2026-12-20; comments total 0,carousel,,saves
+deen-015-pause-before-you-react,2026-11-04,45,25.3,E: Islam in Everyday Life,before-you-scroll,Personal recognition,save,102,,118,3.3,0,0,,,,,auto-imported 2026-12-20; comments total 0,reel,before-you-scroll,reach
+deen-017-what-allah-looks-at,2026-11-06,43,33.1,B: Heart-Softening Reminders,heart-check,Personal recognition,save,109,,127,3.1,1,0,,,,,auto-imported 2026-12-20; comments total 0,reel,heart-reminder,saves
+deen-018-not-more-than-you-can-carry,2026-11-07,42,23.5,B: Heart-Softening Reminders,ayah-reflection,Personal recognition,share,117,,146,3.9,1,0,,,,,auto-imported 2026-12-20; comments total 0,reel,heart-reminder,shares
+deen-019-a-dua-for-your-parents,2026-11-08,41,34.8,D: Dua & Dhikr,dua,Personal recognition,save,132,,155,2.8,0,2,,,,,auto-imported 2026-12-20; comments total 0,reel,dua-of-the-day,saves
+deen-020-where-hearts-find-rest,2026-11-09,40,36.1,D: Dua & Dhikr,ayah-reflection,Personal recognition,save,36,,46,2.8,0,1,,,,,auto-imported 2026-12-20; comments total 0,reel,,saves
+deen-021-small-deeds-done-daily,2026-11-10,39,25.5,C: Daily Deen & Practical Islam,habit-checklist,Personal recognition,save,12,,18,3.1,0,0,,,,,auto-imported 2026-12-20; comments total 0,reel,,saves
+deen-022-wish-for-them-what-you-want,2026-11-11,38,24.5,E: Islam in Everyday Life,hadith-practice,Personal recognition,share,100,,125,3.8,0,0,,,,,auto-imported 2026-12-20; comments total 0,reel,,shares
+deen-023-a-dua-for-learning,2026-11-12,37,33,D: Dua & Dhikr,dua,Personal recognition,save,124,,145,3.9,0,5,,,,,auto-imported 2026-12-20; comments total 0,reel,dua-of-the-day,saves
+deen-024-have-your-dua-ready,2026-11-13,36,28,F: Islamic Calendar & Occasions,hadith-practice,Timely,share,120,,138,3.4,3,0,,,,,auto-imported 2026-12-20; comments total 0,reel,,shares
+deen-025-mercy-starts-with-you,2026-11-14,35,23,A: Qur'an & Hadith,hadith-practice,Personal recognition,share,101,,121,18.4,0,0,,,,,auto-imported 2026-12-20; comments total 0,reel,,shares
+deen-026-remembrance-goes-both-ways,2026-11-15,34,,A: Qur'an & Hadith,ayah-lesson,Reframe,save,6,,30,,0,1,,0,0,,auto-imported 2026-12-20; comments total 0,carousel,one-ayah-one-lesson,saves
+deen-027-allah-is-near,2026-11-18,31,42.07,B: Heart-Softening Reminders,ayah-reflection,Personal recognition,share,137,,165,5.8,0,1,,,,,auto-imported 2026-12-20; comments total 1,reel,heart-reminder,shares
+deen-028-make-it-easy-not-heavy,2026-11-19,30,,A: Qur'an & Hadith,hadith-explained,Reframe,share,5,,19,,0,0,,1,0,,auto-imported 2026-12-20; comments total 0,carousel,,shares
+deen-029-friday-has-a-pause-in-it,2026-11-20,29,,F: Islamic Calendar & Occasions,ayah-lesson,Reframe,save,5,,17,,0,0,,0,0,,auto-imported 2026-12-20; comments total 0,carousel,one-ayah-one-lesson,saves
+deen-030-a-dua-for-both-worlds,2026-11-21,28,,D: Dua & Dhikr,dua-card,Benefit,save,5,,20,,0,0,,0,0,,auto-imported 2026-12-20; comments total 0,carousel,dua-of-the-day,saves
+deen-031-two-phrases-ten-seconds,2026-11-22,27,25.73,D: Dua & Dhikr,before-you-scroll,Curiosity,save,95,,120,3.5,2,0,,,,,auto-imported 2026-12-20; comments total 0,reel,before-you-scroll,saves
+deen-032-honesty-in-small-things,2026-11-23,26,,C: Daily Deen & Practical Islam,check-in,Reframe,save,6,,33,,1,0,,0,0,,auto-imported 2026-12-20; comments total 0,carousel,daily-check-in,saves
+deen-033-good-in-every-affair,2026-11-24,25,37.63,B: Heart-Softening Reminders,heart-reminder,Personal recognition,share,101,,114,3.0,0,0,,,,,auto-imported 2026-12-20; comments total 0,reel,heart-reminder,shares
+deen-034-respond-with-what-is-better,2026-11-25,24,,A: Qur'an & Hadith,ayah-lesson,Personal recognition,share,7,,18,,0,0,,0,0,,auto-imported 2026-12-20; comments total 0,carousel,one-ayah-one-lesson,shares
+deen-037-look-back-then-look-up,2026-11-28,21,,A: Qur'an & Hadith,ayah-lesson,Personal recognition,save,6,,18,,0,0,,0,0,,auto-imported 2026-12-20; comments total 0,carousel,one-ayah-one-lesson,saves
+deen-039-for-the-grief-no-one-sees,2026-11-30,19,35.77,B: Heart-Softening Reminders,heart-reminder,Personal recognition,share,112,,121,5.0,0,0,,,,,auto-imported 2026-12-20; comments total 0,reel,heart-reminder,shares
+deen-040-what-are-you-sending-ahead,2026-12-01,18,,A: Qur'an & Hadith,ayah-lesson,Question,save,6,,24,,0,0,,0,0,,auto-imported 2026-12-20; comments total 0,carousel,one-ayah-one-lesson,saves
+deen-041-not-too-small,2026-12-02,17,20.87,C: Daily Deen & Practical Islam,before-you-scroll,Challenge,share,88,,97,2.6,0,0,,,,,auto-imported 2026-12-20; comments total 0,reel,before-you-scroll,reach
+deen-042-a-dua-for-a-steady-heart,2026-12-03,16,32.47,D: Dua & Dhikr,dua,Benefit,save,40,,46,7.1,0,1,,,,,auto-imported 2026-12-20; comments total 0,reel,dua-of-the-day,saves
+deen-043-friday-to-friday,2026-12-04,15,31.37,F: Islamic Calendar & Occasions,heart-reminder,Invitation,share,20,,28,9.5,0,0,,,,,auto-imported 2026-12-20; comments total 0,reel,heart-reminder,shares
+deen-044-charity-with-no-money,2026-12-05,14,,A: Qur'an & Hadith,hadith-explained,Benefit,save,7,,18,,0,0,,0,0,,auto-imported 2026-12-20; comments total 0,carousel,,saves
+deen-045-the-people-next-door,2026-12-06,13,29.83,E: Islam in Everyday Life,hadith-practice,Question,share,13,,15,5.2,0,0,,,,,auto-imported 2026-12-20; comments total 0,reel,,shares
+deen-047-where-do-you-turn-first,2026-12-08,11,42.93,B: Heart-Softening Reminders,heart-reminder,Question,share,24,,31,3.4,0,0,,,,,auto-imported 2026-12-20; comments total 0,reel,heart-reminder,shares
+deen-048-a-dua-before-the-hard-thing,2026-12-09,10,,D: Dua & Dhikr,dua-card,Benefit,save,7,,19,,0,0,,0,0,,auto-imported 2026-12-20; comments total 0,carousel,dua-of-the-day,saves
+deen-049-feed-and-greet,2026-12-10,9,36.87,A: Qur'an & Hadith,hadith-practice,Benefit,share,14,,16,4.2,0,0,,,,,auto-imported 2026-12-20; comments total 0,reel,,shares
+deen-050-getting-ready-for-jumuah,2026-12-11,8,,F: Islamic Calendar & Occasions,check-in,Question,save,6,,20,,0,0,,0,0,,auto-imported 2026-12-20; comments total 0,carousel,daily-check-in,saves
+deen-051-a-dua-for-an-anxious-mind,2026-12-12,7,28,D: Dua & Dhikr,dua,Benefit,save,52,,55,4.2,1,0,,,,,auto-imported 2026-12-20; comments total 0,reel,dua-of-the-day,saves
+deen-052-give-forgive-stay-humble,2026-12-13,6,,E: Islam in Everyday Life,hadith-explained,Reframe,share,7,,27,,0,0,,1,0,,auto-imported 2026-12-20; comments total 0,carousel,,shares
+deen-053-before-you-reply,2026-12-14,5,23.27,A: Qur'an & Hadith,before-you-scroll,Timely,save,35,,40,2.1,0,1,,,,,auto-imported 2026-12-20; comments total 0,reel,before-you-scroll,reach
+deen-054-when-no-one-notices,2026-12-15,4,32.03,B: Heart-Softening Reminders,heart-reminder,Personal recognition,share,17,,17,3.0,0,0,,,,,auto-imported 2026-12-20; comments total 0,reel,heart-reminder,shares
+deen-055-lost-something-you-wanted,2026-12-16,3,,A: Qur'an & Hadith,ayah-lesson,Personal recognition,save,7,,12,,0,0,,0,0,,auto-imported 2026-12-20; comments total 0,carousel,one-ayah-one-lesson,saves
+deen-056-a-dua-for-your-family,2026-12-17,2,27.87,D: Dua & Dhikr,dua,Practical,save,108,,123,5.6,6,4,,,,,auto-imported 2026-12-20; comments total 0,reel,dua-of-the-day,saves
+deen-058-when-youre-unsure,2026-12-19,0,,D: Dua & Dhikr,dua-card,Personal recognition,save,5,,19,,0,0,,0,0,,auto-imported 2026-12-20; comments total 0,carousel,dua-of-the-day,saves
