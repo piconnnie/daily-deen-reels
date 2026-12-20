@@ -1,0 +1,199 @@
+{
+  "contentId": "deen-059-before-you-compare",
+  "version": 1,
+  "generatedAt": "2026-12-20T05:07:56.226Z",
+  "pillar": "E: Islam in Everyday Life",
+  "format": "before-you-scroll",
+  "objective": "reach",
+  "targetAudience": "Muslims who want a short, trustworthy daily reminder they can act on",
+  "topic": "Sahih al-Bukhari 6065: do not envy one another",
+  "coreInsight": "Sahih al-Bukhari 6065 warns against hating, envying and deserting one another, so before comparing ourselves with others we can pray for their good and ask Allah for ours.",
+  "hookVariants": [
+    {
+      "text": "Before you compare your life to theirs…",
+      "angle": "Timely",
+      "scores": {
+        "specificity": 5,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 5
+      },
+      "total": 24
+    },
+    {
+      "text": "Their highlight reel isn't your race",
+      "angle": "Reframe",
+      "scores": {
+        "specificity": 4,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 4,
+        "comprehension": 4
+      },
+      "total": 21
+    },
+    {
+      "text": "Envy starts with a scroll",
+      "angle": "Curiosity",
+      "scores": {
+        "specificity": 3,
+        "relevance": 4,
+        "curiosity": 4,
+        "credibility": 4,
+        "comprehension": 4
+      },
+      "total": 19
+    }
+  ],
+  "selectedHook": "Before you compare your life to theirs…",
+  "selectionRationale": "Most relevant and clearest at a glance; the teaching pays it off.",
+  "script": [
+    {
+      "scene": "hook",
+      "onScreen": "Before you compare your life… / Read this first.",
+      "voiceover": null
+    },
+    {
+      "scene": "hadith",
+      "onScreen": "bukhari:6065 (pulled from the verified dataset)",
+      "voiceover": null
+    },
+    {
+      "scene": "takeaway",
+      "onScreen": "Pray for their good. Ask Allah for yours. / Share with someone who needs a pause",
+      "voiceover": null
+    }
+  ],
+  "sceneTimings": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "startFrame": 0,
+      "endFrame": 90,
+      "startSec": 0,
+      "endSec": 3
+    },
+    {
+      "id": "hadith",
+      "type": "source",
+      "startFrame": 90,
+      "endFrame": 606,
+      "startSec": 3,
+      "endSec": 20.2
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "startFrame": 606,
+      "endFrame": 936,
+      "startSec": 20.2,
+      "endSec": 31.2
+    }
+  ],
+  "caption": "Before you compare your life to theirs, read this.\n\nSahih al-Bukhari 6065 is about envy, hatred and turning away from each other, and ends with a call to be brothers.\n\nNext time a post stings: make du'a for their good, and ask Allah for yours.\n\nShare with someone who needs a pause.\n\n📖 Sources\n• Sahih al-Bukhari 6065 (Sahih, tr. Muhsin Khan) — sunnah.com/bukhari:6065\nFull text: Narrated Anas bin Malik: Allah's Messenger (ﷺ) said, \"Do not hate one another, and do not be jealous of one another, and do not desert each other, and O, Allah's worshipers! Be brothers. Lo! It is not permissible for any Muslim to desert (not talk to) his brother (Muslim) for more than three days\n• Recitation: Qur'an 4:32 — Mishary Rashid Alafasy (EveryAyah.com) — quran.com/4/32\n\n#IslamicReminder #Hadith #BeforeYouScroll #Akhlaq",
+  "hashtags": [
+    "#IslamicReminder",
+    "#Hadith",
+    "#BeforeYouScroll",
+    "#Akhlaq"
+  ],
+  "primaryCta": {
+    "type": "share",
+    "text": "Share with someone who needs a pause"
+  },
+  "coverHeadline": "Before you compare",
+  "sources": [
+    {
+      "ref": "bukhari:6065",
+      "citation": "Sahih al-Bukhari 6065",
+      "url": "https://sunnah.com/bukhari:6065",
+      "translation": "Muhsin Khan",
+      "grade": "Sahih",
+      "english": "Narrated Anas bin Malik: Allah's Messenger (ﷺ) said, \"Do not hate one another, and do not be jealous of one another, and do not desert each other, and O, Allah's worshipers! Be brothers. Lo! It is not permissible for any Muslim to desert (not talk to) his brother (Muslim) for more than three days"
+    }
+  ],
+  "sourcesNote": "Quotes pulled verbatim from the pinned datasets in sources/sources.json; everything else is our own reflection.",
+  "claims": [
+    {
+      "text": "What bukhari:6065 says, quoted verbatim.",
+      "kind": "source",
+      "ref": "bukhari:6065"
+    },
+    {
+      "text": "Making du'a for the person instead of comparing is our suggestion.",
+      "kind": "reflection"
+    }
+  ],
+  "estimatedDurationSec": 31.2,
+  "dimensions": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "dependencies": {
+    "fonts": [
+      "public/fonts/InterDisplay-Bold.otf",
+      "public/fonts/InterDisplay-SemiBold.otf",
+      "public/fonts/Inter-Regular.otf",
+      "public/fonts/Inter-Medium.otf",
+      "public/fonts/Inter-SemiBold.otf",
+      "public/fonts/DejaVuSansMono.ttf",
+      "public/fonts/DejaVuSansMono-Bold.ttf"
+    ],
+    "audio": [
+      "public/audio/deen-059-before-you-compare-bed.wav"
+    ],
+    "externalServices": []
+  },
+  "files": {
+    "reel": "output/reels/deen-059-before-you-compare.mp4",
+    "cover": "output/covers/deen-059-before-you-compare.png",
+    "caption": "output/captions/deen-059-before-you-compare.txt",
+    "storyboard": "output/storyboards/deen-059-before-you-compare.md",
+    "subtitles": "output/storyboards/deen-059-before-you-compare.srt"
+  },
+  "qa": {
+    "status": "automated-passed",
+    "ranAt": "2026-12-20T05:08:00.539Z",
+    "errors": 0,
+    "warnings": 0,
+    "report": "output/qa/deen-059-before-you-compare/report.md",
+    "manualChecks": {
+      "status": "pending",
+      "items": [
+        "Open every source link (quran.com / sunnah.com) and confirm the quote, reference and translation match what is on screen.",
+        "Read our own words (hook, reflection, caption) once more: nothing is attributed to Allah or the Prophet ﷺ that is not in the quoted source, and nothing reads as a ruling.",
+        "Watch the full MP4 at normal speed on a phone (pacing, readability, transitions) and listen to the recitation: it starts cleanly and is never cut.",
+        "Read the caption once more in Instagram's composer before posting."
+      ]
+    }
+  },
+  "approval": {
+    "status": "pending",
+    "approvedBy": null,
+    "approvedAt": null
+  },
+  "suggestedPublicationDate": "",
+  "publishNotes": "Evergreen.",
+  "repurposing": {
+    "carousel": [],
+    "followUpReel": "",
+    "linkedin": ""
+  },
+  "metricsToCapture": [
+    "reach",
+    "non_follower_reach",
+    "plays",
+    "avg_watch_time_sec",
+    "avg_watch_time_pct_of_duration",
+    "skip_rate (if shown)",
+    "shares",
+    "saves",
+    "comments_meaningful (manually counted)",
+    "profile_visits",
+    "follows",
+    "production_time_min"
+  ],
+  "performance": null
+}
