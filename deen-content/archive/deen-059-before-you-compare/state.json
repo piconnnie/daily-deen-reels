@@ -1,0 +1,38 @@
+{
+  "id": "deen-059-before-you-compare",
+  "createdAt": "2026-12-20T05:08:00.578Z",
+  "kind": "reel",
+  "release": {
+    "tag": "reel-deen-059-before-you-compare",
+    "cover": "deen-059-before-you-compare.jpg",
+    "contactSheet": "deen-059-before-you-compare-contact-sheet.png",
+    "video": "deen-059-before-you-compare.mp4"
+  },
+  "sha256": {
+    "video": "3c84e3dce7df4a8ebb31a7844a119104ad1b9d525dea70e3dbd4a37cc8d095cf",
+    "cover": "7a41538990e8b756d36d5fa248fe0c3795c314b56c8d5beffccfce4ae46daccf"
+  },
+  "durationSec": 31.2,
+  "qa": {
+    "status": "automated-passed",
+    "errors": 0,
+    "warnings": 0,
+    "checks": 49
+  },
+  "critic": null,
+  "needsAttention": false,
+  "attentionReasons": [],
+  "approval": {
+    "status": "pending",
+    "approvedBy": null,
+    "approvedAt": null
+  },
+  "publish": {
+    "status": "pending",
+    "mediaId": null,
+    "permalink": null,
+    "publishedAt": null,
+    "attempts": 0,
+    "lastError": null
+  }
+}
