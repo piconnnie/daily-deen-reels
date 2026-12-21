@@ -1,0 +1,273 @@
+{
+  "id": "deen-060-at-home-with-the-prophet",
+  "version": 1,
+  "status": "qa-passed",
+  "kind": "reel",
+  "brief": {
+    "topic": "Sahih al-Bukhari 676: the Prophet ﷺ serving his family at home",
+    "audience": "Muslims who want a short, trustworthy daily reminder they can act on",
+    "pillar": "C: Daily Deen & Practical Islam",
+    "series": null,
+    "objective": "shares",
+    "format": "hadith-practice",
+    "targetDurationSec": 25,
+    "technicalDepth": "beginner",
+    "voiceover": false,
+    "research": "not-required",
+    "constraints": [],
+    "queueId": "q061-deen-at-home",
+    "backlogId": null,
+    "writer": "queue"
+  },
+  "coreInsight": "Sahih al-Bukhari 676: asked what the Prophet ﷺ did at home, Aishah said he kept himself busy serving his family, and went to the prayer when its time came.",
+  "hooks": [
+    {
+      "text": "What did the Prophet ﷺ do at home?",
+      "angle": "Curiosity",
+      "scores": {
+        "specificity": 5,
+        "relevance": 5,
+        "curiosity": 5,
+        "credibility": 5,
+        "comprehension": 5
+      },
+      "notes": "A real question, answered by the hadith."
+    },
+    {
+      "text": "Deen starts at the kitchen sink",
+      "angle": "Reframe",
+      "scores": {
+        "specificity": 4,
+        "relevance": 4,
+        "curiosity": 4,
+        "credibility": 4,
+        "comprehension": 4
+      },
+      "notes": "Fun, a little flippant."
+    },
+    {
+      "text": "Help at home is sunnah too",
+      "angle": "Statement",
+      "scores": {
+        "specificity": 3,
+        "relevance": 4,
+        "curiosity": 3,
+        "credibility": 3,
+        "comprehension": 5
+      },
+      "notes": "Sounds like a ruling; avoid."
+    }
+  ],
+  "selectedHook": 0,
+  "selectionRationale": "Most relevant and clearest at a glance; the teaching pays it off.",
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "durationInFrames": 90,
+      "purpose": "Make the viewer pause.",
+      "onScreen": "What did the Prophet ﷺ do at home? / Aishah was asked.",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "kicker": "DAILY REMINDER",
+      "lines": [
+        {
+          "text": "What did"
+        },
+        {
+          "text": "the Prophet ﷺ"
+        },
+        {
+          "text": "do at home?",
+          "highlight": true
+        }
+      ],
+      "sub": "Aishah was asked."
+    },
+    {
+      "id": "hadith",
+      "type": "source",
+      "durationInFrames": 400,
+      "purpose": "Teaching: the source, verbatim, with its reference.",
+      "onScreen": "bukhari:676 (pulled from the verified dataset)",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "kicker": "SAHIH AL-BUKHARI 676",
+      "ref": "bukhari:676",
+      "resolved": {
+        "ref": "bukhari:676",
+        "collection": "bukhari",
+        "collectionName": "Sahih al-Bukhari",
+        "kind": "hadith",
+        "citation": "Sahih al-Bukhari 676",
+        "url": "https://sunnah.com/bukhari:676",
+        "arabic": "حَدَّثَنَا آدَمُ، قَالَ حَدَّثَنَا شُعْبَةُ، قَالَ حَدَّثَنَا الْحَكَمُ، عَنْ إِبْرَاهِيمَ، عَنِ الأَسْوَدِ، قَالَ سَأَلْتُ عَائِشَةَ مَا كَانَ النَّبِيُّ صلى الله عليه وسلم يَصْنَعُ فِي بَيْتِهِ قَالَتْ كَانَ يَكُونُ فِي مِهْنَةِ أَهْلِهِ ـ تَعْنِي خِدْمَةَ أَهْلِهِ ـ فَإِذَا حَضَرَتِ الصَّلاَةُ خَرَجَ إِلَى الصَّلاَةِ.",
+        "english": "Narrated Al-Aswad: That he asked `Aisha \"What did the Prophet (ﷺ) use to do in his house?\" She replied, \"He used to keep himself busy serving his family and when it was the time for prayer he would go for it",
+        "translation": "Muhsin Khan",
+        "grade": "Sahih",
+        "narrator": "Al-Aswad"
+      }
+    },
+    {
+      "id": "practice",
+      "type": "checklist",
+      "durationInFrames": 255,
+      "purpose": "Takeaway in practice (our suggestions).",
+      "onScreen": "TRY THIS TODAY / Do one chore before you're asked · Ask someone at home: what can I help with? · When the adhan comes, pause and pray",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "kicker": "TRY THIS TODAY",
+      "headline": [
+        {
+          "text": "Three small"
+        },
+        {
+          "text": "ways.",
+          "highlight": true
+        }
+      ],
+      "items": [
+        "Do one chore before you're asked",
+        "Ask someone at home: what can I help with?",
+        "When the adhan comes, pause and pray"
+      ],
+      "itemStart": 10,
+      "itemStagger": 10
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "durationInFrames": 150,
+      "purpose": "One action + a gentle CTA.",
+      "onScreen": "Serve your family. Then go to prayer. / Share it with someone at home",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "lines": [
+        {
+          "text": "Serve your"
+        },
+        {
+          "text": "family. Then"
+        },
+        {
+          "text": "go to prayer.",
+          "highlight": true
+        }
+      ],
+      "cta": "Share it with someone at home",
+      "ctaAt": 40,
+      "endCardAt": 70
+    }
+  ],
+  "cover": {
+    "kicker": "DAILY REMINDER",
+    "headline": [
+      {
+        "text": "At home with"
+      },
+      {
+        "text": "the Prophet ﷺ",
+        "highlight": true
+      }
+    ]
+  },
+  "caption": {
+    "opening": "What did the Prophet ﷺ do at home?",
+    "body": [
+      "Aishah was asked, and her answer is in Sahih al-Bukhari 676: he kept himself busy serving his family, and when it was time for prayer, he went to it.",
+      "Today: one chore before you're asked, one question about how you can help, and the prayer on its time."
+    ],
+    "cta": "Share it with someone at home.",
+    "hashtags": [
+      "#IslamicReminder",
+      "#Hadith",
+      "#Sunnah",
+      "#MuslimFamily"
+    ]
+  },
+  "primaryCta": {
+    "type": "share",
+    "text": "Share it with someone at home"
+  },
+  "claims": [
+    {
+      "text": "What bukhari:676 says, quoted verbatim.",
+      "kind": "source",
+      "ref": "bukhari:676"
+    },
+    {
+      "text": "The three ways to live it today are our suggestions.",
+      "kind": "reflection"
+    }
+  ],
+  "publish": {
+    "suggestedDate": "",
+    "notes": "Evergreen."
+  },
+  "repurposing": {
+    "carousel": [],
+    "followUpReel": "",
+    "linkedin": ""
+  },
+  "recitation": {
+    "ref": "quran:20:132",
+    "chosen": "writer",
+    "citation": "Qur'an 20:132",
+    "url": "https://quran.com/20/132",
+    "reciter": "abdulbasit",
+    "reciterName": "Abdul Basit Abdus Samad (Murattal)",
+    "folder": "Abdul_Basit_Murattal_192kbps",
+    "source": "EveryAyah.com",
+    "mode": "background",
+    "sceneId": null,
+    "startFrame": 20,
+    "gapSec": 0.25,
+    "totalSec": 18.134,
+    "files": [
+      {
+        "file": "020132.mp3",
+        "url": "https://everyayah.com/data/Abdul_Basit_Murattal_192kbps/020132.mp3",
+        "sha256": "cf724d27845c6153fa1934c3521df8081e081de7c1ade62d1d892d109d180fef",
+        "durationSec": 18.134
+      }
+    ]
+  },
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "style": {
+    "theme": "night",
+    "layout": "framed",
+    "backdrop": "gradient",
+    "type": "sans",
+    "motion": "rise",
+    "music": "recitation"
+  },
+  "audio": {
+    "bed": "audio/deen-060-at-home-with-the-prophet-bed.wav",
+    "bedVolume": 1,
+    "voiceover": null,
+    "voiceoverVolume": 1
+  },
+  "sources": [
+    {
+      "ref": "bukhari:676",
+      "citation": "Sahih al-Bukhari 676",
+      "url": "https://sunnah.com/bukhari:676",
+      "translation": "Muhsin Khan",
+      "grade": "Sahih",
+      "english": "Narrated Al-Aswad: That he asked `Aisha \"What did the Prophet (ﷺ) use to do in his house?\" She replied, \"He used to keep himself busy serving his family and when it was the time for prayer he would go for it"
+    }
+  ]
+}

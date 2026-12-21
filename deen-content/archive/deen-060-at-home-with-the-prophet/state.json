@@ -1,0 +1,38 @@
+{
+  "id": "deen-060-at-home-with-the-prophet",
+  "createdAt": "2026-12-21T05:46:11.508Z",
+  "kind": "reel",
+  "release": {
+    "tag": "reel-deen-060-at-home-with-the-prophet",
+    "cover": "deen-060-at-home-with-the-prophet.jpg",
+    "contactSheet": "deen-060-at-home-with-the-prophet-contact-sheet.png",
+    "video": "deen-060-at-home-with-the-prophet.mp4"
+  },
+  "sha256": {
+    "video": "6b35440e0ab79b6881dc07bc41d9b2cfc3a119447ee537dc8b0c682573cacc9d",
+    "cover": "fe76c540714d2253b995ceabde68a3505de2e81b83ab8680103fe7535757a114"
+  },
+  "durationSec": 29.83,
+  "qa": {
+    "status": "automated-passed",
+    "errors": 0,
+    "warnings": 0,
+    "checks": 49
+  },
+  "critic": null,
+  "needsAttention": false,
+  "attentionReasons": [],
+  "approval": {
+    "status": "pending",
+    "approvedBy": null,
+    "approvedAt": null
+  },
+  "publish": {
+    "status": "pending",
+    "mediaId": null,
+    "permalink": null,
+    "publishedAt": null,
+    "attempts": 0,
+    "lastError": null
+  }
+}

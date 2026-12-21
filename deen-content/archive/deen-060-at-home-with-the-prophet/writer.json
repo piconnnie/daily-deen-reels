@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-21",
+  "writer": "queue",
+  "plan": {
+    "from": "draft",
+    "backlogId": null,
+    "pillar": "C",
+    "pillarName": "C: Daily Deen & Practical Islam",
+    "format": "hadith-practice",
+    "research": false
+  },
+  "reelId": "deen-060-at-home-with-the-prophet",
+  "rounds": [],
+  "finalCritic": null,
+  "needsAttention": false,
+  "estimatedCostUsd": 0
+}

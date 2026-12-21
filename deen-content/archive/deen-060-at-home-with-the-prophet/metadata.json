@@ -1,0 +1,212 @@
+{
+  "contentId": "deen-060-at-home-with-the-prophet",
+  "version": 1,
+  "generatedAt": "2026-12-21T05:46:06.605Z",
+  "pillar": "C: Daily Deen & Practical Islam",
+  "format": "hadith-practice",
+  "objective": "shares",
+  "targetAudience": "Muslims who want a short, trustworthy daily reminder they can act on",
+  "topic": "Sahih al-Bukhari 676: the Prophet ﷺ serving his family at home",
+  "coreInsight": "Sahih al-Bukhari 676: asked what the Prophet ﷺ did at home, Aishah said he kept himself busy serving his family, and went to the prayer when its time came.",
+  "hookVariants": [
+    {
+      "text": "What did the Prophet ﷺ do at home?",
+      "angle": "Curiosity",
+      "scores": {
+        "specificity": 5,
+        "relevance": 5,
+        "curiosity": 5,
+        "credibility": 5,
+        "comprehension": 5
+      },
+      "total": 25
+    },
+    {
+      "text": "Deen starts at the kitchen sink",
+      "angle": "Reframe",
+      "scores": {
+        "specificity": 4,
+        "relevance": 4,
+        "curiosity": 4,
+        "credibility": 4,
+        "comprehension": 4
+      },
+      "total": 20
+    },
+    {
+      "text": "Help at home is sunnah too",
+      "angle": "Statement",
+      "scores": {
+        "specificity": 3,
+        "relevance": 4,
+        "curiosity": 3,
+        "credibility": 3,
+        "comprehension": 5
+      },
+      "total": 18
+    }
+  ],
+  "selectedHook": "What did the Prophet ﷺ do at home?",
+  "selectionRationale": "Most relevant and clearest at a glance; the teaching pays it off.",
+  "script": [
+    {
+      "scene": "hook",
+      "onScreen": "What did the Prophet ﷺ do at home? / Aishah was asked.",
+      "voiceover": null
+    },
+    {
+      "scene": "hadith",
+      "onScreen": "bukhari:676 (pulled from the verified dataset)",
+      "voiceover": null
+    },
+    {
+      "scene": "practice",
+      "onScreen": "TRY THIS TODAY / Do one chore before you're asked · Ask someone at home: what can I help with? · When the adhan comes, pause and pray",
+      "voiceover": null
+    },
+    {
+      "scene": "takeaway",
+      "onScreen": "Serve your family. Then go to prayer. / Share it with someone at home",
+      "voiceover": null
+    }
+  ],
+  "sceneTimings": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "startFrame": 0,
+      "endFrame": 90,
+      "startSec": 0,
+      "endSec": 3
+    },
+    {
+      "id": "hadith",
+      "type": "source",
+      "startFrame": 90,
+      "endFrame": 490,
+      "startSec": 3,
+      "endSec": 16.33
+    },
+    {
+      "id": "practice",
+      "type": "checklist",
+      "startFrame": 490,
+      "endFrame": 745,
+      "startSec": 16.33,
+      "endSec": 24.83
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "startFrame": 745,
+      "endFrame": 895,
+      "startSec": 24.83,
+      "endSec": 29.83
+    }
+  ],
+  "caption": "What did the Prophet ﷺ do at home?\n\nAishah was asked, and her answer is in Sahih al-Bukhari 676: he kept himself busy serving his family, and when it was time for prayer, he went to it.\n\nToday: one chore before you're asked, one question about how you can help, and the prayer on its time.\n\nShare it with someone at home.\n\n📖 Sources\n• Sahih al-Bukhari 676 (Sahih, tr. Muhsin Khan) — sunnah.com/bukhari:676\n• Recitation: Qur'an 20:132 — Abdul Basit Abdus Samad (Murattal) (EveryAyah.com) — quran.com/20/132\n\n#IslamicReminder #Hadith #Sunnah #MuslimFamily",
+  "hashtags": [
+    "#IslamicReminder",
+    "#Hadith",
+    "#Sunnah",
+    "#MuslimFamily"
+  ],
+  "primaryCta": {
+    "type": "share",
+    "text": "Share it with someone at home"
+  },
+  "coverHeadline": "At home with the Prophet ﷺ",
+  "sources": [
+    {
+      "ref": "bukhari:676",
+      "citation": "Sahih al-Bukhari 676",
+      "url": "https://sunnah.com/bukhari:676",
+      "translation": "Muhsin Khan",
+      "grade": "Sahih",
+      "english": "Narrated Al-Aswad: That he asked `Aisha \"What did the Prophet (ﷺ) use to do in his house?\" She replied, \"He used to keep himself busy serving his family and when it was the time for prayer he would go for it"
+    }
+  ],
+  "sourcesNote": "Quotes pulled verbatim from the pinned datasets in sources/sources.json; everything else is our own reflection.",
+  "claims": [
+    {
+      "text": "What bukhari:676 says, quoted verbatim.",
+      "kind": "source",
+      "ref": "bukhari:676"
+    },
+    {
+      "text": "The three ways to live it today are our suggestions.",
+      "kind": "reflection"
+    }
+  ],
+  "estimatedDurationSec": 29.83,
+  "dimensions": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "dependencies": {
+    "fonts": [
+      "public/fonts/InterDisplay-Bold.otf",
+      "public/fonts/InterDisplay-SemiBold.otf",
+      "public/fonts/Inter-Regular.otf",
+      "public/fonts/Inter-Medium.otf",
+      "public/fonts/Inter-SemiBold.otf",
+      "public/fonts/DejaVuSansMono.ttf",
+      "public/fonts/DejaVuSansMono-Bold.ttf"
+    ],
+    "audio": [
+      "public/audio/deen-060-at-home-with-the-prophet-bed.wav"
+    ],
+    "externalServices": []
+  },
+  "files": {
+    "reel": "output/reels/deen-060-at-home-with-the-prophet.mp4",
+    "cover": "output/covers/deen-060-at-home-with-the-prophet.png",
+    "caption": "output/captions/deen-060-at-home-with-the-prophet.txt",
+    "storyboard": "output/storyboards/deen-060-at-home-with-the-prophet.md",
+    "subtitles": "output/storyboards/deen-060-at-home-with-the-prophet.srt"
+  },
+  "qa": {
+    "status": "automated-passed",
+    "ranAt": "2026-12-21T05:46:11.468Z",
+    "errors": 0,
+    "warnings": 0,
+    "report": "output/qa/deen-060-at-home-with-the-prophet/report.md",
+    "manualChecks": {
+      "status": "pending",
+      "items": [
+        "Open every source link (quran.com / sunnah.com) and confirm the quote, reference and translation match what is on screen.",
+        "Read our own words (hook, reflection, caption) once more: nothing is attributed to Allah or the Prophet ﷺ that is not in the quoted source, and nothing reads as a ruling.",
+        "Watch the full MP4 at normal speed on a phone (pacing, readability, transitions) and listen to the recitation: it starts cleanly and is never cut.",
+        "Read the caption once more in Instagram's composer before posting."
+      ]
+    }
+  },
+  "approval": {
+    "status": "pending",
+    "approvedBy": null,
+    "approvedAt": null
+  },
+  "suggestedPublicationDate": "",
+  "publishNotes": "Evergreen.",
+  "repurposing": {
+    "carousel": [],
+    "followUpReel": "",
+    "linkedin": ""
+  },
+  "metricsToCapture": [
+    "reach",
+    "non_follower_reach",
+    "plays",
+    "avg_watch_time_sec",
+    "avg_watch_time_pct_of_duration",
+    "skip_rate (if shown)",
+    "shares",
+    "saves",
+    "comments_meaningful (manually counted)",
+    "profile_visits",
+    "follows",
+    "production_time_min"
+  ],
+  "performance": null
+}
