@@ -1,0 +1,38 @@
+{
+  "id": "deen-061-too-far-to-come-back",
+  "createdAt": "2026-12-22T06:48:20.747Z",
+  "kind": "reel",
+  "release": {
+    "tag": "reel-deen-061-too-far-to-come-back",
+    "cover": "deen-061-too-far-to-come-back.jpg",
+    "contactSheet": "deen-061-too-far-to-come-back-contact-sheet.png",
+    "video": "deen-061-too-far-to-come-back.mp4"
+  },
+  "sha256": {
+    "video": "f1666434a6096443fd1ac86361d09aaf8830528b8e519f2ab4832c57a62cd7df",
+    "cover": "36c8c05c2d67c60b2d4d1ad32401df087299ee901e8c4b98df8368e7d5f1da58"
+  },
+  "durationSec": 30,
+  "qa": {
+    "status": "automated-passed",
+    "errors": 0,
+    "warnings": 0,
+    "checks": 49
+  },
+  "critic": null,
+  "needsAttention": false,
+  "attentionReasons": [],
+  "approval": {
+    "status": "pending",
+    "approvedBy": null,
+    "approvedAt": null
+  },
+  "publish": {
+    "status": "pending",
+    "mediaId": null,
+    "permalink": null,
+    "publishedAt": null,
+    "attempts": 0,
+    "lastError": null
+  }
+}
