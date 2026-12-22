@@ -1,0 +1,271 @@
+{
+  "id": "deen-061-too-far-to-come-back",
+  "version": 1,
+  "status": "qa-passed",
+  "kind": "reel",
+  "brief": {
+    "topic": "Sahih al-Bukhari 7405: draw near by a span",
+    "audience": "Muslims who want a short, trustworthy daily reminder they can act on",
+    "pillar": "A: Qur'an & Hadith",
+    "series": "heart-reminder",
+    "objective": "shares",
+    "format": "heart-reminder",
+    "targetDurationSec": 25,
+    "technicalDepth": "beginner",
+    "voiceover": false,
+    "research": "not-required",
+    "constraints": [],
+    "queueId": "q062-one-step-closer",
+    "backlogId": null,
+    "writer": "queue"
+  },
+  "coreInsight": "In the hadith qudsi in Sahih al-Bukhari 7405, whoever comes nearer to Allah by a span is met with more, and whoever comes walking is met running: a small step back is worth taking.",
+  "hooks": [
+    {
+      "text": "Feel too far to come back?",
+      "angle": "Personal recognition",
+      "scores": {
+        "specificity": 5,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 5
+      },
+      "notes": "Gentle; names the feeling without guilt."
+    },
+    {
+      "text": "Your small step is not small",
+      "angle": "Reframe",
+      "scores": {
+        "specificity": 4,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 4,
+        "comprehension": 5
+      },
+      "notes": "Good, but abstract before the hadith."
+    },
+    {
+      "text": "Walking back to Allah",
+      "angle": "Image",
+      "scores": {
+        "specificity": 3,
+        "relevance": 4,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 4
+      },
+      "notes": "Less personal."
+    }
+  ],
+  "selectedHook": 0,
+  "selectionRationale": "Most relevant and clearest at a glance; the teaching pays it off.",
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "durationInFrames": 90,
+      "purpose": "Make the viewer pause.",
+      "onScreen": "Feel too far to come back? / Read this slowly.",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "kicker": "A REMINDER YOUR HEART NEEDS",
+      "lines": [
+        {
+          "text": "Feel too"
+        },
+        {
+          "text": "far to come"
+        },
+        {
+          "text": "back?",
+          "highlight": true
+        }
+      ],
+      "sub": "Read this slowly."
+    },
+    {
+      "id": "hadith",
+      "type": "source",
+      "durationInFrames": 405,
+      "purpose": "Teaching: the source, verbatim, with its reference.",
+      "onScreen": "bukhari:7405 (pulled from the verified dataset)",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "kicker": "HADITH QUDSI · BUKHARI 7405",
+      "ref": "bukhari:7405",
+      "excerpt": "if he comes one span nearer to Me, I go one cubit nearer to him; and if he comes one cubit nearer to Me, I go a distance of two outstretched arms nearer to him; and if he comes to Me walking, I go to him running",
+      "resolved": {
+        "ref": "bukhari:7405",
+        "collection": "bukhari",
+        "collectionName": "Sahih al-Bukhari",
+        "kind": "hadith",
+        "citation": "Sahih al-Bukhari 7405",
+        "url": "https://sunnah.com/bukhari:7405",
+        "arabic": "حَدَّثَنَا عُمَرُ بْنُ حَفْصٍ، حَدَّثَنَا أَبِي، حَدَّثَنَا الأَعْمَشُ، سَمِعْتُ أَبَا صَالِحٍ، عَنْ أَبِي هُرَيْرَةَ ـ رضى الله عنه ـ قَالَ قَالَ النَّبِيُّ صلى الله عليه وسلم \" يَقُولُ اللَّهُ تَعَالَى أَنَا عِنْدَ ظَنِّ عَبْدِي بِي، وَأَنَا مَعَهُ إِذَا ذَكَرَنِي، فَإِنْ ذَكَرَنِي فِي نَفْسِهِ ذَكَرْتُهُ فِي نَفْسِي، وَإِنْ ذَكَرَنِي فِي مَلأٍ ذَكَرْتُهُ فِي مَلأٍ خَيْرٍ مِنْهُمْ، وَإِنْ تَقَرَّبَ إِلَىَّ بِشِبْرٍ تَقَرَّبْتُ إِلَيْهِ ذِرَاعًا، وَإِنْ تَقَرَّبَ إِلَىَّ ذِرَاعًا تَقَرَّبْتُ إِلَيْهِ بَاعًا، وَإِنْ أَتَانِي يَمْشِي أَتَيْتُهُ هَرْوَلَةً \".",
+        "english": "Narrated Abu Huraira: The Prophet (ﷺ) said, \"Allah says: 'I am just as My slave thinks I am, (i.e. I am able to do for him what he thinks I can do for him) and I am with him if He remembers Me. If he remembers Me in himself, I too, remember him in Myself; and if he remembers Me in a group of people, I remember him in a group that is better than they; and if he comes one span nearer to Me, I go one cubit nearer to him; and if he comes one cubit nearer to Me, I go a distance of two outstretched arms nearer to him; and if he comes to Me walking, I go to him running",
+        "translation": "Muhsin Khan",
+        "grade": "Sahih",
+        "narrator": "Abu Huraira"
+      }
+    },
+    {
+      "id": "reflection",
+      "type": "reflection",
+      "durationInFrames": 255,
+      "purpose": "Reflection: our words, clearly labelled.",
+      "onScreen": "REFLECTION / Start with a span. / You don't have to arrive all at once. One sincere du'a, two rak'ahs, one page of Qur'an. Take the small step today.",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "kicker": "REFLECTION",
+      "headline": [
+        {
+          "text": "Start with"
+        },
+        {
+          "text": "a span.",
+          "highlight": true
+        }
+      ],
+      "body": [
+        "You don't have to arrive all at once.",
+        "One sincere du'a, two rak'ahs, one page of Qur'an. Take the small step today."
+      ]
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "durationInFrames": 150,
+      "purpose": "One action + a gentle CTA.",
+      "onScreen": "Take one small step back today. / Share it with someone who needs it",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "lines": [
+        {
+          "text": "Take one"
+        },
+        {
+          "text": "small step"
+        },
+        {
+          "text": "back today.",
+          "highlight": true
+        }
+      ],
+      "cta": "Share it with someone who needs it",
+      "ctaAt": 40,
+      "endCardAt": 70
+    }
+  ],
+  "cover": {
+    "kicker": "A REMINDER YOUR HEART NEEDS",
+    "headline": [
+      {
+        "text": "Too far to"
+      },
+      {
+        "text": "come back?",
+        "highlight": true
+      }
+    ]
+  },
+  "caption": {
+    "opening": "For anyone who feels too far to come back.",
+    "body": [
+      "In this hadith qudsi (Sahih al-Bukhari 7405), a span towards Allah is met with a cubit, and walking is met with running.",
+      "Start small today: one sincere du'a, two rak'ahs, or one page of Qur'an."
+    ],
+    "cta": "Share it with someone who needs it.",
+    "hashtags": [
+      "#IslamicReminder",
+      "#Hadith",
+      "#Tawbah",
+      "#HeartReminder"
+    ]
+  },
+  "primaryCta": {
+    "type": "share",
+    "text": "Share it with someone who needs it"
+  },
+  "claims": [
+    {
+      "text": "What bukhari:7405 says, quoted verbatim.",
+      "kind": "source",
+      "ref": "bukhari:7405"
+    },
+    {
+      "text": "The small first steps (a du'a, two rak'ahs, a page of Qur'an) are our suggestions.",
+      "kind": "reflection"
+    }
+  ],
+  "publish": {
+    "suggestedDate": "",
+    "notes": "Evergreen."
+  },
+  "repurposing": {
+    "carousel": [],
+    "followUpReel": "",
+    "linkedin": ""
+  },
+  "recitation": {
+    "ref": "quran:50:16",
+    "chosen": "writer",
+    "citation": "Qur'an 50:16",
+    "url": "https://quran.com/50/16",
+    "reciter": "husary",
+    "reciterName": "Mahmoud Khalil Al-Husary",
+    "folder": "Husary_128kbps",
+    "source": "EveryAyah.com",
+    "mode": "background",
+    "sceneId": null,
+    "startFrame": 20,
+    "gapSec": 0.25,
+    "totalSec": 23.544,
+    "files": [
+      {
+        "file": "050016.mp3",
+        "url": "https://everyayah.com/data/Husary_128kbps/050016.mp3",
+        "sha256": "07db78e8ba352780970f97b09334ac2b5105625a45e44712d934b3643be39ff9",
+        "durationSec": 23.544
+      }
+    ]
+  },
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "style": {
+    "theme": "ivory",
+    "layout": "minimal",
+    "backdrop": "motif",
+    "type": "sans",
+    "motion": "slide",
+    "music": "recitation"
+  },
+  "audio": {
+    "bed": "audio/deen-061-too-far-to-come-back-bed.wav",
+    "bedVolume": 1,
+    "voiceover": null,
+    "voiceoverVolume": 1
+  },
+  "sources": [
+    {
+      "ref": "bukhari:7405",
+      "citation": "Sahih al-Bukhari 7405",
+      "url": "https://sunnah.com/bukhari:7405",
+      "translation": "Muhsin Khan",
+      "grade": "Sahih",
+      "english": "Narrated Abu Huraira: The Prophet (ﷺ) said, \"Allah says: 'I am just as My slave thinks I am, (i.e. I am able to do for him what he thinks I can do for him) and I am with him if He remembers Me. If he remembers Me in himself, I too, remember him in Myself; and if he remembers Me in a group of people, I remember him in a group that is better than they; and if he comes one span nearer to Me, I go one cubit nearer to him; and if he comes one cubit nearer to Me, I go a distance of two outstretched arms nearer to him; and if he comes to Me walking, I go to him running"
+    }
+  ]
+}
