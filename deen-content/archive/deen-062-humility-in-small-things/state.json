@@ -1,0 +1,52 @@
+{
+  "id": "deen-062-humility-in-small-things",
+  "createdAt": "2026-12-23T06:06:17.947Z",
+  "kind": "carousel",
+  "release": {
+    "tag": "reel-deen-062-humility-in-small-things",
+    "cover": "deen-062-humility-in-small-things.jpg",
+    "contactSheet": "deen-062-humility-in-small-things-contact-sheet.png",
+    "slides": [
+      "deen-062-humility-in-small-things-slide-01.jpg",
+      "deen-062-humility-in-small-things-slide-02.jpg",
+      "deen-062-humility-in-small-things-slide-03.jpg",
+      "deen-062-humility-in-small-things-slide-04.jpg",
+      "deen-062-humility-in-small-things-slide-05.jpg",
+      "deen-062-humility-in-small-things-slide-06.jpg"
+    ]
+  },
+  "sha256": {
+    "cover": "17a9cb2c9cd0e5bd593aaeb9abec71c8cdfb2cce502384b7bea99c10f5f6b681",
+    "slides": [
+      "17a9cb2c9cd0e5bd593aaeb9abec71c8cdfb2cce502384b7bea99c10f5f6b681",
+      "4806f27fc075455b99165e75c63b03e5a4090413151102d6b1a82f25bde23e43",
+      "ad0bff71d71b4f58b8298d4258d581d31721679e4430f17ffc678de868834cc0",
+      "ca9c13cb6f15585883447c81cb799ff9568d21a8c069b46c6e0f45b3e0a6c546",
+      "c1c77864fe3f4913a28e439411f2800ad14c034cab827d257c8ada3446b0450c",
+      "9bdb5adad4aaa3a9f533c8bb049e6b45c80280b1958caac805808778ddeafe89"
+    ]
+  },
+  "durationSec": null,
+  "qa": {
+    "status": "automated-passed",
+    "errors": 0,
+    "warnings": 0,
+    "checks": 30
+  },
+  "critic": null,
+  "needsAttention": false,
+  "attentionReasons": [],
+  "approval": {
+    "status": "pending",
+    "approvedBy": null,
+    "approvedAt": null
+  },
+  "publish": {
+    "status": "pending",
+    "mediaId": null,
+    "permalink": null,
+    "publishedAt": null,
+    "attempts": 0,
+    "lastError": null
+  }
+}
