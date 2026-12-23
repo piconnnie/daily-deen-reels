@@ -1,0 +1,249 @@
+{
+  "contentId": "deen-062-humility-in-small-things",
+  "version": 1,
+  "generatedAt": "2026-12-23T06:06:13.462Z",
+  "pillar": "A: Qur'an & Hadith",
+  "format": "ayah-lesson",
+  "objective": "saves",
+  "targetAudience": "Muslims who want a short, trustworthy daily reminder they can act on",
+  "topic": "Luqman 31:18–19: humility in how we look, walk and speak",
+  "coreInsight": "Luqman 31:18–19 teaches humility in small things: not turning our cheek from people in contempt, not walking arrogantly, being moderate in pace and lowering our voice.",
+  "hookVariants": [
+    {
+      "text": "Humility shows in small things",
+      "angle": "Reframe",
+      "scores": {
+        "specificity": 4,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 5
+      },
+      "total": 23
+    },
+    {
+      "text": "How do you walk into a room?",
+      "angle": "Question",
+      "scores": {
+        "specificity": 5,
+        "relevance": 4,
+        "curiosity": 5,
+        "credibility": 5,
+        "comprehension": 4
+      },
+      "total": 23
+    },
+    {
+      "text": "Advice from a father to his son",
+      "angle": "Story",
+      "scores": {
+        "specificity": 4,
+        "relevance": 4,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 4
+      },
+      "total": 21
+    }
+  ],
+  "selectedHook": "Humility shows in small things",
+  "selectionRationale": "Most relevant and clearest at a glance; the teaching pays it off.",
+  "script": [
+    {
+      "scene": "hook",
+      "onScreen": "Humility shows in small things / One ayah. One lesson.",
+      "voiceover": null
+    },
+    {
+      "scene": "ayah",
+      "onScreen": "quran:31:18 (pulled from the verified dataset)",
+      "voiceover": null
+    },
+    {
+      "scene": "context",
+      "onScreen": "quran:31:19 (pulled from the verified dataset)",
+      "voiceover": null
+    },
+    {
+      "scene": "reflection",
+      "onScreen": "REFLECTION / The lesson / These ayat are part of Luqman's advice to his son. Humility isn't only a feeling inside. It shows in how we look at people, how we walk, and how loudly we speak.",
+      "voiceover": null
+    },
+    {
+      "scene": "practice",
+      "onScreen": "LIVE IT TODAY / Turn towards people when they speak to you · Walk in without making an entrance · Lower your voice, especially in a disagreement",
+      "voiceover": null
+    },
+    {
+      "scene": "takeaway",
+      "onScreen": "Let your manners stay humble. / Save this as a daily reminder",
+      "voiceover": null
+    }
+  ],
+  "sceneTimings": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "startFrame": 0,
+      "endFrame": 90,
+      "startSec": 0,
+      "endSec": 3
+    },
+    {
+      "id": "ayah",
+      "type": "source",
+      "startFrame": 90,
+      "endFrame": 240,
+      "startSec": 3,
+      "endSec": 8
+    },
+    {
+      "id": "context",
+      "type": "source",
+      "startFrame": 240,
+      "endFrame": 390,
+      "startSec": 8,
+      "endSec": 13
+    },
+    {
+      "id": "reflection",
+      "type": "reflection",
+      "startFrame": 390,
+      "endFrame": 540,
+      "startSec": 13,
+      "endSec": 18
+    },
+    {
+      "id": "practice",
+      "type": "checklist",
+      "startFrame": 540,
+      "endFrame": 690,
+      "startSec": 18,
+      "endSec": 23
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "startFrame": 690,
+      "endFrame": 840,
+      "startSec": 23,
+      "endSec": 28
+    }
+  ],
+  "caption": "Humility shows in small things.\n\nLuqman 31:18, with the ayah after it (31:19): part of Luqman's advice to his son.\n\nSwipe for the lesson and three small signs of humility to practise today.\n\nSave this as a daily reminder.\n\n📖 Sources\n• Qur'an 31:18 (tr. Saheeh International) — quran.com/31/18\n• Qur'an 31:19 (tr. Saheeh International) — quran.com/31/19\n\n#IslamicReminder #Quran #OneAyahOneLesson #Humility",
+  "hashtags": [
+    "#IslamicReminder",
+    "#Quran",
+    "#OneAyahOneLesson",
+    "#Humility"
+  ],
+  "primaryCta": {
+    "type": "save",
+    "text": "Save this as a daily reminder"
+  },
+  "coverHeadline": "Humility in small things",
+  "sources": [
+    {
+      "ref": "quran:31:18",
+      "citation": "Qur'an 31:18",
+      "url": "https://quran.com/31/18",
+      "translation": "Saheeh International",
+      "grade": null,
+      "english": "And do not turn your cheek [in contempt] toward people and do not walk through the earth exultantly. Indeed, Allah does not like everyone self-deluded and boastful"
+    },
+    {
+      "ref": "quran:31:19",
+      "citation": "Qur'an 31:19",
+      "url": "https://quran.com/31/19",
+      "translation": "Saheeh International",
+      "grade": null,
+      "english": "And be moderate in your pace and lower your voice; indeed, the most disagreeable of sounds is the voice of donkeys"
+    }
+  ],
+  "sourcesNote": "Quotes pulled verbatim from the pinned datasets in sources/sources.json; everything else is our own reflection.",
+  "claims": [
+    {
+      "text": "What quran:31:18 says, quoted verbatim.",
+      "kind": "source",
+      "ref": "quran:31:18"
+    },
+    {
+      "text": "What quran:31:19 says, quoted verbatim.",
+      "kind": "source",
+      "ref": "quran:31:19"
+    },
+    {
+      "text": "The lesson and the three practical signs are our reflection on the ayat.",
+      "kind": "reflection"
+    }
+  ],
+  "estimatedDurationSec": 28,
+  "dimensions": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "dependencies": {
+    "fonts": [
+      "public/fonts/InterDisplay-Bold.otf",
+      "public/fonts/InterDisplay-SemiBold.otf",
+      "public/fonts/Inter-Regular.otf",
+      "public/fonts/Inter-Medium.otf",
+      "public/fonts/Inter-SemiBold.otf",
+      "public/fonts/DejaVuSansMono.ttf",
+      "public/fonts/DejaVuSansMono-Bold.ttf"
+    ],
+    "audio": [],
+    "externalServices": []
+  },
+  "files": {
+    "reel": "output/reels/deen-062-humility-in-small-things.mp4",
+    "cover": "output/covers/deen-062-humility-in-small-things.png",
+    "caption": "output/captions/deen-062-humility-in-small-things.txt",
+    "storyboard": "output/storyboards/deen-062-humility-in-small-things.md",
+    "subtitles": "output/storyboards/deen-062-humility-in-small-things.srt"
+  },
+  "qa": {
+    "status": "automated-passed",
+    "ranAt": "2026-12-23T06:06:17.901Z",
+    "errors": 0,
+    "warnings": 0,
+    "report": "output/qa/deen-062-humility-in-small-things/report.md",
+    "manualChecks": {
+      "status": "pending",
+      "items": [
+        "Open every source link (quran.com / sunnah.com) and confirm the quote, reference and translation match what is on screen.",
+        "Read our own words (hook, reflection, caption) once more: nothing is attributed to Allah or the Prophet ﷺ that is not in the quoted source, and nothing reads as a ruling.",
+        "Watch the full MP4 at normal speed on a phone (pacing, readability, transitions) and listen to the recitation: it starts cleanly and is never cut.",
+        "Read the caption once more in Instagram's composer before posting."
+      ]
+    }
+  },
+  "approval": {
+    "status": "pending",
+    "approvedBy": null,
+    "approvedAt": null
+  },
+  "suggestedPublicationDate": "",
+  "publishNotes": "Evergreen.",
+  "repurposing": {
+    "carousel": [],
+    "followUpReel": "",
+    "linkedin": ""
+  },
+  "metricsToCapture": [
+    "reach",
+    "non_follower_reach",
+    "plays",
+    "avg_watch_time_sec",
+    "avg_watch_time_pct_of_duration",
+    "skip_rate (if shown)",
+    "shares",
+    "saves",
+    "comments_meaningful (manually counted)",
+    "profile_visits",
+    "follows",
+    "production_time_min"
+  ],
+  "performance": null
+}

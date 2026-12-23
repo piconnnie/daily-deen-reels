@@ -1,0 +1,317 @@
+{
+  "id": "deen-062-humility-in-small-things",
+  "version": 1,
+  "status": "qa-passed",
+  "kind": "carousel",
+  "brief": {
+    "topic": "Luqman 31:18–19: humility in how we look, walk and speak",
+    "audience": "Muslims who want a short, trustworthy daily reminder they can act on",
+    "pillar": "A: Qur'an & Hadith",
+    "series": "one-ayah-one-lesson",
+    "objective": "saves",
+    "format": "ayah-lesson",
+    "targetDurationSec": 0,
+    "technicalDepth": "beginner",
+    "voiceover": false,
+    "research": "not-required",
+    "constraints": [],
+    "queueId": "q063-one-ayah-humble-manners",
+    "backlogId": null,
+    "writer": "queue"
+  },
+  "coreInsight": "Luqman 31:18–19 teaches humility in small things: not turning our cheek from people in contempt, not walking arrogantly, being moderate in pace and lowering our voice.",
+  "hooks": [
+    {
+      "text": "Humility shows in small things",
+      "angle": "Reframe",
+      "scores": {
+        "specificity": 4,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 5
+      },
+      "notes": "Clear and practical."
+    },
+    {
+      "text": "How do you walk into a room?",
+      "angle": "Question",
+      "scores": {
+        "specificity": 5,
+        "relevance": 4,
+        "curiosity": 5,
+        "credibility": 5,
+        "comprehension": 4
+      },
+      "notes": "Curious, but the ayah covers more than walking."
+    },
+    {
+      "text": "Advice from a father to his son",
+      "angle": "Story",
+      "scores": {
+        "specificity": 4,
+        "relevance": 4,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 4
+      },
+      "notes": "Warm; better in the caption."
+    }
+  ],
+  "selectedHook": 0,
+  "selectionRationale": "Most relevant and clearest at a glance; the teaching pays it off.",
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "durationInFrames": 90,
+      "purpose": "Make the viewer pause.",
+      "onScreen": "Humility shows in small things / One ayah. One lesson.",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "kicker": "ONE AYAH. ONE LESSON.",
+      "lines": [
+        {
+          "text": "Humility"
+        },
+        {
+          "text": "shows in"
+        },
+        {
+          "text": "small things",
+          "highlight": true
+        }
+      ],
+      "sub": "One ayah. One lesson."
+    },
+    {
+      "id": "ayah",
+      "type": "source",
+      "durationInFrames": 150,
+      "purpose": "Teaching: the source, verbatim, with its reference.",
+      "onScreen": "quran:31:18 (pulled from the verified dataset)",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "kicker": "THE QUR'AN · LUQMAN 31:18",
+      "ref": "quran:31:18",
+      "showTransliteration": true,
+      "resolved": {
+        "ref": "quran:31:18",
+        "collection": "quran",
+        "collectionName": "The Qur'an",
+        "kind": "quran",
+        "citation": "Qur'an 31:18",
+        "url": "https://quran.com/31/18",
+        "arabic": "وَلَا تُصَعِّرۡ خَدَّكَ لِلنَّاسِ وَلَا تَمۡشِ فِي ٱلۡأَرۡضِ مَرَحًاۖ إِنَّ ٱللَّهَ لَا يُحِبُّ كُلَّ مُخۡتَالࣲ فَخُورࣲ ١٨",
+        "english": "And do not turn your cheek [in contempt] toward people and do not walk through the earth exultantly. Indeed, Allah does not like everyone self-deluded and boastful",
+        "translation": "Saheeh International",
+        "grade": null,
+        "transliteration": "Wala tusaAAAAir khaddaka lilnnasi wala tamshi fee alardi marahan inna Allaha la yuhibbu kulla mukhtalin fakhoorin"
+      }
+    },
+    {
+      "id": "context",
+      "type": "source",
+      "durationInFrames": 150,
+      "purpose": "Teaching: the source, verbatim, with its reference.",
+      "onScreen": "quran:31:19 (pulled from the verified dataset)",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "kicker": "CONTEXT · THE AYAH AFTER",
+      "ref": "quran:31:19",
+      "resolved": {
+        "ref": "quran:31:19",
+        "collection": "quran",
+        "collectionName": "The Qur'an",
+        "kind": "quran",
+        "citation": "Qur'an 31:19",
+        "url": "https://quran.com/31/19",
+        "arabic": "وَٱقۡصِدۡ فِي مَشۡيِكَ وَٱغۡضُضۡ مِن صَوۡتِكَۚ إِنَّ أَنكَرَ ٱلۡأَصۡوَٰتِ لَصَوۡتُ ٱلۡحَمِيرِ ١٩",
+        "english": "And be moderate in your pace and lower your voice; indeed, the most disagreeable of sounds is the voice of donkeys",
+        "translation": "Saheeh International",
+        "grade": null,
+        "transliteration": "Waiqsid fee mashyika waoghdud min sawtika inna ankara alaswati lasawtu alhameeri"
+      }
+    },
+    {
+      "id": "reflection",
+      "type": "reflection",
+      "durationInFrames": 150,
+      "purpose": "Reflection: our words, clearly labelled.",
+      "onScreen": "REFLECTION / The lesson / These ayat are part of Luqman's advice to his son. Humility isn't only a feeling inside. It shows in how we look at people, how we walk, and how loudly we speak.",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "kicker": "REFLECTION",
+      "headline": [
+        {
+          "text": "The lesson",
+          "highlight": true
+        }
+      ],
+      "body": [
+        "These ayat are part of Luqman's advice to his son.",
+        "Humility isn't only a feeling inside. It shows in how we look at people, how we walk, and how loudly we speak."
+      ]
+    },
+    {
+      "id": "practice",
+      "type": "checklist",
+      "durationInFrames": 150,
+      "purpose": "Takeaway in practice (our suggestions).",
+      "onScreen": "LIVE IT TODAY / Turn towards people when they speak to you · Walk in without making an entrance · Lower your voice, especially in a disagreement",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "kicker": "LIVE IT TODAY",
+      "headline": [
+        {
+          "text": "Three small"
+        },
+        {
+          "text": "signs.",
+          "highlight": true
+        }
+      ],
+      "items": [
+        "Turn towards people when they speak to you",
+        "Walk in without making an entrance",
+        "Lower your voice, especially in a disagreement"
+      ],
+      "itemStart": 10,
+      "itemStagger": 10
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "durationInFrames": 150,
+      "purpose": "One action + a gentle CTA.",
+      "onScreen": "Let your manners stay humble. / Save this as a daily reminder",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "lines": [
+        {
+          "text": "Let your"
+        },
+        {
+          "text": "manners stay"
+        },
+        {
+          "text": "humble.",
+          "highlight": true
+        }
+      ],
+      "cta": "Save this as a daily reminder",
+      "ctaAt": 10,
+      "endCardAt": 20
+    }
+  ],
+  "cover": {
+    "kicker": "ONE AYAH. ONE LESSON.",
+    "headline": [
+      {
+        "text": "Humility in"
+      },
+      {
+        "text": "small things",
+        "highlight": true
+      }
+    ]
+  },
+  "caption": {
+    "opening": "Humility shows in small things.",
+    "body": [
+      "Luqman 31:18, with the ayah after it (31:19): part of Luqman's advice to his son.",
+      "Swipe for the lesson and three small signs of humility to practise today."
+    ],
+    "cta": "Save this as a daily reminder.",
+    "hashtags": [
+      "#IslamicReminder",
+      "#Quran",
+      "#OneAyahOneLesson",
+      "#Humility"
+    ]
+  },
+  "primaryCta": {
+    "type": "save",
+    "text": "Save this as a daily reminder"
+  },
+  "claims": [
+    {
+      "text": "What quran:31:18 says, quoted verbatim.",
+      "kind": "source",
+      "ref": "quran:31:18"
+    },
+    {
+      "text": "What quran:31:19 says, quoted verbatim.",
+      "kind": "source",
+      "ref": "quran:31:19"
+    },
+    {
+      "text": "The lesson and the three practical signs are our reflection on the ayat.",
+      "kind": "reflection"
+    }
+  ],
+  "publish": {
+    "suggestedDate": "",
+    "notes": "Evergreen."
+  },
+  "repurposing": {
+    "carousel": [],
+    "followUpReel": "",
+    "linkedin": ""
+  },
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "style": {
+    "theme": "emerald",
+    "layout": "editorial",
+    "backdrop": "border",
+    "type": "serif",
+    "motion": "fade",
+    "music": "recitation"
+  },
+  "audio": {
+    "bed": null,
+    "bedVolume": 1,
+    "voiceover": null,
+    "voiceoverVolume": 1
+  },
+  "recitation": {
+    "off": true
+  },
+  "sources": [
+    {
+      "ref": "quran:31:18",
+      "citation": "Qur'an 31:18",
+      "url": "https://quran.com/31/18",
+      "translation": "Saheeh International",
+      "grade": null,
+      "english": "And do not turn your cheek [in contempt] toward people and do not walk through the earth exultantly. Indeed, Allah does not like everyone self-deluded and boastful"
+    },
+    {
+      "ref": "quran:31:19",
+      "citation": "Qur'an 31:19",
+      "url": "https://quran.com/31/19",
+      "translation": "Saheeh International",
+      "grade": null,
+      "english": "And be moderate in your pace and lower your voice; indeed, the most disagreeable of sounds is the voice of donkeys"
+    }
+  ]
+}
