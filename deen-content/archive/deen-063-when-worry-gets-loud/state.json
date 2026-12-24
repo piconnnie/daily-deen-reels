@@ -1,0 +1,52 @@
+{
+  "id": "deen-063-when-worry-gets-loud",
+  "createdAt": "2026-12-24T06:11:41.407Z",
+  "kind": "carousel",
+  "release": {
+    "tag": "reel-deen-063-when-worry-gets-loud",
+    "cover": "deen-063-when-worry-gets-loud.jpg",
+    "contactSheet": "deen-063-when-worry-gets-loud-contact-sheet.png",
+    "slides": [
+      "deen-063-when-worry-gets-loud-slide-01.jpg",
+      "deen-063-when-worry-gets-loud-slide-02.jpg",
+      "deen-063-when-worry-gets-loud-slide-03.jpg",
+      "deen-063-when-worry-gets-loud-slide-04.jpg",
+      "deen-063-when-worry-gets-loud-slide-05.jpg",
+      "deen-063-when-worry-gets-loud-slide-06.jpg"
+    ]
+  },
+  "sha256": {
+    "cover": "d8695ddc6ffbfbd2d6ee4922c838060f42a27d02da6a3355314799d4f0315253",
+    "slides": [
+      "d8695ddc6ffbfbd2d6ee4922c838060f42a27d02da6a3355314799d4f0315253",
+      "ce54ae2279835e3ad84d917146a2e90911415a3f86dbb4900aa375744e23e92d",
+      "bb6f6496e6933f780466143341abb013ba74ae18f780acc2953500bfe7b77444",
+      "041738b8156080e38664e268e3b484e0920a21d7b773e4f57fbd626a2d792e74",
+      "42d4f59ed65397b21e695883e1a5270aeb15adaa64a90c8d14c8aca62870eb07",
+      "1b6204c6441301ea4adab4c4da2f5fc858c60b6d2c901cbc765e056bd586d1be"
+    ]
+  },
+  "durationSec": null,
+  "qa": {
+    "status": "automated-passed",
+    "errors": 0,
+    "warnings": 0,
+    "checks": 30
+  },
+  "critic": null,
+  "needsAttention": false,
+  "attentionReasons": [],
+  "approval": {
+    "status": "pending",
+    "approvedBy": null,
+    "approvedAt": null
+  },
+  "publish": {
+    "status": "pending",
+    "mediaId": null,
+    "permalink": null,
+    "publishedAt": null,
+    "attempts": 0,
+    "lastError": null
+  }
+}

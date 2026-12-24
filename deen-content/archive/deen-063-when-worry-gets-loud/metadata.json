@@ -1,0 +1,249 @@
+{
+  "contentId": "deen-063-when-worry-gets-loud",
+  "version": 1,
+  "generatedAt": "2026-12-24T06:11:35.971Z",
+  "pillar": "B: Heart-Softening Reminders",
+  "format": "ayah-lesson",
+  "objective": "saves",
+  "targetAudience": "Muslims who want a short, trustworthy daily reminder they can act on",
+  "topic": "Al 'Imran 3:173: Sufficient for us is Allah",
+  "coreInsight": "Al 'Imran 3:173: when the believers were told to fear the people gathered against them, it increased them in faith, and they said Allah is sufficient for them and the best Disposer of affairs.",
+  "hookVariants": [
+    {
+      "text": "When worry gets loud",
+      "angle": "Personal recognition",
+      "scores": {
+        "specificity": 4,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 5
+      },
+      "total": 23
+    },
+    {
+      "text": "What to say when you're afraid",
+      "angle": "Practical",
+      "scores": {
+        "specificity": 5,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 5
+      },
+      "total": 24
+    },
+    {
+      "text": "Hasbunallah, in context",
+      "angle": "Curiosity",
+      "scores": {
+        "specificity": 3,
+        "relevance": 4,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 3
+      },
+      "total": 19
+    }
+  ],
+  "selectedHook": "When worry gets loud",
+  "selectionRationale": "Most relevant and clearest at a glance; the teaching pays it off.",
+  "script": [
+    {
+      "scene": "hook",
+      "onScreen": "When worry gets loud / One ayah. One lesson.",
+      "voiceover": null
+    },
+    {
+      "scene": "ayah",
+      "onScreen": "quran:3:173 (pulled from the verified dataset)",
+      "voiceover": null
+    },
+    {
+      "scene": "context",
+      "onScreen": "quran:3:174 (pulled from the verified dataset)",
+      "voiceover": null
+    },
+    {
+      "scene": "reflection",
+      "onScreen": "REFLECTION / The lesson / In this ayah, frightening news increased the believers in faith, and their reply was trust: Allah is sufficient for us. Trust doesn't mean the worry was small. It means they handed it to Allah.",
+      "voiceover": null
+    },
+    {
+      "scene": "practice",
+      "onScreen": "LIVE IT TODAY / Name the worry honestly · Do the next thing you can do · Hand the rest to Allah: hasbunallahu wa ni'mal wakil",
+      "voiceover": null
+    },
+    {
+      "scene": "takeaway",
+      "onScreen": "Do your part. Allah is sufficient. / Save this for an anxious day",
+      "voiceover": null
+    }
+  ],
+  "sceneTimings": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "startFrame": 0,
+      "endFrame": 90,
+      "startSec": 0,
+      "endSec": 3
+    },
+    {
+      "id": "ayah",
+      "type": "source",
+      "startFrame": 90,
+      "endFrame": 240,
+      "startSec": 3,
+      "endSec": 8
+    },
+    {
+      "id": "context",
+      "type": "source",
+      "startFrame": 240,
+      "endFrame": 390,
+      "startSec": 8,
+      "endSec": 13
+    },
+    {
+      "id": "reflection",
+      "type": "reflection",
+      "startFrame": 390,
+      "endFrame": 540,
+      "startSec": 13,
+      "endSec": 18
+    },
+    {
+      "id": "practice",
+      "type": "checklist",
+      "startFrame": 540,
+      "endFrame": 690,
+      "startSec": 18,
+      "endSec": 23
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "startFrame": 690,
+      "endFrame": 840,
+      "startSec": 23,
+      "endSec": 28
+    }
+  ],
+  "caption": "For the days when worry gets loud.\n\nAl 'Imran 3:173, with the ayah after it (3:174).\n\nSwipe for the lesson and three steps for an anxious moment.\n\nSave this for an anxious day.\n\n📖 Sources\n• Qur'an 3:173 (tr. Saheeh International) — quran.com/3/173\n• Qur'an 3:174 (tr. Saheeh International) — quran.com/3/174\n\n#IslamicReminder #Quran #OneAyahOneLesson #Tawakkul",
+  "hashtags": [
+    "#IslamicReminder",
+    "#Quran",
+    "#OneAyahOneLesson",
+    "#Tawakkul"
+  ],
+  "primaryCta": {
+    "type": "save",
+    "text": "Save this for an anxious day"
+  },
+  "coverHeadline": "When worry gets loud",
+  "sources": [
+    {
+      "ref": "quran:3:173",
+      "citation": "Qur'an 3:173",
+      "url": "https://quran.com/3/173",
+      "translation": "Saheeh International",
+      "grade": null,
+      "english": "Those to whom hypocrites said, \"Indeed, the people have gathered against you, so fear them.\" But it [merely] increased them in faith, and they said, \"Sufficient for us is Allah, and [He is] the best Disposer of affairs"
+    },
+    {
+      "ref": "quran:3:174",
+      "citation": "Qur'an 3:174",
+      "url": "https://quran.com/3/174",
+      "translation": "Saheeh International",
+      "grade": null,
+      "english": "So they returned with favor from Allah and bounty, no harm having touched them. And they pursued the pleasure of Allah, and Allah is the possessor of great bounty"
+    }
+  ],
+  "sourcesNote": "Quotes pulled verbatim from the pinned datasets in sources/sources.json; everything else is our own reflection.",
+  "claims": [
+    {
+      "text": "What quran:3:173 says, quoted verbatim.",
+      "kind": "source",
+      "ref": "quran:3:173"
+    },
+    {
+      "text": "What quran:3:174 says, quoted verbatim.",
+      "kind": "source",
+      "ref": "quran:3:174"
+    },
+    {
+      "text": "The lesson and the three steps are our reflection on the ayat.",
+      "kind": "reflection"
+    }
+  ],
+  "estimatedDurationSec": 28,
+  "dimensions": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "dependencies": {
+    "fonts": [
+      "public/fonts/InterDisplay-Bold.otf",
+      "public/fonts/InterDisplay-SemiBold.otf",
+      "public/fonts/Inter-Regular.otf",
+      "public/fonts/Inter-Medium.otf",
+      "public/fonts/Inter-SemiBold.otf",
+      "public/fonts/DejaVuSansMono.ttf",
+      "public/fonts/DejaVuSansMono-Bold.ttf"
+    ],
+    "audio": [],
+    "externalServices": []
+  },
+  "files": {
+    "reel": "output/reels/deen-063-when-worry-gets-loud.mp4",
+    "cover": "output/covers/deen-063-when-worry-gets-loud.png",
+    "caption": "output/captions/deen-063-when-worry-gets-loud.txt",
+    "storyboard": "output/storyboards/deen-063-when-worry-gets-loud.md",
+    "subtitles": "output/storyboards/deen-063-when-worry-gets-loud.srt"
+  },
+  "qa": {
+    "status": "automated-passed",
+    "ranAt": "2026-12-24T06:11:41.355Z",
+    "errors": 0,
+    "warnings": 0,
+    "report": "output/qa/deen-063-when-worry-gets-loud/report.md",
+    "manualChecks": {
+      "status": "pending",
+      "items": [
+        "Open every source link (quran.com / sunnah.com) and confirm the quote, reference and translation match what is on screen.",
+        "Read our own words (hook, reflection, caption) once more: nothing is attributed to Allah or the Prophet ﷺ that is not in the quoted source, and nothing reads as a ruling.",
+        "Watch the full MP4 at normal speed on a phone (pacing, readability, transitions) and listen to the recitation: it starts cleanly and is never cut.",
+        "Read the caption once more in Instagram's composer before posting."
+      ]
+    }
+  },
+  "approval": {
+    "status": "pending",
+    "approvedBy": null,
+    "approvedAt": null
+  },
+  "suggestedPublicationDate": "",
+  "publishNotes": "Evergreen.",
+  "repurposing": {
+    "carousel": [],
+    "followUpReel": "",
+    "linkedin": ""
+  },
+  "metricsToCapture": [
+    "reach",
+    "non_follower_reach",
+    "plays",
+    "avg_watch_time_sec",
+    "avg_watch_time_pct_of_duration",
+    "skip_rate (if shown)",
+    "shares",
+    "saves",
+    "comments_meaningful (manually counted)",
+    "profile_visits",
+    "follows",
+    "production_time_min"
+  ],
+  "performance": null
+}
