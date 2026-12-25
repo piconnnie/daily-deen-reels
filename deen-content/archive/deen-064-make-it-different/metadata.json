@@ -1,0 +1,156 @@
+{
+  "contentId": "deen-064-make-it-different",
+  "version": 1,
+  "generatedAt": "2026-12-25T06:06:26.515Z",
+  "pillar": "F: Islamic Calendar & Occasions",
+  "format": "story-question",
+  "objective": "replies",
+  "targetAudience": "Muslims who want a short, trustworthy daily reminder they can act on",
+  "topic": "How do you make Friday feel different?",
+  "coreInsight": "A Friday question so followers can share the small ways they mark Jumu'ah.",
+  "hookVariants": [
+    {
+      "text": "How do you make Friday feel different?",
+      "angle": "Question",
+      "scores": {
+        "specificity": 4,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 5
+      },
+      "total": 23
+    },
+    {
+      "text": "Your Friday routine?",
+      "angle": "Question",
+      "scores": {
+        "specificity": 3,
+        "relevance": 4,
+        "curiosity": 3,
+        "credibility": 5,
+        "comprehension": 5
+      },
+      "total": 20
+    },
+    {
+      "text": "Jumu'ah, your way",
+      "angle": "Invitation",
+      "scores": {
+        "specificity": 3,
+        "relevance": 4,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 4
+      },
+      "total": 20
+    }
+  ],
+  "selectedHook": "How do you make Friday feel different?",
+  "selectionRationale": "Most relevant and clearest at a glance; the teaching pays it off.",
+  "script": [
+    {
+      "scene": "question",
+      "onScreen": "How do you make Friday feel different? / Share one small thing.",
+      "voiceover": null
+    }
+  ],
+  "sceneTimings": [
+    {
+      "id": "question",
+      "type": "hook",
+      "startFrame": 0,
+      "endFrame": 90,
+      "startSec": 0,
+      "endSec": 3
+    }
+  ],
+  "caption": "Jumu'ah Mubarak. How do you make Friday feel different?\n\nOne small thing: a habit, a meal, a du'a, a call.\n\nReply and give someone an idea.\n\n#IslamicReminder #JumuahMubarak #DailyDeen",
+  "hashtags": [
+    "#IslamicReminder",
+    "#JumuahMubarak",
+    "#DailyDeen"
+  ],
+  "primaryCta": {
+    "type": "question",
+    "text": "Reply: one thing you do on Fridays?"
+  },
+  "coverHeadline": "Make it different",
+  "sources": [],
+  "sourcesNote": "Quotes pulled verbatim from the pinned datasets in sources/sources.json; everything else is our own reflection.",
+  "claims": [
+    {
+      "text": "This is a question to followers, not a teaching.",
+      "kind": "reflection"
+    }
+  ],
+  "estimatedDurationSec": 3,
+  "dimensions": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "dependencies": {
+    "fonts": [
+      "public/fonts/InterDisplay-Bold.otf",
+      "public/fonts/InterDisplay-SemiBold.otf",
+      "public/fonts/Inter-Regular.otf",
+      "public/fonts/Inter-Medium.otf",
+      "public/fonts/Inter-SemiBold.otf",
+      "public/fonts/DejaVuSansMono.ttf",
+      "public/fonts/DejaVuSansMono-Bold.ttf"
+    ],
+    "audio": [],
+    "externalServices": []
+  },
+  "files": {
+    "reel": "output/reels/deen-064-make-it-different.mp4",
+    "cover": "output/covers/deen-064-make-it-different.png",
+    "caption": "output/captions/deen-064-make-it-different.txt",
+    "storyboard": "output/storyboards/deen-064-make-it-different.md",
+    "subtitles": "output/storyboards/deen-064-make-it-different.srt"
+  },
+  "qa": {
+    "status": "automated-passed",
+    "ranAt": "2026-12-25T06:06:27.562Z",
+    "errors": 0,
+    "warnings": 0,
+    "report": "output/qa/deen-064-make-it-different/report.md",
+    "manualChecks": {
+      "status": "pending",
+      "items": [
+        "Open every source link (quran.com / sunnah.com) and confirm the quote, reference and translation match what is on screen.",
+        "Read our own words (hook, reflection, caption) once more: nothing is attributed to Allah or the Prophet ﷺ that is not in the quoted source, and nothing reads as a ruling.",
+        "Watch the full MP4 at normal speed on a phone (pacing, readability, transitions) and listen to the recitation: it starts cleanly and is never cut.",
+        "Read the caption once more in Instagram's composer before posting."
+      ]
+    }
+  },
+  "approval": {
+    "status": "pending",
+    "approvedBy": null,
+    "approvedAt": null
+  },
+  "suggestedPublicationDate": "",
+  "publishNotes": "Waits for its day.",
+  "repurposing": {
+    "carousel": [],
+    "followUpReel": "",
+    "linkedin": ""
+  },
+  "metricsToCapture": [
+    "reach",
+    "non_follower_reach",
+    "plays",
+    "avg_watch_time_sec",
+    "avg_watch_time_pct_of_duration",
+    "skip_rate (if shown)",
+    "shares",
+    "saves",
+    "comments_meaningful (manually counted)",
+    "profile_visits",
+    "follows",
+    "production_time_min"
+  ],
+  "performance": null
+}
