@@ -1,0 +1,42 @@
+{
+  "id": "deen-064-make-it-different",
+  "createdAt": "2026-12-25T06:06:27.613Z",
+  "kind": "story",
+  "release": {
+    "tag": "reel-deen-064-make-it-different",
+    "cover": "deen-064-make-it-different.jpg",
+    "contactSheet": "deen-064-make-it-different-contact-sheet.png",
+    "slides": [
+      "deen-064-make-it-different-slide-01.jpg"
+    ]
+  },
+  "sha256": {
+    "cover": "d70471d46d6cb9d27e499e2b828f60415ff7bcbc697c276a1e5a476a4a2468e0",
+    "slides": [
+      "d70471d46d6cb9d27e499e2b828f60415ff7bcbc697c276a1e5a476a4a2468e0"
+    ]
+  },
+  "durationSec": null,
+  "qa": {
+    "status": "automated-passed",
+    "errors": 0,
+    "warnings": 0,
+    "checks": 27
+  },
+  "critic": null,
+  "needsAttention": false,
+  "attentionReasons": [],
+  "approval": {
+    "status": "pending",
+    "approvedBy": null,
+    "approvedAt": null
+  },
+  "publish": {
+    "status": "pending",
+    "mediaId": null,
+    "permalink": null,
+    "publishedAt": null,
+    "attempts": 0,
+    "lastError": null
+  }
+}
