@@ -1,0 +1,42 @@
+{
+  "id": "deen-065-coming-back-after-a-slip",
+  "createdAt": "2026-12-26T05:57:57.981Z",
+  "kind": "story",
+  "release": {
+    "tag": "reel-deen-065-coming-back-after-a-slip",
+    "cover": "deen-065-coming-back-after-a-slip.jpg",
+    "contactSheet": "deen-065-coming-back-after-a-slip-contact-sheet.png",
+    "slides": [
+      "deen-065-coming-back-after-a-slip-slide-01.jpg"
+    ]
+  },
+  "sha256": {
+    "cover": "e583764f3feb175dbbedb16f24601453aa3e2adb839a1ec2cab8bc76ee50dc7c",
+    "slides": [
+      "e583764f3feb175dbbedb16f24601453aa3e2adb839a1ec2cab8bc76ee50dc7c"
+    ]
+  },
+  "durationSec": null,
+  "qa": {
+    "status": "automated-passed",
+    "errors": 0,
+    "warnings": 0,
+    "checks": 27
+  },
+  "critic": null,
+  "needsAttention": false,
+  "attentionReasons": [],
+  "approval": {
+    "status": "pending",
+    "approvedBy": null,
+    "approvedAt": null
+  },
+  "publish": {
+    "status": "pending",
+    "mediaId": null,
+    "permalink": null,
+    "publishedAt": null,
+    "attempts": 0,
+    "lastError": null
+  }
+}

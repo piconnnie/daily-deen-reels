@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-26",
+  "writer": "queue",
+  "plan": {
+    "from": "draft",
+    "backlogId": null,
+    "pillar": "B",
+    "pillarName": "B: Heart-Softening Reminders",
+    "format": "story-question",
+    "research": false
+  },
+  "reelId": "deen-065-coming-back-after-a-slip",
+  "rounds": [],
+  "finalCritic": null,
+  "needsAttention": false,
+  "estimatedCostUsd": 0
+}
