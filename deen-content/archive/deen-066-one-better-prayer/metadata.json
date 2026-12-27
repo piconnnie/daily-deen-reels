@@ -1,0 +1,156 @@
+{
+  "contentId": "deen-066-one-better-prayer",
+  "version": 1,
+  "generatedAt": "2026-12-27T05:50:27.345Z",
+  "pillar": "C: Daily Deen & Practical Islam",
+  "format": "story-check-in",
+  "objective": "replies",
+  "targetAudience": "Muslims who want a short, trustworthy daily reminder they can act on",
+  "topic": "A salah check-in for today",
+  "coreInsight": "A short check-in on today's salah: one small way to make each prayer a little better.",
+  "hookVariants": [
+    {
+      "text": "Today's salah check-in",
+      "angle": "Name",
+      "scores": {
+        "specificity": 4,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 5
+      },
+      "total": 23
+    },
+    {
+      "text": "How were your prayers today?",
+      "angle": "Question",
+      "scores": {
+        "specificity": 3,
+        "relevance": 5,
+        "curiosity": 3,
+        "credibility": 5,
+        "comprehension": 5
+      },
+      "total": 21
+    },
+    {
+      "text": "One better prayer",
+      "angle": "Invitation",
+      "scores": {
+        "specificity": 3,
+        "relevance": 4,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 4
+      },
+      "total": 20
+    }
+  ],
+  "selectedHook": "Today's salah check-in",
+  "selectionRationale": "Most relevant and gentle; invites a check-in without guilt.",
+  "script": [
+    {
+      "scene": "check",
+      "onScreen": "SALAH CHECK-IN / Did I pray one prayer a little slower? · Did I make a du'a of my own in sujud? · Did I say the dhikr after salah? · Which prayer do I want to improve tomorrow?",
+      "voiceover": null
+    }
+  ],
+  "sceneTimings": [
+    {
+      "id": "check",
+      "type": "checklist",
+      "startFrame": 0,
+      "endFrame": 150,
+      "startSec": 0,
+      "endSec": 5
+    }
+  ],
+  "caption": "A gentle salah check-in for today.\n\nSlower · sujud · dhikr · tomorrow.\n\nReply with the prayer you'll work on.\n\n#IslamicReminder #Salah #DailyDeen",
+  "hashtags": [
+    "#IslamicReminder",
+    "#Salah",
+    "#DailyDeen"
+  ],
+  "primaryCta": {
+    "type": "question",
+    "text": "Reply: which prayer will you work on?"
+  },
+  "coverHeadline": "One better prayer",
+  "sources": [],
+  "sourcesNote": "Quotes pulled verbatim from the pinned datasets in sources/sources.json; everything else is our own reflection.",
+  "claims": [
+    {
+      "text": "The check-in questions are our own prompts.",
+      "kind": "reflection"
+    }
+  ],
+  "estimatedDurationSec": 5,
+  "dimensions": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "dependencies": {
+    "fonts": [
+      "public/fonts/InterDisplay-Bold.otf",
+      "public/fonts/InterDisplay-SemiBold.otf",
+      "public/fonts/Inter-Regular.otf",
+      "public/fonts/Inter-Medium.otf",
+      "public/fonts/Inter-SemiBold.otf",
+      "public/fonts/DejaVuSansMono.ttf",
+      "public/fonts/DejaVuSansMono-Bold.ttf"
+    ],
+    "audio": [],
+    "externalServices": []
+  },
+  "files": {
+    "reel": "output/reels/deen-066-one-better-prayer.mp4",
+    "cover": "output/covers/deen-066-one-better-prayer.png",
+    "caption": "output/captions/deen-066-one-better-prayer.txt",
+    "storyboard": "output/storyboards/deen-066-one-better-prayer.md",
+    "subtitles": "output/storyboards/deen-066-one-better-prayer.srt"
+  },
+  "qa": {
+    "status": "automated-passed",
+    "ranAt": "2026-12-27T05:50:28.196Z",
+    "errors": 0,
+    "warnings": 0,
+    "report": "output/qa/deen-066-one-better-prayer/report.md",
+    "manualChecks": {
+      "status": "pending",
+      "items": [
+        "Open every source link (quran.com / sunnah.com) and confirm the quote, reference and translation match what is on screen.",
+        "Read our own words (hook, reflection, caption) once more: nothing is attributed to Allah or the Prophet ﷺ that is not in the quoted source, and nothing reads as a ruling.",
+        "Watch the full MP4 at normal speed on a phone (pacing, readability, transitions) and listen to the recitation: it starts cleanly and is never cut.",
+        "Read the caption once more in Instagram's composer before posting."
+      ]
+    }
+  },
+  "approval": {
+    "status": "pending",
+    "approvedBy": null,
+    "approvedAt": null
+  },
+  "suggestedPublicationDate": "",
+  "publishNotes": "Evergreen.",
+  "repurposing": {
+    "carousel": [],
+    "followUpReel": "",
+    "linkedin": ""
+  },
+  "metricsToCapture": [
+    "reach",
+    "non_follower_reach",
+    "plays",
+    "avg_watch_time_sec",
+    "avg_watch_time_pct_of_duration",
+    "skip_rate (if shown)",
+    "shares",
+    "saves",
+    "comments_meaningful (manually counted)",
+    "profile_visits",
+    "follows",
+    "production_time_min"
+  ],
+  "performance": null
+}

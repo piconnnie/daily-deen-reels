@@ -1,0 +1,42 @@
+{
+  "id": "deen-066-one-better-prayer",
+  "createdAt": "2026-12-27T05:50:28.240Z",
+  "kind": "story",
+  "release": {
+    "tag": "reel-deen-066-one-better-prayer",
+    "cover": "deen-066-one-better-prayer.jpg",
+    "contactSheet": "deen-066-one-better-prayer-contact-sheet.png",
+    "slides": [
+      "deen-066-one-better-prayer-slide-01.jpg"
+    ]
+  },
+  "sha256": {
+    "cover": "bf44f3ff4014efed84126708f220e931175f16c94ec291fc78b6425ab86d6658",
+    "slides": [
+      "bf44f3ff4014efed84126708f220e931175f16c94ec291fc78b6425ab86d6658"
+    ]
+  },
+  "durationSec": null,
+  "qa": {
+    "status": "automated-passed",
+    "errors": 0,
+    "warnings": 0,
+    "checks": 27
+  },
+  "critic": null,
+  "needsAttention": false,
+  "attentionReasons": [],
+  "approval": {
+    "status": "pending",
+    "approvedBy": null,
+    "approvedAt": null
+  },
+  "publish": {
+    "status": "pending",
+    "mediaId": null,
+    "permalink": null,
+    "publishedAt": null,
+    "attempts": 0,
+    "lastError": null
+  }
+}
