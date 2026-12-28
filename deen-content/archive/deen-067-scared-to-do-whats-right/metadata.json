@@ -1,0 +1,212 @@
+{
+  "contentId": "deen-067-scared-to-do-whats-right",
+  "version": 1,
+  "generatedAt": "2026-12-28T06:43:25.826Z",
+  "pillar": "B: Heart-Softening Reminders",
+  "format": "heart-reminder",
+  "objective": "shares",
+  "targetAudience": "Muslims who want a short, trustworthy daily reminder they can act on",
+  "topic": "Ta-Ha 20:45–46: fear not, I am with you both",
+  "coreInsight": "In Ta-Ha 20:45–46, Musa and Harun admit their fear of facing Pharaoh and the answer is that Allah is with them, hearing and seeing, so a hard right step can be taken with du'a and trust.",
+  "hookVariants": [
+    {
+      "text": "Scared to do the right thing?",
+      "angle": "Personal recognition",
+      "scores": {
+        "specificity": 5,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 5
+      },
+      "total": 24
+    },
+    {
+      "text": "Even prophets felt afraid",
+      "angle": "Surprise",
+      "scores": {
+        "specificity": 4,
+        "relevance": 4,
+        "curiosity": 5,
+        "credibility": 4,
+        "comprehension": 4
+      },
+      "total": 21
+    },
+    {
+      "text": "The conversation you keep avoiding",
+      "angle": "Specific situation",
+      "scores": {
+        "specificity": 5,
+        "relevance": 4,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 4
+      },
+      "total": 22
+    }
+  ],
+  "selectedHook": "Scared to do the right thing?",
+  "selectionRationale": "Most relevant and clearest at a glance; the teaching pays it off.",
+  "script": [
+    {
+      "scene": "hook",
+      "onScreen": "Scared to do the right thing? / Read this slowly.",
+      "voiceover": null
+    },
+    {
+      "scene": "ayah",
+      "onScreen": "quran:20:45-46 (pulled from the verified dataset)",
+      "voiceover": null
+    },
+    {
+      "scene": "reflection",
+      "onScreen": "REFLECTION / Fear is not the end of it. / Musa and Harun were sent to face Pharaoh, and they admitted they were afraid. Bring your fear to Allah in du'a, then take the step gently and honestly.",
+      "voiceover": null
+    },
+    {
+      "scene": "takeaway",
+      "onScreen": "Take the hard step, with du'a. / Share it with someone facing it",
+      "voiceover": null
+    }
+  ],
+  "sceneTimings": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "startFrame": 0,
+      "endFrame": 90,
+      "startSec": 0,
+      "endSec": 3
+    },
+    {
+      "id": "ayah",
+      "type": "source",
+      "startFrame": 90,
+      "endFrame": 927,
+      "startSec": 3,
+      "endSec": 30.9
+    },
+    {
+      "id": "reflection",
+      "type": "reflection",
+      "startFrame": 927,
+      "endFrame": 1182,
+      "startSec": 30.9,
+      "endSec": 39.4
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "startFrame": 1182,
+      "endFrame": 1332,
+      "startSec": 39.4,
+      "endSec": 44.4
+    }
+  ],
+  "caption": "For the conversation you keep putting off.\n\nIn Ta-Ha 20:45–46, Musa and Harun tell their Lord they are afraid of Pharaoh, and the second ayah answers that fear.\n\nBefore your hard step today, make du'a, then speak gently and honestly.\n\nShare it with someone facing it.\n\n📖 Sources\n• Qur'an 20:45-46 (tr. Saheeh International) — quran.com/20/45-46\n• Recitation: Qur'an 20:45-46 — Mahmoud Khalil Al-Husary (EveryAyah.com) — quran.com/20/45-46\n\n#IslamicReminder #Quran #Tawakkul #HeartReminder",
+  "hashtags": [
+    "#IslamicReminder",
+    "#Quran",
+    "#Tawakkul",
+    "#HeartReminder"
+  ],
+  "primaryCta": {
+    "type": "share",
+    "text": "Share it with someone facing it"
+  },
+  "coverHeadline": "Scared to do what's right?",
+  "sources": [
+    {
+      "ref": "quran:20:45-46",
+      "citation": "Qur'an 20:45-46",
+      "url": "https://quran.com/20/45-46",
+      "translation": "Saheeh International",
+      "grade": null,
+      "english": "They said, \"Our Lord, indeed we are afraid that he will hasten [punishment] against us or that he will transgress (45) [Allah] said, \"Fear not. Indeed, I am with you both; I hear and I see (46)"
+    }
+  ],
+  "sourcesNote": "Quotes pulled verbatim from the pinned datasets in sources/sources.json; everything else is our own reflection.",
+  "claims": [
+    {
+      "text": "What quran:20:45-46 says, quoted verbatim.",
+      "kind": "source",
+      "ref": "quran:20:45-46"
+    },
+    {
+      "text": "Making du'a and taking the step gently and honestly is our reflection.",
+      "kind": "reflection"
+    }
+  ],
+  "estimatedDurationSec": 44.4,
+  "dimensions": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "dependencies": {
+    "fonts": [
+      "public/fonts/InterDisplay-Bold.otf",
+      "public/fonts/InterDisplay-SemiBold.otf",
+      "public/fonts/Inter-Regular.otf",
+      "public/fonts/Inter-Medium.otf",
+      "public/fonts/Inter-SemiBold.otf",
+      "public/fonts/DejaVuSansMono.ttf",
+      "public/fonts/DejaVuSansMono-Bold.ttf"
+    ],
+    "audio": [
+      "public/audio/deen-067-scared-to-do-whats-right-bed.wav"
+    ],
+    "externalServices": []
+  },
+  "files": {
+    "reel": "output/reels/deen-067-scared-to-do-whats-right.mp4",
+    "cover": "output/covers/deen-067-scared-to-do-whats-right.png",
+    "caption": "output/captions/deen-067-scared-to-do-whats-right.txt",
+    "storyboard": "output/storyboards/deen-067-scared-to-do-whats-right.md",
+    "subtitles": "output/storyboards/deen-067-scared-to-do-whats-right.srt"
+  },
+  "qa": {
+    "status": "automated-passed",
+    "ranAt": "2026-12-28T06:43:32.949Z",
+    "errors": 0,
+    "warnings": 0,
+    "report": "output/qa/deen-067-scared-to-do-whats-right/report.md",
+    "manualChecks": {
+      "status": "pending",
+      "items": [
+        "Open every source link (quran.com / sunnah.com) and confirm the quote, reference and translation match what is on screen.",
+        "Read our own words (hook, reflection, caption) once more: nothing is attributed to Allah or the Prophet ﷺ that is not in the quoted source, and nothing reads as a ruling.",
+        "Watch the full MP4 at normal speed on a phone (pacing, readability, transitions) and listen to the recitation: it starts cleanly and is never cut.",
+        "Read the caption once more in Instagram's composer before posting."
+      ]
+    }
+  },
+  "approval": {
+    "status": "pending",
+    "approvedBy": null,
+    "approvedAt": null
+  },
+  "suggestedPublicationDate": "",
+  "publishNotes": "Evergreen.",
+  "repurposing": {
+    "carousel": [],
+    "followUpReel": "",
+    "linkedin": ""
+  },
+  "metricsToCapture": [
+    "reach",
+    "non_follower_reach",
+    "plays",
+    "avg_watch_time_sec",
+    "avg_watch_time_pct_of_duration",
+    "skip_rate (if shown)",
+    "shares",
+    "saves",
+    "comments_meaningful (manually counted)",
+    "profile_visits",
+    "follows",
+    "production_time_min"
+  ],
+  "performance": null
+}

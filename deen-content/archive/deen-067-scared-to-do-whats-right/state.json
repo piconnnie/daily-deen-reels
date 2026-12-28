@@ -1,0 +1,38 @@
+{
+  "id": "deen-067-scared-to-do-whats-right",
+  "createdAt": "2026-12-28T06:43:32.996Z",
+  "kind": "reel",
+  "release": {
+    "tag": "reel-deen-067-scared-to-do-whats-right",
+    "cover": "deen-067-scared-to-do-whats-right.jpg",
+    "contactSheet": "deen-067-scared-to-do-whats-right-contact-sheet.png",
+    "video": "deen-067-scared-to-do-whats-right.mp4"
+  },
+  "sha256": {
+    "video": "842ea6b4d84dbaa17def62747312ca2a51c8a355d7eec9fc076fd46d3e783b93",
+    "cover": "72a8c55bc629f8877a76236edba9b3572a9a76fa5379617c5b033390009c39d2"
+  },
+  "durationSec": 44.4,
+  "qa": {
+    "status": "automated-passed",
+    "errors": 0,
+    "warnings": 0,
+    "checks": 49
+  },
+  "critic": null,
+  "needsAttention": false,
+  "attentionReasons": [],
+  "approval": {
+    "status": "pending",
+    "approvedBy": null,
+    "approvedAt": null
+  },
+  "publish": {
+    "status": "pending",
+    "mediaId": null,
+    "permalink": null,
+    "publishedAt": null,
+    "attempts": 0,
+    "lastError": null
+  }
+}

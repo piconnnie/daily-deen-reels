@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-28",
+  "writer": "queue",
+  "plan": {
+    "from": "draft",
+    "backlogId": "t026",
+    "pillar": "B",
+    "pillarName": "B: Heart-Softening Reminders",
+    "format": "heart-reminder",
+    "research": false
+  },
+  "reelId": "deen-067-scared-to-do-whats-right",
+  "rounds": [],
+  "finalCritic": null,
+  "needsAttention": false,
+  "estimatedCostUsd": 0
+}
