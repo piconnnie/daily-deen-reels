@@ -1,0 +1,212 @@
+{
+  "contentId": "deen-068-someone-needs-a-hand",
+  "version": 1,
+  "generatedAt": "2026-12-29T07:14:39.055Z",
+  "pillar": "A: Qur'an & Hadith",
+  "format": "hadith-practice",
+  "objective": "shares",
+  "targetAudience": "Muslims who want a short, trustworthy daily reminder they can act on",
+  "topic": "Sahih al-Bukhari 2442: whoever fulfils his brother's needs",
+  "coreInsight": "In Sahih al-Bukhari 2442, whoever fulfils the needs of his brother, Allah will fulfil his needs, and whoever relieves a Muslim's discomfort is relieved on the Day of Resurrection: meet one real need today.",
+  "hookVariants": [
+    {
+      "text": "Someone near you needs a hand",
+      "angle": "Personal recognition",
+      "scores": {
+        "specificity": 5,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 5
+      },
+      "total": 24
+    },
+    {
+      "text": "Want Allah to help you?",
+      "angle": "Question",
+      "scores": {
+        "specificity": 4,
+        "relevance": 5,
+        "curiosity": 5,
+        "credibility": 3,
+        "comprehension": 5
+      },
+      "total": 22
+    },
+    {
+      "text": "The quiet favour that matters",
+      "angle": "Reframe",
+      "scores": {
+        "specificity": 3,
+        "relevance": 4,
+        "curiosity": 4,
+        "credibility": 4,
+        "comprehension": 4
+      },
+      "total": 19
+    }
+  ],
+  "selectedHook": "Someone near you needs a hand",
+  "selectionRationale": "Most relevant and clearest at a glance; the teaching pays it off.",
+  "script": [
+    {
+      "scene": "hook",
+      "onScreen": "Someone near you needs a hand / Read this first.",
+      "voiceover": null
+    },
+    {
+      "scene": "hadith",
+      "onScreen": "bukhari:2442 (pulled from the verified dataset)",
+      "voiceover": null
+    },
+    {
+      "scene": "practice",
+      "onScreen": "TRY THIS TODAY / Ask a friend: how can I help this week? · Run one errand for someone who's stretched · Keep someone's mistake to yourself",
+      "voiceover": null
+    },
+    {
+      "scene": "takeaway",
+      "onScreen": "Meet one need today. / Share it with someone who always helps",
+      "voiceover": null
+    }
+  ],
+  "sceneTimings": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "startFrame": 0,
+      "endFrame": 90,
+      "startSec": 0,
+      "endSec": 3
+    },
+    {
+      "id": "hadith",
+      "type": "source",
+      "startFrame": 90,
+      "endFrame": 510,
+      "startSec": 3,
+      "endSec": 17
+    },
+    {
+      "id": "practice",
+      "type": "checklist",
+      "startFrame": 510,
+      "endFrame": 765,
+      "startSec": 17,
+      "endSec": 25.5
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "startFrame": 765,
+      "endFrame": 915,
+      "startSec": 25.5,
+      "endSec": 30.5
+    }
+  ],
+  "caption": "Someone near you needs a hand today.\n\nSahih al-Bukhari 2442 is about caring for one another: fulfilling a brother's needs, relieving a Muslim's discomfort, and covering his faults.\n\nToday: ask one person how you can help, and mean it.\n\nShare it with someone who always helps.\n\n📖 Sources\n• Sahih al-Bukhari 2442 (Sahih, tr. Muhsin Khan) — sunnah.com/bukhari:2442\nFull text: Narrated `Abdullah bin `Umar: Allah's Messenger (ﷺ) said, \"A Muslim is a brother of another Muslim, so he should not oppress him, nor should he hand him over to an oppressor. Whoever fulfilled the needs of his brother, Allah will fulfill his needs; whoever brought his (Muslim) brother out of a discomfort, Allah will bring him out of the discomforts of the Day of Resurrection, and whoever screened a Muslim, Allah will screen him on the Day of Resurrection\n• Recitation: Qur'an 55:60 — Maher Al-Muaiqly (EveryAyah.com) — quran.com/55/60\n\n#IslamicReminder #Hadith #Kindness #HeartReminder",
+  "hashtags": [
+    "#IslamicReminder",
+    "#Hadith",
+    "#Kindness",
+    "#HeartReminder"
+  ],
+  "primaryCta": {
+    "type": "share",
+    "text": "Share it with someone who always helps"
+  },
+  "coverHeadline": "Someone needs a hand",
+  "sources": [
+    {
+      "ref": "bukhari:2442",
+      "citation": "Sahih al-Bukhari 2442",
+      "url": "https://sunnah.com/bukhari:2442",
+      "translation": "Muhsin Khan",
+      "grade": "Sahih",
+      "english": "Narrated `Abdullah bin `Umar: Allah's Messenger (ﷺ) said, \"A Muslim is a brother of another Muslim, so he should not oppress him, nor should he hand him over to an oppressor. Whoever fulfilled the needs of his brother, Allah will fulfill his needs; whoever brought his (Muslim) brother out of a discomfort, Allah will bring him out of the discomforts of the Day of Resurrection, and whoever screened a Muslim, Allah will screen him on the Day of Resurrection"
+    }
+  ],
+  "sourcesNote": "Quotes pulled verbatim from the pinned datasets in sources/sources.json; everything else is our own reflection.",
+  "claims": [
+    {
+      "text": "What bukhari:2442 says, quoted verbatim.",
+      "kind": "source",
+      "ref": "bukhari:2442"
+    },
+    {
+      "text": "The three ways to help today are our suggestions.",
+      "kind": "reflection"
+    }
+  ],
+  "estimatedDurationSec": 30.5,
+  "dimensions": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "dependencies": {
+    "fonts": [
+      "public/fonts/InterDisplay-Bold.otf",
+      "public/fonts/InterDisplay-SemiBold.otf",
+      "public/fonts/Inter-Regular.otf",
+      "public/fonts/Inter-Medium.otf",
+      "public/fonts/Inter-SemiBold.otf",
+      "public/fonts/DejaVuSansMono.ttf",
+      "public/fonts/DejaVuSansMono-Bold.ttf"
+    ],
+    "audio": [
+      "public/audio/deen-068-someone-needs-a-hand-bed.wav"
+    ],
+    "externalServices": []
+  },
+  "files": {
+    "reel": "output/reels/deen-068-someone-needs-a-hand.mp4",
+    "cover": "output/covers/deen-068-someone-needs-a-hand.png",
+    "caption": "output/captions/deen-068-someone-needs-a-hand.txt",
+    "storyboard": "output/storyboards/deen-068-someone-needs-a-hand.md",
+    "subtitles": "output/storyboards/deen-068-someone-needs-a-hand.srt"
+  },
+  "qa": {
+    "status": "automated-passed",
+    "ranAt": "2026-12-29T07:14:43.971Z",
+    "errors": 0,
+    "warnings": 0,
+    "report": "output/qa/deen-068-someone-needs-a-hand/report.md",
+    "manualChecks": {
+      "status": "pending",
+      "items": [
+        "Open every source link (quran.com / sunnah.com) and confirm the quote, reference and translation match what is on screen.",
+        "Read our own words (hook, reflection, caption) once more: nothing is attributed to Allah or the Prophet ﷺ that is not in the quoted source, and nothing reads as a ruling.",
+        "Watch the full MP4 at normal speed on a phone (pacing, readability, transitions) and listen to the recitation: it starts cleanly and is never cut.",
+        "Read the caption once more in Instagram's composer before posting."
+      ]
+    }
+  },
+  "approval": {
+    "status": "pending",
+    "approvedBy": null,
+    "approvedAt": null
+  },
+  "suggestedPublicationDate": "",
+  "publishNotes": "Evergreen.",
+  "repurposing": {
+    "carousel": [],
+    "followUpReel": "",
+    "linkedin": ""
+  },
+  "metricsToCapture": [
+    "reach",
+    "non_follower_reach",
+    "plays",
+    "avg_watch_time_sec",
+    "avg_watch_time_pct_of_duration",
+    "skip_rate (if shown)",
+    "shares",
+    "saves",
+    "comments_meaningful (manually counted)",
+    "profile_visits",
+    "follows",
+    "production_time_min"
+  ],
+  "performance": null
+}
