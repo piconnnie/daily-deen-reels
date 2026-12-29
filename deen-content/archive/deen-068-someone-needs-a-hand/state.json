@@ -1,0 +1,38 @@
+{
+  "id": "deen-068-someone-needs-a-hand",
+  "createdAt": "2026-12-29T07:14:44.012Z",
+  "kind": "reel",
+  "release": {
+    "tag": "reel-deen-068-someone-needs-a-hand",
+    "cover": "deen-068-someone-needs-a-hand.jpg",
+    "contactSheet": "deen-068-someone-needs-a-hand-contact-sheet.png",
+    "video": "deen-068-someone-needs-a-hand.mp4"
+  },
+  "sha256": {
+    "video": "0fa3f1c46c0bea57205b65a634728258e63adcc458cc2ad9c41fca36b7c4fd5c",
+    "cover": "58d0807466643deab7f4dcdeee7fa30bb0379ead2a4bad8e8d1df0d00066ffcd"
+  },
+  "durationSec": 30.5,
+  "qa": {
+    "status": "automated-passed",
+    "errors": 0,
+    "warnings": 0,
+    "checks": 49
+  },
+  "critic": null,
+  "needsAttention": false,
+  "attentionReasons": [],
+  "approval": {
+    "status": "pending",
+    "approvedBy": null,
+    "approvedAt": null
+  },
+  "publish": {
+    "status": "pending",
+    "mediaId": null,
+    "permalink": null,
+    "publishedAt": null,
+    "attempts": 0,
+    "lastError": null
+  }
+}

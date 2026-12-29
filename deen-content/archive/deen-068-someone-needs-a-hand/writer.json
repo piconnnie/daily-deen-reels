@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-29",
+  "writer": "queue",
+  "plan": {
+    "from": "draft",
+    "backlogId": "t027",
+    "pillar": "A",
+    "pillarName": "A: Qur'an & Hadith",
+    "format": "hadith-practice",
+    "research": false
+  },
+  "reelId": "deen-068-someone-needs-a-hand",
+  "rounds": [],
+  "finalCritic": null,
+  "needsAttention": false,
+  "estimatedCostUsd": 0
+}

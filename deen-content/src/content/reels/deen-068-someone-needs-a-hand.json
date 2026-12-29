@@ -1,0 +1,271 @@
+{
+  "id": "deen-068-someone-needs-a-hand",
+  "version": 1,
+  "status": "qa-passed",
+  "kind": "reel",
+  "brief": {
+    "topic": "Sahih al-Bukhari 2442: whoever fulfils his brother's needs",
+    "audience": "Muslims who want a short, trustworthy daily reminder they can act on",
+    "pillar": "A: Qur'an & Hadith",
+    "series": "heart-reminder",
+    "objective": "shares",
+    "format": "hadith-practice",
+    "targetDurationSec": 25,
+    "technicalDepth": "beginner",
+    "voiceover": false,
+    "research": "not-required",
+    "constraints": [],
+    "backlogId": "t027",
+    "queueId": "q070-someone-needs-a-hand",
+    "writer": "queue"
+  },
+  "coreInsight": "In Sahih al-Bukhari 2442, whoever fulfils the needs of his brother, Allah will fulfil his needs, and whoever relieves a Muslim's discomfort is relieved on the Day of Resurrection: meet one real need today.",
+  "hooks": [
+    {
+      "text": "Someone near you needs a hand",
+      "angle": "Personal recognition",
+      "scores": {
+        "specificity": 5,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 5
+      },
+      "notes": "Points outward to an action today."
+    },
+    {
+      "text": "Want Allah to help you?",
+      "angle": "Question",
+      "scores": {
+        "specificity": 4,
+        "relevance": 5,
+        "curiosity": 5,
+        "credibility": 3,
+        "comprehension": 5
+      },
+      "notes": "Risks sounding transactional."
+    },
+    {
+      "text": "The quiet favour that matters",
+      "angle": "Reframe",
+      "scores": {
+        "specificity": 3,
+        "relevance": 4,
+        "curiosity": 4,
+        "credibility": 4,
+        "comprehension": 4
+      },
+      "notes": "Vaguer."
+    }
+  ],
+  "selectedHook": 0,
+  "selectionRationale": "Most relevant and clearest at a glance; the teaching pays it off.",
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "durationInFrames": 90,
+      "purpose": "Make the viewer pause.",
+      "onScreen": "Someone near you needs a hand / Read this first.",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "kicker": "A REMINDER YOUR HEART NEEDS",
+      "lines": [
+        {
+          "text": "Someone"
+        },
+        {
+          "text": "near you"
+        },
+        {
+          "text": "needs a hand",
+          "highlight": true
+        }
+      ],
+      "sub": "Read this first."
+    },
+    {
+      "id": "hadith",
+      "type": "source",
+      "durationInFrames": 420,
+      "purpose": "Teaching: the source, verbatim, with its reference.",
+      "onScreen": "bukhari:2442 (pulled from the verified dataset)",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "kicker": "SAHIH AL-BUKHARI 2442",
+      "ref": "bukhari:2442",
+      "excerpt": "Whoever fulfilled the needs of his brother, Allah will fulfill his needs; whoever brought his (Muslim) brother out of a discomfort, Allah will bring him out of the discomforts of the Day of Resurrection",
+      "resolved": {
+        "ref": "bukhari:2442",
+        "collection": "bukhari",
+        "collectionName": "Sahih al-Bukhari",
+        "kind": "hadith",
+        "citation": "Sahih al-Bukhari 2442",
+        "url": "https://sunnah.com/bukhari:2442",
+        "arabic": "حَدَّثَنَا يَحْيَى بْنُ بُكَيْرٍ، حَدَّثَنَا اللَّيْثُ، عَنْ عُقَيْلٍ، عَنِ ابْنِ شِهَابٍ، أَنَّ سَالِمًا، أَخْبَرَهُ أَنَّ عَبْدَ اللَّهِ بْنَ عُمَرَ ـ رضى الله عنهما ـ أَخْبَرَهُ أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ \" الْمُسْلِمُ أَخُو الْمُسْلِمِ، لاَ يَظْلِمُهُ وَلاَ يُسْلِمُهُ، وَمَنْ كَانَ فِي حَاجَةِ أَخِيهِ كَانَ اللَّهُ فِي حَاجَتِهِ، وَمَنْ فَرَّجَ عَنْ مُسْلِمٍ كُرْبَةً فَرَّجَ اللَّهُ عَنْهُ كُرْبَةً مِنْ كُرُبَاتِ يَوْمِ الْقِيَامَةِ، وَمَنْ سَتَرَ مُسْلِمًا سَتَرَهُ اللَّهُ يَوْمَ الْقِيَامَةِ \".",
+        "english": "Narrated `Abdullah bin `Umar: Allah's Messenger (ﷺ) said, \"A Muslim is a brother of another Muslim, so he should not oppress him, nor should he hand him over to an oppressor. Whoever fulfilled the needs of his brother, Allah will fulfill his needs; whoever brought his (Muslim) brother out of a discomfort, Allah will bring him out of the discomforts of the Day of Resurrection, and whoever screened a Muslim, Allah will screen him on the Day of Resurrection",
+        "translation": "Muhsin Khan",
+        "grade": "Sahih",
+        "narrator": "`Abdullah bin `Umar"
+      }
+    },
+    {
+      "id": "practice",
+      "type": "checklist",
+      "durationInFrames": 255,
+      "purpose": "Takeaway in practice (our suggestions).",
+      "onScreen": "TRY THIS TODAY / Ask a friend: how can I help this week? · Run one errand for someone who's stretched · Keep someone's mistake to yourself",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "kicker": "TRY THIS TODAY",
+      "headline": [
+        {
+          "text": "Three small"
+        },
+        {
+          "text": "ways.",
+          "highlight": true
+        }
+      ],
+      "items": [
+        "Ask a friend: how can I help this week?",
+        "Run one errand for someone who's stretched",
+        "Keep someone's mistake to yourself"
+      ],
+      "itemStart": 10,
+      "itemStagger": 10
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "durationInFrames": 150,
+      "purpose": "One action + a gentle CTA.",
+      "onScreen": "Meet one need today. / Share it with someone who always helps",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "lines": [
+        {
+          "text": "Meet one"
+        },
+        {
+          "text": "need today.",
+          "highlight": true
+        }
+      ],
+      "cta": "Share it with someone who always helps",
+      "ctaAt": 40,
+      "endCardAt": 70
+    }
+  ],
+  "cover": {
+    "kicker": "A REMINDER YOUR HEART NEEDS",
+    "headline": [
+      {
+        "text": "Someone needs"
+      },
+      {
+        "text": "a hand",
+        "highlight": true
+      }
+    ]
+  },
+  "caption": {
+    "opening": "Someone near you needs a hand today.",
+    "body": [
+      "Sahih al-Bukhari 2442 is about caring for one another: fulfilling a brother's needs, relieving a Muslim's discomfort, and covering his faults.",
+      "Today: ask one person how you can help, and mean it."
+    ],
+    "cta": "Share it with someone who always helps.",
+    "hashtags": [
+      "#IslamicReminder",
+      "#Hadith",
+      "#Kindness",
+      "#HeartReminder"
+    ]
+  },
+  "primaryCta": {
+    "type": "share",
+    "text": "Share it with someone who always helps"
+  },
+  "claims": [
+    {
+      "text": "What bukhari:2442 says, quoted verbatim.",
+      "kind": "source",
+      "ref": "bukhari:2442"
+    },
+    {
+      "text": "The three ways to help today are our suggestions.",
+      "kind": "reflection"
+    }
+  ],
+  "publish": {
+    "suggestedDate": "",
+    "notes": "Evergreen."
+  },
+  "repurposing": {
+    "carousel": [],
+    "followUpReel": "",
+    "linkedin": ""
+  },
+  "recitation": {
+    "ref": "quran:55:60",
+    "chosen": "writer",
+    "citation": "Qur'an 55:60",
+    "url": "https://quran.com/55/60",
+    "reciter": "muaiqly",
+    "reciterName": "Maher Al-Muaiqly",
+    "folder": "MaherAlMuaiqly128kbps",
+    "source": "EveryAyah.com",
+    "mode": "background",
+    "sceneId": null,
+    "startFrame": 20,
+    "gapSec": 0.25,
+    "totalSec": 4.754,
+    "files": [
+      {
+        "file": "055060.mp3",
+        "url": "https://everyayah.com/data/MaherAlMuaiqly128kbps/055060.mp3",
+        "sha256": "12e11d30a17a31eccb75d7af637ec7c36d8113bc1c101ec94dd0ea88d56a72ab",
+        "durationSec": 4.754
+      }
+    ]
+  },
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "style": {
+    "theme": "ink",
+    "layout": "editorial",
+    "backdrop": "gradient",
+    "type": "sans",
+    "motion": "fade",
+    "music": "recitation"
+  },
+  "audio": {
+    "bed": "audio/deen-068-someone-needs-a-hand-bed.wav",
+    "bedVolume": 1,
+    "voiceover": null,
+    "voiceoverVolume": 1
+  },
+  "sources": [
+    {
+      "ref": "bukhari:2442",
+      "citation": "Sahih al-Bukhari 2442",
+      "url": "https://sunnah.com/bukhari:2442",
+      "translation": "Muhsin Khan",
+      "grade": "Sahih",
+      "english": "Narrated `Abdullah bin `Umar: Allah's Messenger (ﷺ) said, \"A Muslim is a brother of another Muslim, so he should not oppress him, nor should he hand him over to an oppressor. Whoever fulfilled the needs of his brother, Allah will fulfill his needs; whoever brought his (Muslim) brother out of a discomfort, Allah will bring him out of the discomforts of the Day of Resurrection, and whoever screened a Muslim, Allah will screen him on the Day of Resurrection"
+    }
+  ]
+}
