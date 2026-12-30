@@ -1,0 +1,287 @@
+{
+  "id": "deen-069-a-dua-for-mercy",
+  "version": 1,
+  "status": "qa-passed",
+  "kind": "reel",
+  "brief": {
+    "topic": "Al-Mu'minun 23:118: forgive and have mercy",
+    "audience": "Muslims who want a short, trustworthy daily reminder they can act on",
+    "pillar": "D: Dua & Dhikr",
+    "series": "dua-of-the-day",
+    "objective": "saves",
+    "format": "dua",
+    "targetDurationSec": 25,
+    "technicalDepth": "beginner",
+    "voiceover": false,
+    "research": "not-required",
+    "constraints": [],
+    "backlogId": "t028",
+    "queueId": "q072-dua-for-mercy",
+    "writer": "queue"
+  },
+  "coreInsight": "Al-Mu'minun 23:118 is a short du'a asking our Lord to forgive and have mercy, for He is the best of the merciful: short enough to learn today and say often.",
+  "hooks": [
+    {
+      "text": "A short du'a for when you need mercy",
+      "angle": "Utility",
+      "scores": {
+        "specificity": 5,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 5
+      },
+      "notes": "Clear benefit, easy to save."
+    },
+    {
+      "text": "Six words you can learn today",
+      "angle": "Curiosity",
+      "scores": {
+        "specificity": 4,
+        "relevance": 4,
+        "curiosity": 5,
+        "credibility": 4,
+        "comprehension": 4
+      },
+      "notes": "Counting words in Arabic vs English is confusing."
+    },
+    {
+      "text": "After a heavy day",
+      "angle": "Situation",
+      "scores": {
+        "specificity": 3,
+        "relevance": 4,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 4
+      },
+      "notes": "Less specific."
+    }
+  ],
+  "selectedHook": 0,
+  "selectionRationale": "Most relevant and clearest at a glance; the teaching pays it off.",
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "durationInFrames": 90,
+      "purpose": "Make the viewer pause.",
+      "onScreen": "A short du'a for when you need mercy / From the end of Al-Mu'minun.",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "kicker": "DUA OF THE DAY",
+      "lines": [
+        {
+          "text": "A short du'a"
+        },
+        {
+          "text": "for when you"
+        },
+        {
+          "text": "need mercy",
+          "highlight": true
+        }
+      ],
+      "sub": "From the end of Al-Mu'minun."
+    },
+    {
+      "id": "dua",
+      "type": "source",
+      "durationInFrames": 360,
+      "purpose": "Teaching: the source, verbatim, with its reference.",
+      "onScreen": "quran:23:118 (pulled from the verified dataset)",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "kicker": "THE QUR'AN · MU'MINUN 23:118",
+      "ref": "quran:23:118",
+      "showTransliteration": true,
+      "resolved": {
+        "ref": "quran:23:118",
+        "collection": "quran",
+        "collectionName": "The Qur'an",
+        "kind": "quran",
+        "citation": "Qur'an 23:118",
+        "url": "https://quran.com/23/118",
+        "arabic": "وَقُل رَّبِّ ٱغۡفِرۡ وَٱرۡحَمۡ وَأَنتَ خَيۡرُ ٱلرَّٰحِمِينَ ١١٨",
+        "english": "And, [O Muhammad], say, \"My Lord, forgive and have mercy, and You are the best of the merciful",
+        "translation": "Saheeh International",
+        "grade": null,
+        "transliteration": "Waqul rabbi ighfir wairham waanta khayru alrrahimeena"
+      }
+    },
+    {
+      "id": "moments",
+      "type": "cards",
+      "durationInFrames": 180,
+      "purpose": "Our suggestions, clearly ours.",
+      "onScreen": "WHEN TO SAY IT / After a mistake · In sujud · Before you sleep",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "kicker": "WHEN TO SAY IT",
+      "headline": [
+        {
+          "text": "Say it"
+        },
+        {
+          "text": "often.",
+          "highlight": true
+        }
+      ],
+      "enter": "pop",
+      "popStart": 12,
+      "popStagger": 16,
+      "cards": [
+        {
+          "text": "After a mistake",
+          "status": "pass",
+          "tag": "TAWBAH"
+        },
+        {
+          "text": "In sujud",
+          "status": "pass",
+          "tag": "SALAH"
+        },
+        {
+          "text": "Before you sleep",
+          "status": "pass",
+          "tag": "NIGHT"
+        }
+      ]
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "durationInFrames": 150,
+      "purpose": "One action + a gentle CTA.",
+      "onScreen": "Ask for forgiveness. Ask for mercy. / Save this du'a for later",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "lines": [
+        {
+          "text": "Ask for"
+        },
+        {
+          "text": "forgiveness."
+        },
+        {
+          "text": "Ask for mercy.",
+          "highlight": true
+        }
+      ],
+      "cta": "Save this du'a for later",
+      "ctaAt": 40,
+      "endCardAt": 70
+    }
+  ],
+  "cover": {
+    "kicker": "DUA OF THE DAY",
+    "headline": [
+      {
+        "text": "A du'a for"
+      },
+      {
+        "text": "mercy",
+        "highlight": true
+      }
+    ]
+  },
+  "caption": {
+    "opening": "A short du'a for the moments you need mercy.",
+    "body": [
+      "Al-Mu'minun 23:118 is the last ayah of the surah: a du'a asking our Lord to forgive and have mercy, for He is the best of the merciful.",
+      "It's short enough to learn today. Say it in sujud or before you sleep."
+    ],
+    "cta": "Save this du'a for later.",
+    "hashtags": [
+      "#IslamicReminder",
+      "#Dua",
+      "#DuaOfTheDay",
+      "#Quran"
+    ]
+  },
+  "primaryCta": {
+    "type": "save",
+    "text": "Save this du'a for later"
+  },
+  "claims": [
+    {
+      "text": "What quran:23:118 says, quoted verbatim.",
+      "kind": "source",
+      "ref": "quran:23:118"
+    },
+    {
+      "text": "The moments to say it are our suggestions.",
+      "kind": "reflection"
+    }
+  ],
+  "publish": {
+    "suggestedDate": "",
+    "notes": "Evergreen."
+  },
+  "repurposing": {
+    "carousel": [],
+    "followUpReel": "",
+    "linkedin": ""
+  },
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "style": {
+    "theme": "olive",
+    "layout": "framed",
+    "backdrop": "motif",
+    "type": "sans",
+    "motion": "rise",
+    "music": "recitation"
+  },
+  "audio": {
+    "bed": "audio/deen-069-a-dua-for-mercy-bed.wav",
+    "bedVolume": 1,
+    "voiceover": null,
+    "voiceoverVolume": 1
+  },
+  "sources": [
+    {
+      "ref": "quran:23:118",
+      "citation": "Qur'an 23:118",
+      "url": "https://quran.com/23/118",
+      "translation": "Saheeh International",
+      "grade": null,
+      "english": "And, [O Muhammad], say, \"My Lord, forgive and have mercy, and You are the best of the merciful"
+    }
+  ],
+  "recitation": {
+    "ref": "quran:23:118",
+    "chosen": "default",
+    "citation": "Qur'an 23:118",
+    "url": "https://quran.com/23/118",
+    "reciter": "minshawi",
+    "reciterName": "Mohamed Siddiq Al-Minshawi (Murattal)",
+    "folder": "Minshawy_Murattal_128kbps",
+    "source": "EveryAyah.com",
+    "mode": "scene",
+    "sceneId": "dua",
+    "startFrame": 102,
+    "gapSec": 0.25,
+    "totalSec": 7.166,
+    "files": [
+      {
+        "file": "023118.mp3",
+        "url": "https://everyayah.com/data/Minshawy_Murattal_128kbps/023118.mp3",
+        "sha256": "0b6d415547e8c4c0d9ed53e29dba1e4f11e5310b8ee9def5eb752cc574e88ff6",
+        "durationSec": 7.166
+      }
+    ]
+  }
+}

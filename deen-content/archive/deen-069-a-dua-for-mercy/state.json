@@ -1,0 +1,38 @@
+{
+  "id": "deen-069-a-dua-for-mercy",
+  "createdAt": "2026-12-30T06:36:01.057Z",
+  "kind": "reel",
+  "release": {
+    "tag": "reel-deen-069-a-dua-for-mercy",
+    "cover": "deen-069-a-dua-for-mercy.jpg",
+    "contactSheet": "deen-069-a-dua-for-mercy-contact-sheet.png",
+    "video": "deen-069-a-dua-for-mercy.mp4"
+  },
+  "sha256": {
+    "video": "bf7615bc79748d1a2edf8f4ff4143a5f73d6aa50fef4f04dd2ea544dd5004f5c",
+    "cover": "d388070015ffdd17bfbc9259a84119c70309587cf05d6d6f0aff8dc13af10343"
+  },
+  "durationSec": 26,
+  "qa": {
+    "status": "automated-passed",
+    "errors": 0,
+    "warnings": 0,
+    "checks": 49
+  },
+  "critic": null,
+  "needsAttention": false,
+  "attentionReasons": [],
+  "approval": {
+    "status": "pending",
+    "approvedBy": null,
+    "approvedAt": null
+  },
+  "publish": {
+    "status": "pending",
+    "mediaId": null,
+    "permalink": null,
+    "publishedAt": null,
+    "attempts": 0,
+    "lastError": null
+  }
+}
