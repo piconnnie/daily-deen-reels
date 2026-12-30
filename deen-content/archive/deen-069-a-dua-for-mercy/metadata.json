@@ -1,0 +1,212 @@
+{
+  "contentId": "deen-069-a-dua-for-mercy",
+  "version": 1,
+  "generatedAt": "2026-12-30T06:35:55.833Z",
+  "pillar": "D: Dua & Dhikr",
+  "format": "dua",
+  "objective": "saves",
+  "targetAudience": "Muslims who want a short, trustworthy daily reminder they can act on",
+  "topic": "Al-Mu'minun 23:118: forgive and have mercy",
+  "coreInsight": "Al-Mu'minun 23:118 is a short du'a asking our Lord to forgive and have mercy, for He is the best of the merciful: short enough to learn today and say often.",
+  "hookVariants": [
+    {
+      "text": "A short du'a for when you need mercy",
+      "angle": "Utility",
+      "scores": {
+        "specificity": 5,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 5
+      },
+      "total": 24
+    },
+    {
+      "text": "Six words you can learn today",
+      "angle": "Curiosity",
+      "scores": {
+        "specificity": 4,
+        "relevance": 4,
+        "curiosity": 5,
+        "credibility": 4,
+        "comprehension": 4
+      },
+      "total": 21
+    },
+    {
+      "text": "After a heavy day",
+      "angle": "Situation",
+      "scores": {
+        "specificity": 3,
+        "relevance": 4,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 4
+      },
+      "total": 20
+    }
+  ],
+  "selectedHook": "A short du'a for when you need mercy",
+  "selectionRationale": "Most relevant and clearest at a glance; the teaching pays it off.",
+  "script": [
+    {
+      "scene": "hook",
+      "onScreen": "A short du'a for when you need mercy / From the end of Al-Mu'minun.",
+      "voiceover": null
+    },
+    {
+      "scene": "dua",
+      "onScreen": "quran:23:118 (pulled from the verified dataset)",
+      "voiceover": null
+    },
+    {
+      "scene": "moments",
+      "onScreen": "WHEN TO SAY IT / After a mistake · In sujud · Before you sleep",
+      "voiceover": null
+    },
+    {
+      "scene": "takeaway",
+      "onScreen": "Ask for forgiveness. Ask for mercy. / Save this du'a for later",
+      "voiceover": null
+    }
+  ],
+  "sceneTimings": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "startFrame": 0,
+      "endFrame": 90,
+      "startSec": 0,
+      "endSec": 3
+    },
+    {
+      "id": "dua",
+      "type": "source",
+      "startFrame": 90,
+      "endFrame": 450,
+      "startSec": 3,
+      "endSec": 15
+    },
+    {
+      "id": "moments",
+      "type": "cards",
+      "startFrame": 450,
+      "endFrame": 630,
+      "startSec": 15,
+      "endSec": 21
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "startFrame": 630,
+      "endFrame": 780,
+      "startSec": 21,
+      "endSec": 26
+    }
+  ],
+  "caption": "A short du'a for the moments you need mercy.\n\nAl-Mu'minun 23:118 is the last ayah of the surah: a du'a asking our Lord to forgive and have mercy, for He is the best of the merciful.\n\nIt's short enough to learn today. Say it in sujud or before you sleep.\n\nSave this du'a for later.\n\n📖 Sources\n• Qur'an 23:118 (tr. Saheeh International) — quran.com/23/118\n• Recitation: Qur'an 23:118 — Mohamed Siddiq Al-Minshawi (Murattal) (EveryAyah.com) — quran.com/23/118\n\n#IslamicReminder #Dua #DuaOfTheDay #Quran",
+  "hashtags": [
+    "#IslamicReminder",
+    "#Dua",
+    "#DuaOfTheDay",
+    "#Quran"
+  ],
+  "primaryCta": {
+    "type": "save",
+    "text": "Save this du'a for later"
+  },
+  "coverHeadline": "A du'a for mercy",
+  "sources": [
+    {
+      "ref": "quran:23:118",
+      "citation": "Qur'an 23:118",
+      "url": "https://quran.com/23/118",
+      "translation": "Saheeh International",
+      "grade": null,
+      "english": "And, [O Muhammad], say, \"My Lord, forgive and have mercy, and You are the best of the merciful"
+    }
+  ],
+  "sourcesNote": "Quotes pulled verbatim from the pinned datasets in sources/sources.json; everything else is our own reflection.",
+  "claims": [
+    {
+      "text": "What quran:23:118 says, quoted verbatim.",
+      "kind": "source",
+      "ref": "quran:23:118"
+    },
+    {
+      "text": "The moments to say it are our suggestions.",
+      "kind": "reflection"
+    }
+  ],
+  "estimatedDurationSec": 26,
+  "dimensions": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "dependencies": {
+    "fonts": [
+      "public/fonts/InterDisplay-Bold.otf",
+      "public/fonts/InterDisplay-SemiBold.otf",
+      "public/fonts/Inter-Regular.otf",
+      "public/fonts/Inter-Medium.otf",
+      "public/fonts/Inter-SemiBold.otf",
+      "public/fonts/DejaVuSansMono.ttf",
+      "public/fonts/DejaVuSansMono-Bold.ttf"
+    ],
+    "audio": [
+      "public/audio/deen-069-a-dua-for-mercy-bed.wav"
+    ],
+    "externalServices": []
+  },
+  "files": {
+    "reel": "output/reels/deen-069-a-dua-for-mercy.mp4",
+    "cover": "output/covers/deen-069-a-dua-for-mercy.png",
+    "caption": "output/captions/deen-069-a-dua-for-mercy.txt",
+    "storyboard": "output/storyboards/deen-069-a-dua-for-mercy.md",
+    "subtitles": "output/storyboards/deen-069-a-dua-for-mercy.srt"
+  },
+  "qa": {
+    "status": "automated-passed",
+    "ranAt": "2026-12-30T06:36:01.013Z",
+    "errors": 0,
+    "warnings": 0,
+    "report": "output/qa/deen-069-a-dua-for-mercy/report.md",
+    "manualChecks": {
+      "status": "pending",
+      "items": [
+        "Open every source link (quran.com / sunnah.com) and confirm the quote, reference and translation match what is on screen.",
+        "Read our own words (hook, reflection, caption) once more: nothing is attributed to Allah or the Prophet ﷺ that is not in the quoted source, and nothing reads as a ruling.",
+        "Watch the full MP4 at normal speed on a phone (pacing, readability, transitions) and listen to the recitation: it starts cleanly and is never cut.",
+        "Read the caption once more in Instagram's composer before posting."
+      ]
+    }
+  },
+  "approval": {
+    "status": "pending",
+    "approvedBy": null,
+    "approvedAt": null
+  },
+  "suggestedPublicationDate": "",
+  "publishNotes": "Evergreen.",
+  "repurposing": {
+    "carousel": [],
+    "followUpReel": "",
+    "linkedin": ""
+  },
+  "metricsToCapture": [
+    "reach",
+    "non_follower_reach",
+    "plays",
+    "avg_watch_time_sec",
+    "avg_watch_time_pct_of_duration",
+    "skip_rate (if shown)",
+    "shares",
+    "saves",
+    "comments_meaningful (manually counted)",
+    "profile_visits",
+    "follows",
+    "production_time_min"
+  ],
+  "performance": null
+}
