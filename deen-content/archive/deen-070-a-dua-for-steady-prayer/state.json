@@ -1,0 +1,38 @@
+{
+  "id": "deen-070-a-dua-for-steady-prayer",
+  "createdAt": "2026-12-31T06:28:55.676Z",
+  "kind": "reel",
+  "release": {
+    "tag": "reel-deen-070-a-dua-for-steady-prayer",
+    "cover": "deen-070-a-dua-for-steady-prayer.jpg",
+    "contactSheet": "deen-070-a-dua-for-steady-prayer-contact-sheet.png",
+    "video": "deen-070-a-dua-for-steady-prayer.mp4"
+  },
+  "sha256": {
+    "video": "08b4f1f8933c132bec92e62d0648b8b5ceddbd264fdcb10dc877578c0771a9aa",
+    "cover": "54f91a22ec5b99249c3261d96ea8eb8347df2b2c0eb622b7259f40cdec1a92fe"
+  },
+  "durationSec": 33.07,
+  "qa": {
+    "status": "automated-passed",
+    "errors": 0,
+    "warnings": 0,
+    "checks": 49
+  },
+  "critic": null,
+  "needsAttention": false,
+  "attentionReasons": [],
+  "approval": {
+    "status": "pending",
+    "approvedBy": null,
+    "approvedAt": null
+  },
+  "publish": {
+    "status": "pending",
+    "mediaId": null,
+    "permalink": null,
+    "publishedAt": null,
+    "attempts": 0,
+    "lastError": null
+  }
+}

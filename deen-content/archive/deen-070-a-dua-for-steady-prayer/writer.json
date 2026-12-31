@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-31",
+  "writer": "queue",
+  "plan": {
+    "from": "draft",
+    "backlogId": "t023",
+    "pillar": "D",
+    "pillarName": "D: Dua & Dhikr",
+    "format": "dua",
+    "research": false
+  },
+  "reelId": "deen-070-a-dua-for-steady-prayer",
+  "rounds": [],
+  "finalCritic": null,
+  "needsAttention": false,
+  "estimatedCostUsd": 0
+}
