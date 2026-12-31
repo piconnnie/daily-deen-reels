@@ -1,0 +1,212 @@
+{
+  "contentId": "deen-070-a-dua-for-steady-prayer",
+  "version": 1,
+  "generatedAt": "2026-12-31T06:28:49.995Z",
+  "pillar": "D: Dua & Dhikr",
+  "format": "dua",
+  "objective": "saves",
+  "targetAudience": "Muslims who want a short, trustworthy daily reminder they can act on",
+  "topic": "Ibrahim 14:40–41: a du'a to establish prayer",
+  "coreInsight": "Ibrahim 14:40–41 is part of Ibrahim's du'a: to be one who establishes prayer, for his descendants too, and for forgiveness for himself, his parents and the believers.",
+  "hookVariants": [
+    {
+      "text": "A du'a for your salah",
+      "angle": "Utility",
+      "scores": {
+        "specificity": 5,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 5
+      },
+      "total": 24
+    },
+    {
+      "text": "When prayer feels hard to keep",
+      "angle": "Personal recognition",
+      "scores": {
+        "specificity": 4,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 4
+      },
+      "total": 22
+    },
+    {
+      "text": "Ibrahim's du'a for his children",
+      "angle": "Story",
+      "scores": {
+        "specificity": 4,
+        "relevance": 4,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 4
+      },
+      "total": 21
+    }
+  ],
+  "selectedHook": "A du'a for your salah",
+  "selectionRationale": "Most relevant and clearest at a glance; the teaching pays it off.",
+  "script": [
+    {
+      "scene": "hook",
+      "onScreen": "A du'a for your salah / From the du'a of Ibrahim.",
+      "voiceover": null
+    },
+    {
+      "scene": "dua",
+      "onScreen": "quran:14:40-41 (pulled from the verified dataset)",
+      "voiceover": null
+    },
+    {
+      "scene": "moments",
+      "onScreen": "WHEN TO SAY IT / When prayer feels heavy · For your children's prayer · For your parents, after salah",
+      "voiceover": null
+    },
+    {
+      "scene": "takeaway",
+      "onScreen": "Ask Allah for steady prayer. / Save this du'a for every day",
+      "voiceover": null
+    }
+  ],
+  "sceneTimings": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "startFrame": 0,
+      "endFrame": 90,
+      "startSec": 0,
+      "endSec": 3
+    },
+    {
+      "id": "dua",
+      "type": "source",
+      "startFrame": 90,
+      "endFrame": 662,
+      "startSec": 3,
+      "endSec": 22.07
+    },
+    {
+      "id": "moments",
+      "type": "cards",
+      "startFrame": 662,
+      "endFrame": 842,
+      "startSec": 22.07,
+      "endSec": 28.07
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "startFrame": 842,
+      "endFrame": 992,
+      "startSec": 28.07,
+      "endSec": 33.07
+    }
+  ],
+  "caption": "A du'a for when prayer feels hard to hold on to.\n\nIbrahim 14:40–41 is part of Ibrahim's du'a: to be one who establishes prayer, and his descendants too, with forgiveness for himself, his parents and the believers.\n\nSay it after salah today, and name the people you're praying for.\n\nSave this du'a for every day.\n\n📖 Sources\n• Qur'an 14:40-41 (tr. Saheeh International) — quran.com/14/40-41\n• Recitation: Qur'an 14:40-41 — Abdur-Rahman As-Sudais (EveryAyah.com) — quran.com/14/40-41\n\n#IslamicReminder #Dua #DuaOfTheDay #Salah",
+  "hashtags": [
+    "#IslamicReminder",
+    "#Dua",
+    "#DuaOfTheDay",
+    "#Salah"
+  ],
+  "primaryCta": {
+    "type": "save",
+    "text": "Save this du'a for every day"
+  },
+  "coverHeadline": "A du'a for steady prayer",
+  "sources": [
+    {
+      "ref": "quran:14:40-41",
+      "citation": "Qur'an 14:40-41",
+      "url": "https://quran.com/14/40-41",
+      "translation": "Saheeh International",
+      "grade": null,
+      "english": "My Lord, make me an establisher of prayer, and [many] from my descendants. Our Lord, and accept my supplication (40) Our Lord, forgive me and my parents and the believers the Day the account is established (41)"
+    }
+  ],
+  "sourcesNote": "Quotes pulled verbatim from the pinned datasets in sources/sources.json; everything else is our own reflection.",
+  "claims": [
+    {
+      "text": "What quran:14:40-41 says, quoted verbatim.",
+      "kind": "source",
+      "ref": "quran:14:40-41"
+    },
+    {
+      "text": "The moments to say it are our suggestions.",
+      "kind": "reflection"
+    }
+  ],
+  "estimatedDurationSec": 33.07,
+  "dimensions": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "dependencies": {
+    "fonts": [
+      "public/fonts/InterDisplay-Bold.otf",
+      "public/fonts/InterDisplay-SemiBold.otf",
+      "public/fonts/Inter-Regular.otf",
+      "public/fonts/Inter-Medium.otf",
+      "public/fonts/Inter-SemiBold.otf",
+      "public/fonts/DejaVuSansMono.ttf",
+      "public/fonts/DejaVuSansMono-Bold.ttf"
+    ],
+    "audio": [
+      "public/audio/deen-070-a-dua-for-steady-prayer-bed.wav"
+    ],
+    "externalServices": []
+  },
+  "files": {
+    "reel": "output/reels/deen-070-a-dua-for-steady-prayer.mp4",
+    "cover": "output/covers/deen-070-a-dua-for-steady-prayer.png",
+    "caption": "output/captions/deen-070-a-dua-for-steady-prayer.txt",
+    "storyboard": "output/storyboards/deen-070-a-dua-for-steady-prayer.md",
+    "subtitles": "output/storyboards/deen-070-a-dua-for-steady-prayer.srt"
+  },
+  "qa": {
+    "status": "automated-passed",
+    "ranAt": "2026-12-31T06:28:55.633Z",
+    "errors": 0,
+    "warnings": 0,
+    "report": "output/qa/deen-070-a-dua-for-steady-prayer/report.md",
+    "manualChecks": {
+      "status": "pending",
+      "items": [
+        "Open every source link (quran.com / sunnah.com) and confirm the quote, reference and translation match what is on screen.",
+        "Read our own words (hook, reflection, caption) once more: nothing is attributed to Allah or the Prophet ﷺ that is not in the quoted source, and nothing reads as a ruling.",
+        "Watch the full MP4 at normal speed on a phone (pacing, readability, transitions) and listen to the recitation: it starts cleanly and is never cut.",
+        "Read the caption once more in Instagram's composer before posting."
+      ]
+    }
+  },
+  "approval": {
+    "status": "pending",
+    "approvedBy": null,
+    "approvedAt": null
+  },
+  "suggestedPublicationDate": "",
+  "publishNotes": "Evergreen.",
+  "repurposing": {
+    "carousel": [],
+    "followUpReel": "",
+    "linkedin": ""
+  },
+  "metricsToCapture": [
+    "reach",
+    "non_follower_reach",
+    "plays",
+    "avg_watch_time_sec",
+    "avg_watch_time_pct_of_duration",
+    "skip_rate (if shown)",
+    "shares",
+    "saves",
+    "comments_meaningful (manually counted)",
+    "profile_visits",
+    "follows",
+    "production_time_min"
+  ],
+  "performance": null
+}
