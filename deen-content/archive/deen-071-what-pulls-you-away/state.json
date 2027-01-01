@@ -1,0 +1,50 @@
+{
+  "id": "deen-071-what-pulls-you-away",
+  "createdAt": "2027-01-01T07:00:05.796Z",
+  "kind": "carousel",
+  "release": {
+    "tag": "reel-deen-071-what-pulls-you-away",
+    "cover": "deen-071-what-pulls-you-away.jpg",
+    "contactSheet": "deen-071-what-pulls-you-away-contact-sheet.png",
+    "slides": [
+      "deen-071-what-pulls-you-away-slide-01.jpg",
+      "deen-071-what-pulls-you-away-slide-02.jpg",
+      "deen-071-what-pulls-you-away-slide-03.jpg",
+      "deen-071-what-pulls-you-away-slide-04.jpg",
+      "deen-071-what-pulls-you-away-slide-05.jpg"
+    ]
+  },
+  "sha256": {
+    "cover": "3b3dbe7ad4b49d5cec0e58ad70c50afcfb213f03f55dd2c11e5e5b9e2d572743",
+    "slides": [
+      "3b3dbe7ad4b49d5cec0e58ad70c50afcfb213f03f55dd2c11e5e5b9e2d572743",
+      "8fd26809ecbec8734394e4f63f50d14307aa77d1a4ab4d35b3d14512544163cf",
+      "ce2459cf73a05e169c3e56a5a14fbf40dcd1628f3cc80c60e7ae650bd9cc581d",
+      "f22149bbdf87c1e32c1ac247fcf54b352cf7e6df111921c5f9e30680cc71b276",
+      "04594e6cdf4bce0c6a485f796ba29bd5918f3b1f04594dbdf60adbae53f45851"
+    ]
+  },
+  "durationSec": null,
+  "qa": {
+    "status": "automated-passed",
+    "errors": 0,
+    "warnings": 0,
+    "checks": 30
+  },
+  "critic": null,
+  "needsAttention": false,
+  "attentionReasons": [],
+  "approval": {
+    "status": "pending",
+    "approvedBy": null,
+    "approvedAt": null
+  },
+  "publish": {
+    "status": "pending",
+    "mediaId": null,
+    "permalink": null,
+    "publishedAt": null,
+    "attempts": 0,
+    "lastError": null
+  }
+}
