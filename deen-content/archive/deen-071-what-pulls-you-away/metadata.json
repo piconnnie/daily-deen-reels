@@ -1,0 +1,223 @@
+{
+  "contentId": "deen-071-what-pulls-you-away",
+  "version": 1,
+  "generatedAt": "2027-01-01T07:00:00.877Z",
+  "pillar": "F: Islamic Calendar & Occasions",
+  "format": "check-in",
+  "objective": "saves",
+  "targetAudience": "Muslims who want a short, trustworthy daily reminder they can act on",
+  "topic": "Al-Jumu'ah 62:11: what is with Allah is better than diversion and trade",
+  "coreInsight": "Al-Jumu'ah 62:11 reminds that what is with Allah is better than diversion and trade, and Allah is the best of providers: a Friday check-in on what pulls us away.",
+  "hookVariants": [
+    {
+      "text": "What pulls you away on Friday?",
+      "angle": "Question",
+      "scores": {
+        "specificity": 5,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 5
+      },
+      "total": 24
+    },
+    {
+      "text": "The phone can wait",
+      "angle": "Statement",
+      "scores": {
+        "specificity": 4,
+        "relevance": 4,
+        "curiosity": 3,
+        "credibility": 4,
+        "comprehension": 5
+      },
+      "total": 20
+    },
+    {
+      "text": "Better than any deal",
+      "angle": "Curiosity",
+      "scores": {
+        "specificity": 3,
+        "relevance": 4,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 3
+      },
+      "total": 19
+    }
+  ],
+  "selectedHook": "What pulls you away on Friday?",
+  "selectionRationale": "Most relevant and clearest at a glance; the teaching pays it off.",
+  "script": [
+    {
+      "scene": "hook",
+      "onScreen": "What pulls you away on Friday? / A Friday check-in.",
+      "voiceover": null
+    },
+    {
+      "scene": "ayah",
+      "onScreen": "quran:62:11 (pulled from the verified dataset)",
+      "voiceover": null
+    },
+    {
+      "scene": "practice",
+      "onScreen": "CHECK-IN / Did my phone get more attention than the khutbah? · Did work or errands squeeze out my Friday? · Did I set aside time today just for Allah? · Did I trust Allah with my provision?",
+      "voiceover": null
+    },
+    {
+      "scene": "reflection",
+      "onScreen": "REFLECTION / Why it matters / Today's diversions and deals fit in a pocket. The ayah's answer still holds: what is with Allah is better, and He is the best of providers.",
+      "voiceover": null
+    },
+    {
+      "scene": "takeaway",
+      "onScreen": "Put it down. Give Friday its time. / Save this for next Friday",
+      "voiceover": null
+    }
+  ],
+  "sceneTimings": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "startFrame": 0,
+      "endFrame": 90,
+      "startSec": 0,
+      "endSec": 3
+    },
+    {
+      "id": "ayah",
+      "type": "source",
+      "startFrame": 90,
+      "endFrame": 240,
+      "startSec": 3,
+      "endSec": 8
+    },
+    {
+      "id": "practice",
+      "type": "checklist",
+      "startFrame": 240,
+      "endFrame": 390,
+      "startSec": 8,
+      "endSec": 13
+    },
+    {
+      "id": "reflection",
+      "type": "reflection",
+      "startFrame": 390,
+      "endFrame": 540,
+      "startSec": 13,
+      "endSec": 18
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "startFrame": 540,
+      "endFrame": 690,
+      "startSec": 18,
+      "endSec": 23
+    }
+  ],
+  "caption": "Jumu'ah Mubarak. What pulls you away on a Friday?\n\nAl-Jumu'ah 62:11: what is with Allah is better than diversion and trade, and Allah is the best of providers.\n\nSwipe for four honest questions for today.\n\nSave this for next Friday.\n\n📖 Sources\n• Qur'an 62:11 (tr. Saheeh International) — quran.com/62/11\n\n#IslamicReminder #JumuahMubarak #Quran #DailyCheckIn",
+  "hashtags": [
+    "#IslamicReminder",
+    "#JumuahMubarak",
+    "#Quran",
+    "#DailyCheckIn"
+  ],
+  "primaryCta": {
+    "type": "save",
+    "text": "Save this for next Friday"
+  },
+  "coverHeadline": "What pulls you away?",
+  "sources": [
+    {
+      "ref": "quran:62:11",
+      "citation": "Qur'an 62:11",
+      "url": "https://quran.com/62/11",
+      "translation": "Saheeh International",
+      "grade": null,
+      "english": "But when they saw a transaction or a diversion, [O Muhammad], they rushed to it and left you standing. Say, \"What is with Allah is better than diversion and than a transaction, and Allah is the best of providers"
+    }
+  ],
+  "sourcesNote": "Quotes pulled verbatim from the pinned datasets in sources/sources.json; everything else is our own reflection.",
+  "claims": [
+    {
+      "text": "What quran:62:11 says, quoted verbatim.",
+      "kind": "source",
+      "ref": "quran:62:11"
+    },
+    {
+      "text": "The check-in questions and the reflection are our own prompts.",
+      "kind": "reflection"
+    }
+  ],
+  "estimatedDurationSec": 23,
+  "dimensions": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "dependencies": {
+    "fonts": [
+      "public/fonts/InterDisplay-Bold.otf",
+      "public/fonts/InterDisplay-SemiBold.otf",
+      "public/fonts/Inter-Regular.otf",
+      "public/fonts/Inter-Medium.otf",
+      "public/fonts/Inter-SemiBold.otf",
+      "public/fonts/DejaVuSansMono.ttf",
+      "public/fonts/DejaVuSansMono-Bold.ttf"
+    ],
+    "audio": [],
+    "externalServices": []
+  },
+  "files": {
+    "reel": "output/reels/deen-071-what-pulls-you-away.mp4",
+    "cover": "output/covers/deen-071-what-pulls-you-away.png",
+    "caption": "output/captions/deen-071-what-pulls-you-away.txt",
+    "storyboard": "output/storyboards/deen-071-what-pulls-you-away.md",
+    "subtitles": "output/storyboards/deen-071-what-pulls-you-away.srt"
+  },
+  "qa": {
+    "status": "automated-passed",
+    "ranAt": "2027-01-01T07:00:05.750Z",
+    "errors": 0,
+    "warnings": 0,
+    "report": "output/qa/deen-071-what-pulls-you-away/report.md",
+    "manualChecks": {
+      "status": "pending",
+      "items": [
+        "Open every source link (quran.com / sunnah.com) and confirm the quote, reference and translation match what is on screen.",
+        "Read our own words (hook, reflection, caption) once more: nothing is attributed to Allah or the Prophet ﷺ that is not in the quoted source, and nothing reads as a ruling.",
+        "Watch the full MP4 at normal speed on a phone (pacing, readability, transitions) and listen to the recitation: it starts cleanly and is never cut.",
+        "Read the caption once more in Instagram's composer before posting."
+      ]
+    }
+  },
+  "approval": {
+    "status": "pending",
+    "approvedBy": null,
+    "approvedAt": null
+  },
+  "suggestedPublicationDate": "",
+  "publishNotes": "Waits for its day.",
+  "repurposing": {
+    "carousel": [],
+    "followUpReel": "",
+    "linkedin": ""
+  },
+  "metricsToCapture": [
+    "reach",
+    "non_follower_reach",
+    "plays",
+    "avg_watch_time_sec",
+    "avg_watch_time_pct_of_duration",
+    "skip_rate (if shown)",
+    "shares",
+    "saves",
+    "comments_meaningful (manually counted)",
+    "profile_visits",
+    "follows",
+    "production_time_min"
+  ],
+  "performance": null
+}
