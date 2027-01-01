@@ -1,0 +1,129 @@
+{
+  "kind": "story",
+  "brief": {
+    "topic": "One du'a for this Friday",
+    "audience": "Muslims who want a short, trustworthy daily reminder they can act on",
+    "pillar": "F: Islamic Calendar & Occasions",
+    "series": null,
+    "objective": "replies",
+    "format": "story-question",
+    "targetDurationSec": 0,
+    "technicalDepth": "beginner",
+    "voiceover": false,
+    "research": "not-required",
+    "constraints": []
+  },
+  "coreInsight": "A Friday question so followers choose one thing to ask Allah for today, for themselves or someone they love.",
+  "hooks": [
+    {
+      "text": "What will you ask Allah for today?",
+      "angle": "Question",
+      "scores": {
+        "specificity": 5,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 5
+      },
+      "notes": "Simple and personal."
+    },
+    {
+      "text": "One du'a this Friday",
+      "angle": "Prompt",
+      "scores": {
+        "specificity": 4,
+        "relevance": 4,
+        "curiosity": 3,
+        "credibility": 5,
+        "comprehension": 5
+      },
+      "notes": "Less inviting."
+    },
+    {
+      "text": "Who will you pray for today?",
+      "angle": "Question",
+      "scores": {
+        "specificity": 4,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 5
+      },
+      "notes": "Close second."
+    }
+  ],
+  "selectedHook": 0,
+  "selectionRationale": "Most relevant and gentle; invites a reply without pressure.",
+  "scenes": [
+    {
+      "id": "question",
+      "type": "hook",
+      "durationInFrames": 90,
+      "purpose": "Make the viewer pause.",
+      "onScreen": "What will you ask Allah for today? / Jumu'ah Mubarak.",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "kicker": "DAILY REMINDER",
+      "lines": [
+        {
+          "text": "What will you"
+        },
+        {
+          "text": "ask Allah for"
+        },
+        {
+          "text": "today?",
+          "highlight": true
+        }
+      ],
+      "sub": "Jumu'ah Mubarak."
+    }
+  ],
+  "cover": {
+    "kicker": "YOUR ANSWERS",
+    "headline": [
+      {
+        "text": "One du'a"
+      },
+      {
+        "text": "this Friday",
+        "highlight": true
+      }
+    ]
+  },
+  "caption": {
+    "opening": "Jumu'ah Mubarak. What will you ask Allah for today?",
+    "body": [
+      "For yourself, your family, or someone who asked you to remember them."
+    ],
+    "cta": "Reply and share it.",
+    "hashtags": [
+      "#IslamicReminder",
+      "#JumuahMubarak",
+      "#Dua"
+    ]
+  },
+  "primaryCta": {
+    "type": "question",
+    "text": "Reply: one du'a you'll make today"
+  },
+  "claims": [
+    {
+      "text": "This is a question to followers, not a teaching.",
+      "kind": "reflection"
+    }
+  ],
+  "publish": {
+    "suggestedDate": "",
+    "notes": "Waits for its day.",
+    "occasion": "friday"
+  },
+  "repurposing": {
+    "carousel": [],
+    "followUpReel": "",
+    "linkedin": ""
+  },
+  "replyPrompt": "Reply: one du'a you'll make today"
+}

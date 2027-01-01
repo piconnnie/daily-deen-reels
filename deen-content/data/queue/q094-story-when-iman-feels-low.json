@@ -1,0 +1,128 @@
+{
+  "kind": "story",
+  "brief": {
+    "topic": "What helps you when your iman feels low?",
+    "audience": "Muslims who want a short, trustworthy daily reminder they can act on",
+    "pillar": "B: Heart-Softening Reminders",
+    "series": null,
+    "objective": "replies",
+    "format": "story-question",
+    "targetDurationSec": 0,
+    "technicalDepth": "beginner",
+    "voiceover": false,
+    "research": "not-required",
+    "constraints": []
+  },
+  "coreInsight": "A gentle question so followers can share what helps them on low days, and others can find an idea to try.",
+  "hooks": [
+    {
+      "text": "What helps you on a low iman day?",
+      "angle": "Question",
+      "scores": {
+        "specificity": 5,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 5
+      },
+      "notes": "Honest and common; answers help others."
+    },
+    {
+      "text": "Your reset when you feel far",
+      "angle": "Prompt",
+      "scores": {
+        "specificity": 4,
+        "relevance": 4,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 4
+      },
+      "notes": "Less direct."
+    },
+    {
+      "text": "Feeling far lately?",
+      "angle": "Recognition",
+      "scores": {
+        "specificity": 3,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 5
+      },
+      "notes": "Harder to answer."
+    }
+  ],
+  "selectedHook": 0,
+  "selectionRationale": "Most relevant and gentle; invites a reply without pressure.",
+  "scenes": [
+    {
+      "id": "question",
+      "type": "hook",
+      "durationInFrames": 90,
+      "purpose": "Make the viewer pause.",
+      "onScreen": "What helps you on a low iman day? / Your answer may help someone.",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "kicker": "DAILY REMINDER",
+      "lines": [
+        {
+          "text": "What helps"
+        },
+        {
+          "text": "you on a"
+        },
+        {
+          "text": "low iman day?",
+          "highlight": true
+        }
+      ],
+      "sub": "Your answer may help someone."
+    }
+  ],
+  "cover": {
+    "kicker": "YOUR ANSWERS",
+    "headline": [
+      {
+        "text": "On a low"
+      },
+      {
+        "text": "iman day",
+        "highlight": true
+      }
+    ]
+  },
+  "caption": {
+    "opening": "What helps you on a low iman day?",
+    "body": [
+      "A du'a, a friend, a walk to the masjid: share what works for you."
+    ],
+    "cta": "Reply and share it.",
+    "hashtags": [
+      "#IslamicReminder",
+      "#Iman",
+      "#DailyDeen"
+    ]
+  },
+  "primaryCta": {
+    "type": "question",
+    "text": "Reply: what helps you on low days?"
+  },
+  "claims": [
+    {
+      "text": "This is a question to followers, not a teaching.",
+      "kind": "reflection"
+    }
+  ],
+  "publish": {
+    "suggestedDate": "",
+    "notes": "Evergreen."
+  },
+  "repurposing": {
+    "carousel": [],
+    "followUpReel": "",
+    "linkedin": ""
+  },
+  "replyPrompt": "Reply: what helps you on low days?"
+}

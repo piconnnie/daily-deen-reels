@@ -1,0 +1,205 @@
+{
+  "kind": "reel",
+  "brief": {
+    "topic": "Sahih al-Bukhari 6407: the one who remembers his Lord",
+    "audience": "Muslims who want a short, trustworthy daily reminder they can act on",
+    "pillar": "D: Dua & Dhikr",
+    "series": null,
+    "objective": "saves",
+    "format": "habit-checklist",
+    "targetDurationSec": 25,
+    "technicalDepth": "beginner",
+    "voiceover": false,
+    "research": "not-required",
+    "constraints": [],
+    "backlogId": "t040"
+  },
+  "coreInsight": "In Sahih al-Bukhari 6407, the one who celebrates the praises of his Lord compared to the one who does not is like a living creature compared to a dead one: attach dhikr to moments you already have.",
+  "hooks": [
+    {
+      "text": "Feeling flat and far away?",
+      "angle": "Recognition",
+      "scores": {
+        "specificity": 4,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 5
+      },
+      "notes": "Honest, not guilt-based."
+    },
+    {
+      "text": "Living and not living",
+      "angle": "Curiosity",
+      "scores": {
+        "specificity": 4,
+        "relevance": 4,
+        "curiosity": 5,
+        "credibility": 5,
+        "comprehension": 3
+      },
+      "notes": "Needs the hadith first."
+    },
+    {
+      "text": "Bring dhikr into your day",
+      "angle": "Utility",
+      "scores": {
+        "specificity": 3,
+        "relevance": 4,
+        "curiosity": 3,
+        "credibility": 5,
+        "comprehension": 5
+      },
+      "notes": "Plain; better as checklist headline."
+    }
+  ],
+  "selectedHook": 0,
+  "selectionRationale": "Most relevant and clearest at a glance; the teaching pays it off.",
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "durationInFrames": 90,
+      "purpose": "Make the viewer pause.",
+      "onScreen": "Feeling flat and far away? / A hadith to live today.",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "kicker": "DAILY REMINDER",
+      "lines": [
+        {
+          "text": "Feeling flat"
+        },
+        {
+          "text": "and far away?",
+          "highlight": true
+        }
+      ],
+      "sub": "A hadith to live today."
+    },
+    {
+      "id": "hadith",
+      "type": "source",
+      "durationInFrames": 450,
+      "purpose": "Teaching: the source, verbatim, with its reference.",
+      "onScreen": "bukhari:6407 (pulled from the verified dataset)",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "kicker": "SAHIH AL-BUKHARI 6407",
+      "ref": "bukhari:6407"
+    },
+    {
+      "id": "practice",
+      "type": "checklist",
+      "durationInFrames": 255,
+      "purpose": "Takeaway in practice (our suggestions).",
+      "onScreen": "TRY THIS TODAY / SubhanAllah while you wait in a queue · Alhamdulillah when you finish a task · Allahu akbar when you see something beautiful",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "kicker": "TRY THIS TODAY",
+      "headline": [
+        {
+          "text": "Three easy"
+        },
+        {
+          "text": "moments.",
+          "highlight": true
+        }
+      ],
+      "items": [
+        "SubhanAllah while you wait in a queue",
+        "Alhamdulillah when you finish a task",
+        "Allahu akbar when you see something beautiful"
+      ],
+      "itemStart": 10,
+      "itemStagger": 10
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "durationInFrames": 150,
+      "purpose": "One action + a gentle CTA.",
+      "onScreen": "Keep your heart alive with dhikr. / Save this as a daily reminder",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "lines": [
+        {
+          "text": "Keep your"
+        },
+        {
+          "text": "heart alive"
+        },
+        {
+          "text": "with dhikr.",
+          "highlight": true
+        }
+      ],
+      "cta": "Save this as a daily reminder",
+      "ctaAt": 40,
+      "endCardAt": 70
+    }
+  ],
+  "cover": {
+    "kicker": "DAILY REMINDER",
+    "headline": [
+      {
+        "text": "Keep the heart"
+      },
+      {
+        "text": "alive",
+        "highlight": true
+      }
+    ]
+  },
+  "caption": {
+    "opening": "A short hadith about what remembrance does for us.",
+    "body": [
+      "Sahih al-Bukhari 6407: the example of the one who celebrates the praises of his Lord, compared to the one who does not, is that of a living creature compared to a dead one.",
+      "Attach dhikr to three moments you already have today: a queue, a finished task, something beautiful."
+    ],
+    "cta": "Save this as a daily reminder.",
+    "hashtags": [
+      "#IslamicReminder",
+      "#Hadith",
+      "#Dhikr",
+      "#DailyDeen"
+    ]
+  },
+  "primaryCta": {
+    "type": "save",
+    "text": "Save this as a daily reminder"
+  },
+  "claims": [
+    {
+      "text": "What bukhari:6407 says, quoted verbatim.",
+      "kind": "source",
+      "ref": "bukhari:6407"
+    },
+    {
+      "text": "The three moments to make dhikr are our suggestions.",
+      "kind": "reflection"
+    }
+  ],
+  "publish": {
+    "suggestedDate": "",
+    "notes": "Evergreen."
+  },
+  "repurposing": {
+    "carousel": [],
+    "followUpReel": "",
+    "linkedin": ""
+  },
+  "recitation": {
+    "ref": "quran:76:25"
+  }
+}

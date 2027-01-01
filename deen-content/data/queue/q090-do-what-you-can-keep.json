@@ -1,0 +1,206 @@
+{
+  "kind": "reel",
+  "brief": {
+    "topic": "Sahih al-Bukhari 39: religion is very easy",
+    "audience": "Muslims who want a short, trustworthy daily reminder they can act on",
+    "pillar": "A: Qur'an & Hadith",
+    "series": null,
+    "objective": "saves",
+    "format": "hadith-practice",
+    "targetDurationSec": 25,
+    "technicalDepth": "beginner",
+    "voiceover": false,
+    "research": "not-required",
+    "constraints": [],
+    "backlogId": "t037"
+  },
+  "coreInsight": "In Sahih al-Bukhari 39, religion is very easy and whoever overburdens himself in it will not be able to continue: choose small, steady acts you can keep rather than big plans you drop.",
+  "hooks": [
+    {
+      "text": "Started strong, then stopped?",
+      "angle": "Recognition",
+      "scores": {
+        "specificity": 5,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 5
+      },
+      "notes": "Common experience with new habits."
+    },
+    {
+      "text": "Do less, but keep it",
+      "angle": "Advice",
+      "scores": {
+        "specificity": 4,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 4,
+        "comprehension": 5
+      },
+      "notes": "Better as the takeaway."
+    },
+    {
+      "text": "Why your big plan didn't last",
+      "angle": "Curiosity",
+      "scores": {
+        "specificity": 4,
+        "relevance": 4,
+        "curiosity": 5,
+        "credibility": 3,
+        "comprehension": 4
+      },
+      "notes": "Slightly presumptuous."
+    }
+  ],
+  "selectedHook": 0,
+  "selectionRationale": "Most relevant and clearest at a glance; the teaching pays it off.",
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "durationInFrames": 90,
+      "purpose": "Make the viewer pause.",
+      "onScreen": "Started strong, then stopped? / A hadith to live today.",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "kicker": "DAILY REMINDER",
+      "lines": [
+        {
+          "text": "Started"
+        },
+        {
+          "text": "strong, then"
+        },
+        {
+          "text": "stopped?",
+          "highlight": true
+        }
+      ],
+      "sub": "A hadith to live today."
+    },
+    {
+      "id": "hadith",
+      "type": "source",
+      "durationInFrames": 390,
+      "purpose": "Teaching: the source, verbatim, with its reference.",
+      "onScreen": "bukhari:39 (pulled from the verified dataset)",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "kicker": "SAHIH AL-BUKHARI 39",
+      "ref": "bukhari:39",
+      "excerpt": "Religion is very easy and whoever overburdens himself in his religion will not be able to continue in that way"
+    },
+    {
+      "id": "practice",
+      "type": "checklist",
+      "durationInFrames": 255,
+      "purpose": "Takeaway in practice (our suggestions).",
+      "onScreen": "TRY THIS TODAY / Pick one act you can keep daily · Make it small enough for a busy day · Add more only once it feels easy",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "kicker": "TRY THIS TODAY",
+      "headline": [
+        {
+          "text": "Small and"
+        },
+        {
+          "text": "steady.",
+          "highlight": true
+        }
+      ],
+      "items": [
+        "Pick one act you can keep daily",
+        "Make it small enough for a busy day",
+        "Add more only once it feels easy"
+      ],
+      "itemStart": 10,
+      "itemStagger": 10
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "durationInFrames": 150,
+      "purpose": "One action + a gentle CTA.",
+      "onScreen": "Do what you can keep. / Save this for your next fresh start",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "lines": [
+        {
+          "text": "Do what"
+        },
+        {
+          "text": "you can keep.",
+          "highlight": true
+        }
+      ],
+      "cta": "Save this for your next fresh start",
+      "ctaAt": 40,
+      "endCardAt": 70
+    }
+  ],
+  "cover": {
+    "kicker": "DAILY REMINDER",
+    "headline": [
+      {
+        "text": "Do what"
+      },
+      {
+        "text": "you can keep",
+        "highlight": true
+      }
+    ]
+  },
+  "caption": {
+    "opening": "For anyone who started strong and then stopped.",
+    "body": [
+      "Sahih al-Bukhari 39: religion is very easy, and whoever overburdens himself in his religion will not be able to continue in that way.",
+      "Pick one small act you can keep every day, even on a busy one, and build from there."
+    ],
+    "cta": "Save this for your next fresh start.",
+    "hashtags": [
+      "#IslamicReminder",
+      "#Hadith",
+      "#DailyDeen",
+      "#Consistency"
+    ]
+  },
+  "primaryCta": {
+    "type": "save",
+    "text": "Save this for your next fresh start"
+  },
+  "claims": [
+    {
+      "text": "What bukhari:39 says, quoted verbatim.",
+      "kind": "source",
+      "ref": "bukhari:39"
+    },
+    {
+      "text": "Choosing one small act and building slowly are our suggestions.",
+      "kind": "reflection"
+    }
+  ],
+  "publish": {
+    "suggestedDate": "",
+    "notes": "Evergreen."
+  },
+  "repurposing": {
+    "carousel": [],
+    "followUpReel": "",
+    "linkedin": ""
+  },
+  "recitation": {
+    "ref": "quran:20:2"
+  }
+}

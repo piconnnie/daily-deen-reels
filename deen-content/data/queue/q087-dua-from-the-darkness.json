@@ -1,0 +1,236 @@
+{
+  "kind": "reel",
+  "brief": {
+    "topic": "Al-Anbiya 21:87-88: the du'a of Yunus",
+    "audience": "Muslims who want a short, trustworthy daily reminder they can act on",
+    "pillar": "D: Dua & Dhikr",
+    "series": "dua-of-the-day",
+    "objective": "saves",
+    "format": "dua",
+    "targetDurationSec": 25,
+    "technicalDepth": "beginner",
+    "voiceover": false,
+    "research": "not-required",
+    "constraints": [],
+    "backlogId": "t034"
+  },
+  "coreInsight": "In Al-Anbiya 21:87-88, Yunus called out within the darknesses declaring that there is no deity except Allah, glorifying Him and admitting his own wrong, and Allah responded and saved him from the distress: a short du'a for when you feel stuck.",
+  "hooks": [
+    {
+      "text": "A du'a for when you feel stuck",
+      "angle": "Situation",
+      "scores": {
+        "specificity": 5,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 5
+      },
+      "notes": "Clear moment, true to the ayat."
+    },
+    {
+      "text": "Called out from the darkness",
+      "angle": "Story",
+      "scores": {
+        "specificity": 4,
+        "relevance": 4,
+        "curiosity": 5,
+        "credibility": 5,
+        "comprehension": 4
+      },
+      "notes": "Evocative; better as the sub."
+    },
+    {
+      "text": "The du'a of Yunus",
+      "angle": "Label",
+      "scores": {
+        "specificity": 4,
+        "relevance": 4,
+        "curiosity": 3,
+        "credibility": 5,
+        "comprehension": 5
+      },
+      "notes": "Plain; less pull for new viewers."
+    }
+  ],
+  "selectedHook": 0,
+  "selectionRationale": "Most relevant and clearest at a glance; the teaching pays it off.",
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "durationInFrames": 90,
+      "purpose": "Make the viewer pause.",
+      "onScreen": "A du'a for when you feel stuck / The du'a of Yunus.",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "kicker": "DAILY REMINDER",
+      "lines": [
+        {
+          "text": "A du'a for"
+        },
+        {
+          "text": "when you"
+        },
+        {
+          "text": "feel stuck",
+          "highlight": true
+        }
+      ],
+      "sub": "The du'a of Yunus."
+    },
+    {
+      "id": "dua",
+      "type": "source",
+      "durationInFrames": 480,
+      "purpose": "Teaching: the source, verbatim, with its reference.",
+      "onScreen": "quran:21:87 (pulled from the verified dataset)",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "kicker": "THE QUR'AN · AL-ANBIYA 21:87",
+      "ref": "quran:21:87",
+      "excerpt": "And he called out within the darknesses, \"There is no deity except You; exalted are You. Indeed, I have been of the wrongdoers",
+      "arabicExcerpt": "فَنَادَىٰ فِي ٱلظُّلُمَٰتِ أَن لَّآ إِلَٰهَ إِلَّآ أَنتَ سُبۡحَٰنَكَ إِنِّي كُنتُ مِنَ ٱلظَّٰلِمِينَ"
+    },
+    {
+      "id": "answer",
+      "type": "source",
+      "durationInFrames": 240,
+      "purpose": "Teaching: the source, verbatim, with its reference.",
+      "onScreen": "quran:21:88 (pulled from the verified dataset)",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "kicker": "THE AYAH AFTER · 21:88",
+      "ref": "quran:21:88"
+    },
+    {
+      "id": "moments",
+      "type": "cards",
+      "durationInFrames": 180,
+      "purpose": "Our suggestions, clearly ours.",
+      "onScreen": "WHEN TO SAY IT / When you feel stuck · After a mistake · In sujud",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "kicker": "WHEN TO SAY IT",
+      "headline": [
+        {
+          "text": "When it all"
+        },
+        {
+          "text": "feels heavy.",
+          "highlight": true
+        }
+      ],
+      "enter": "pop",
+      "popStart": 12,
+      "popStagger": 16,
+      "cards": [
+        {
+          "text": "When you feel stuck",
+          "status": "pass",
+          "tag": "DISTRESS"
+        },
+        {
+          "text": "After a mistake",
+          "status": "pass",
+          "tag": "TAWBAH"
+        },
+        {
+          "text": "In sujud",
+          "status": "pass",
+          "tag": "SALAH"
+        }
+      ]
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "durationInFrames": 150,
+      "purpose": "One action + a gentle CTA.",
+      "onScreen": "Call out to Allah. / Save this du'a for a heavy day",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "lines": [
+        {
+          "text": "Call out"
+        },
+        {
+          "text": "to Allah.",
+          "highlight": true
+        }
+      ],
+      "cta": "Save this du'a for a heavy day",
+      "ctaAt": 40,
+      "endCardAt": 70
+    }
+  ],
+  "cover": {
+    "kicker": "DUA OF THE DAY",
+    "headline": [
+      {
+        "text": "When you"
+      },
+      {
+        "text": "feel stuck",
+        "highlight": true
+      }
+    ]
+  },
+  "caption": {
+    "opening": "A short du'a for when you feel stuck.",
+    "body": [
+      "Al-Anbiya 21:87-88: Yunus called out within the darknesses, admitting his wrong and glorifying Allah, and Allah responded and saved him from the distress.",
+      "Say it when things feel heavy, after a mistake, or in sujud."
+    ],
+    "cta": "Save this du'a for a heavy day.",
+    "hashtags": [
+      "#IslamicReminder",
+      "#Dua",
+      "#DuaOfTheDay",
+      "#Quran"
+    ]
+  },
+  "primaryCta": {
+    "type": "save",
+    "text": "Save this du'a for a heavy day"
+  },
+  "claims": [
+    {
+      "text": "What quran:21:87 says, quoted verbatim.",
+      "kind": "source",
+      "ref": "quran:21:87"
+    },
+    {
+      "text": "What quran:21:88 says, quoted verbatim.",
+      "kind": "source",
+      "ref": "quran:21:88"
+    },
+    {
+      "text": "The moments to say the du'a are our suggestions.",
+      "kind": "reflection"
+    }
+  ],
+  "publish": {
+    "suggestedDate": "",
+    "notes": "Evergreen."
+  },
+  "repurposing": {
+    "carousel": [],
+    "followUpReel": "",
+    "linkedin": ""
+  }
+}

@@ -1,0 +1,207 @@
+{
+  "kind": "reel",
+  "brief": {
+    "topic": "Sahih al-Bukhari 929: the angels at the mosque door on Friday",
+    "audience": "Muslims who want a short, trustworthy daily reminder they can act on",
+    "pillar": "F: Islamic Calendar & Occasions",
+    "series": null,
+    "objective": "shares",
+    "format": "hadith-practice",
+    "targetDurationSec": 25,
+    "technicalDepth": "beginner",
+    "voiceover": false,
+    "research": "not-required",
+    "constraints": [],
+    "backlogId": "t041"
+  },
+  "coreInsight": "In Sahih al-Bukhari 929, on Friday the angels stand at the gate of the mosque writing the names of people in order of arrival, and fold their papers to listen when the imam comes out: try to arrive a little earlier this Jumu'ah.",
+  "hooks": [
+    {
+      "text": "What time will you get to Jumu'ah?",
+      "angle": "Question",
+      "scores": {
+        "specificity": 5,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 5
+      },
+      "notes": "Specific and practical."
+    },
+    {
+      "text": "Names written at the door",
+      "angle": "Curiosity",
+      "scores": {
+        "specificity": 4,
+        "relevance": 4,
+        "curiosity": 5,
+        "credibility": 5,
+        "comprehension": 4
+      },
+      "notes": "Good, but needs the hadith."
+    },
+    {
+      "text": "Beat the khutbah today",
+      "angle": "Challenge",
+      "scores": {
+        "specificity": 3,
+        "relevance": 4,
+        "curiosity": 4,
+        "credibility": 4,
+        "comprehension": 4
+      },
+      "notes": "Sounds competitive."
+    }
+  ],
+  "selectedHook": 0,
+  "selectionRationale": "Most relevant and clearest at a glance; the teaching pays it off.",
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "durationInFrames": 90,
+      "purpose": "Make the viewer pause.",
+      "onScreen": "What time will you get to Jumu'ah? / A Friday reminder.",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "kicker": "DAILY REMINDER",
+      "lines": [
+        {
+          "text": "What time"
+        },
+        {
+          "text": "will you get"
+        },
+        {
+          "text": "to Jumu'ah?",
+          "highlight": true
+        }
+      ],
+      "sub": "A Friday reminder."
+    },
+    {
+      "id": "hadith",
+      "type": "source",
+      "durationInFrames": 360,
+      "purpose": "Teaching: the source, verbatim, with its reference.",
+      "onScreen": "bukhari:929 (pulled from the verified dataset)",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "kicker": "SAHIH AL-BUKHARI 929",
+      "ref": "bukhari:929",
+      "excerpt": "When it is a Friday, the angels stand at the gate of the mosque and keep on writing the names of the persons coming to the mosque in succession according to their arrivals"
+    },
+    {
+      "id": "practice",
+      "type": "checklist",
+      "durationInFrames": 255,
+      "purpose": "Takeaway in practice (our suggestions).",
+      "onScreen": "TRY THIS TODAY / Set a reminder to leave ten minutes sooner · Finish wudu at home before you go · Sit, settle and make du'a before the khutbah",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "kicker": "TRY THIS TODAY",
+      "headline": [
+        {
+          "text": "Arrive a little"
+        },
+        {
+          "text": "earlier.",
+          "highlight": true
+        }
+      ],
+      "items": [
+        "Set a reminder to leave ten minutes sooner",
+        "Finish wudu at home before you go",
+        "Sit, settle and make du'a before the khutbah"
+      ],
+      "itemStart": 10,
+      "itemStagger": 10
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "durationInFrames": 150,
+      "purpose": "One action + a gentle CTA.",
+      "onScreen": "Come early. Listen well. / Share it with a friend for Jumu'ah",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "lines": [
+        {
+          "text": "Come early."
+        },
+        {
+          "text": "Listen well.",
+          "highlight": true
+        }
+      ],
+      "cta": "Share it with a friend for Jumu'ah",
+      "ctaAt": 40,
+      "endCardAt": 70
+    }
+  ],
+  "cover": {
+    "kicker": "DAILY REMINDER",
+    "headline": [
+      {
+        "text": "Names written"
+      },
+      {
+        "text": "at the door",
+        "highlight": true
+      }
+    ]
+  },
+  "caption": {
+    "opening": "Jumu'ah Mubarak. What time will you get to the masjid today?",
+    "body": [
+      "Sahih al-Bukhari 929: on Friday the angels stand at the gate of the mosque writing the names of people in the order they arrive, and when the imam comes out they fold their papers and listen to the khutbah.",
+      "Leave a little sooner today, and use the extra minutes to settle and make du'a."
+    ],
+    "cta": "Share it with a friend for Jumu'ah.",
+    "hashtags": [
+      "#IslamicReminder",
+      "#JumuahMubarak",
+      "#Hadith",
+      "#Friday"
+    ]
+  },
+  "primaryCta": {
+    "type": "share",
+    "text": "Share it with a friend for Jumu'ah"
+  },
+  "claims": [
+    {
+      "text": "What bukhari:929 says, quoted verbatim.",
+      "kind": "source",
+      "ref": "bukhari:929"
+    },
+    {
+      "text": "Leaving earlier, making wudu at home and making du'a before the khutbah are our suggestions.",
+      "kind": "reflection"
+    }
+  ],
+  "publish": {
+    "suggestedDate": "",
+    "notes": "Waits for its day.",
+    "occasion": "friday"
+  },
+  "repurposing": {
+    "carousel": [],
+    "followUpReel": "",
+    "linkedin": ""
+  },
+  "recitation": {
+    "ref": "quran:87:14-15"
+  }
+}

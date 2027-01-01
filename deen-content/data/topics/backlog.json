@@ -384,6 +384,139 @@
       "sources": [
         "muslim:857b"
       ]
+    },
+    {
+      "id": "t033",
+      "pillar": "B",
+      "format": "heart-reminder",
+      "status": "open",
+      "topic": "The help of Allah is near",
+      "angle": "When you've been waiting a long time for things to change",
+      "research": false,
+      "sources": [
+        "quran:2:214"
+      ]
+    },
+    {
+      "id": "t034",
+      "pillar": "D",
+      "format": "dua",
+      "status": "open",
+      "topic": "The du'a of Yunus",
+      "angle": "A du'a for when you feel stuck",
+      "research": false,
+      "sources": [
+        "quran:21:87",
+        "quran:21:88"
+      ]
+    },
+    {
+      "id": "t035",
+      "pillar": "D",
+      "format": "dua-card",
+      "status": "open",
+      "topic": "Du'as for sleeping and waking",
+      "angle": "The first and last words of the day",
+      "research": false,
+      "sources": [
+        "bukhari:6312"
+      ]
+    },
+    {
+      "id": "t036",
+      "pillar": "E",
+      "format": "before-you-scroll",
+      "status": "open",
+      "topic": "Your mother, your mother, your mother",
+      "angle": "Who deserves your best companionship",
+      "research": false,
+      "sources": [
+        "bukhari:5971"
+      ]
+    },
+    {
+      "id": "t037",
+      "pillar": "A",
+      "format": "hadith-practice",
+      "status": "open",
+      "topic": "Religion is very easy",
+      "angle": "Small, steady acts you can keep",
+      "research": false,
+      "sources": [
+        "bukhari:39"
+      ]
+    },
+    {
+      "id": "t038",
+      "pillar": "C",
+      "format": "check-in",
+      "status": "open",
+      "topic": "The best among you are the best in character",
+      "angle": "A check-in on how we treated people today",
+      "research": false,
+      "sources": [
+        "bukhari:6035"
+      ]
+    },
+    {
+      "id": "t039",
+      "pillar": "A",
+      "format": "heart-reminder",
+      "status": "open",
+      "topic": "Mercy in one hundred parts",
+      "angle": "All the tenderness we see is one part of mercy",
+      "research": false,
+      "sources": [
+        "bukhari:6000"
+      ]
+    },
+    {
+      "id": "t040",
+      "pillar": "D",
+      "format": "habit-checklist",
+      "status": "open",
+      "topic": "The one who remembers his Lord",
+      "angle": "Attach dhikr to moments you already have",
+      "research": false,
+      "sources": [
+        "bukhari:6407"
+      ]
+    },
+    {
+      "id": "t041",
+      "pillar": "F",
+      "format": "hadith-practice",
+      "status": "open",
+      "topic": "The angels at the mosque door on Friday",
+      "angle": "Arrive a little earlier for Jumu'ah",
+      "research": false,
+      "sources": [
+        "bukhari:929"
+      ]
+    },
+    {
+      "id": "t042",
+      "pillar": "F",
+      "format": "hadith-practice",
+      "status": "open",
+      "topic": "Fasting Ramadan with faith and hope",
+      "angle": "Renew the intention behind the fast",
+      "research": false,
+      "sources": [
+        "bukhari:38"
+      ]
+    },
+    {
+      "id": "t043",
+      "pillar": "F",
+      "format": "hadith-explained",
+      "status": "open",
+      "topic": "Qur'an and generosity in Ramadan",
+      "angle": "Two things to grow this month",
+      "research": false,
+      "sources": [
+        "bukhari:6"
+      ]
     }
   ]
 }

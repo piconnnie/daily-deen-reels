@@ -1,0 +1,227 @@
+{
+  "kind": "carousel",
+  "brief": {
+    "topic": "Sahih al-Bukhari 6: the Prophet's ﷺ Ramadan, Qur'an and generosity",
+    "audience": "Muslims who want a short, trustworthy daily reminder they can act on",
+    "pillar": "F: Islamic Calendar & Occasions",
+    "series": null,
+    "objective": "saves",
+    "format": "hadith-explained",
+    "targetDurationSec": 0,
+    "technicalDepth": "beginner",
+    "voiceover": false,
+    "research": "not-required",
+    "constraints": [],
+    "backlogId": "t043"
+  },
+  "coreInsight": "In Sahih al-Bukhari 6, the Prophet ﷺ was the most generous of people and most generous in Ramadan, when Gabriel met him every night to teach him the Qur'an: two things to build this month, time with the Qur'an and giving.",
+  "hooks": [
+    {
+      "text": "Two things to grow this Ramadan",
+      "angle": "Utility",
+      "scores": {
+        "specificity": 5,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 5
+      },
+      "notes": "Clear and actionable."
+    },
+    {
+      "text": "What his Ramadan nights held",
+      "angle": "Curiosity",
+      "scores": {
+        "specificity": 4,
+        "relevance": 4,
+        "curiosity": 5,
+        "credibility": 5,
+        "comprehension": 4
+      },
+      "notes": "Good, but indirect."
+    },
+    {
+      "text": "More generous than the wind",
+      "angle": "Quote-led",
+      "scores": {
+        "specificity": 4,
+        "relevance": 4,
+        "curiosity": 5,
+        "credibility": 4,
+        "comprehension": 3
+      },
+      "notes": "Close to the source's wording; keep for the hadith slide."
+    }
+  ],
+  "selectedHook": 0,
+  "selectionRationale": "Most relevant and clearest at a glance; the teaching pays it off.",
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "durationInFrames": 90,
+      "purpose": "Make the viewer pause.",
+      "onScreen": "Two things to grow this Ramadan / From the Prophet's ﷺ Ramadan.",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "kicker": "DAILY REMINDER",
+      "lines": [
+        {
+          "text": "Two things"
+        },
+        {
+          "text": "to grow this"
+        },
+        {
+          "text": "Ramadan",
+          "highlight": true
+        }
+      ],
+      "sub": "From the Prophet's ﷺ Ramadan."
+    },
+    {
+      "id": "hadith",
+      "type": "source",
+      "durationInFrames": 150,
+      "purpose": "Teaching: the source, verbatim, with its reference.",
+      "onScreen": "bukhari:6 (pulled from the verified dataset)",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "kicker": "SAHIH AL-BUKHARI 6",
+      "ref": "bukhari:6",
+      "excerpt": "Allah's Messenger (ﷺ) was the most generous of all the people, and he used to reach the peak in generosity in the month of Ramadan when Gabriel met him. Gabriel used to meet him every night of Ramadan to teach him the Qur'an"
+    },
+    {
+      "id": "reflection",
+      "type": "reflection",
+      "durationInFrames": 150,
+      "purpose": "Reflection: our words, clearly labelled.",
+      "onScreen": "THE LESSON / What we see / In this hadith, Ramadan brought together two things: the Qur'an every night, and generosity at its peak. Both can start small and grow through the month.",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "kicker": "THE LESSON",
+      "headline": [
+        {
+          "text": "What we see",
+          "highlight": true
+        }
+      ],
+      "body": [
+        "In this hadith, Ramadan brought together two things: the Qur'an every night, and generosity at its peak.",
+        "Both can start small and grow through the month."
+      ]
+    },
+    {
+      "id": "practice",
+      "type": "checklist",
+      "durationInFrames": 150,
+      "purpose": "Takeaway in practice (our suggestions).",
+      "onScreen": "THIS RAMADAN / Set a nightly time with the Qur'an, even a page · Give something every day, even a little · Share your iftar with someone",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "kicker": "THIS RAMADAN",
+      "headline": [
+        {
+          "text": "Start small,"
+        },
+        {
+          "text": "grow daily.",
+          "highlight": true
+        }
+      ],
+      "items": [
+        "Set a nightly time with the Qur'an, even a page",
+        "Give something every day, even a little",
+        "Share your iftar with someone"
+      ],
+      "itemStart": 10,
+      "itemStagger": 10
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "durationInFrames": 150,
+      "purpose": "One action + a gentle CTA.",
+      "onScreen": "Qur'an and generosity. / Save this for Ramadan nights",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "lines": [
+        {
+          "text": "Qur'an and"
+        },
+        {
+          "text": "generosity.",
+          "highlight": true
+        }
+      ],
+      "cta": "Save this for Ramadan nights",
+      "ctaAt": 10,
+      "endCardAt": 20
+    }
+  ],
+  "cover": {
+    "kicker": "DAILY REMINDER",
+    "headline": [
+      {
+        "text": "Qur'an and"
+      },
+      {
+        "text": "generosity",
+        "highlight": true
+      }
+    ]
+  },
+  "caption": {
+    "opening": "Ramadan Mubarak. Two things to grow this month.",
+    "body": [
+      "Sahih al-Bukhari 6: the Prophet ﷺ was the most generous of people, and most generous in Ramadan, when Gabriel met him every night to teach him the Qur'an.",
+      "Swipe for three small ways to build both this month."
+    ],
+    "cta": "Save this for Ramadan nights.",
+    "hashtags": [
+      "#IslamicReminder",
+      "#Ramadan",
+      "#Hadith",
+      "#Quran"
+    ]
+  },
+  "primaryCta": {
+    "type": "save",
+    "text": "Save this for Ramadan nights"
+  },
+  "claims": [
+    {
+      "text": "What bukhari:6 says, quoted verbatim.",
+      "kind": "source",
+      "ref": "bukhari:6"
+    },
+    {
+      "text": "The lesson and the three steps are our reflection on the hadith.",
+      "kind": "reflection"
+    }
+  ],
+  "publish": {
+    "suggestedDate": "",
+    "notes": "Waits for its day.",
+    "occasion": "ramadan"
+  },
+  "repurposing": {
+    "carousel": [],
+    "followUpReel": "",
+    "linkedin": ""
+  }
+}

@@ -1,0 +1,229 @@
+{
+  "kind": "carousel",
+  "brief": {
+    "topic": "Sahih al-Bukhari 6035: the best among you are the best in character",
+    "audience": "Muslims who want a short, trustworthy daily reminder they can act on",
+    "pillar": "C: Daily Deen & Practical Islam",
+    "series": "daily-check-in",
+    "objective": "saves",
+    "format": "check-in",
+    "targetDurationSec": 0,
+    "technicalDepth": "beginner",
+    "voiceover": false,
+    "research": "not-required",
+    "constraints": [],
+    "backlogId": "t038"
+  },
+  "coreInsight": "In Sahih al-Bukhari 6035, the Prophet ﷺ used to say that the best among you are the best in character: a short check-in on how we treated people today.",
+  "hooks": [
+    {
+      "text": "How did you treat people today?",
+      "angle": "Question",
+      "scores": {
+        "specificity": 5,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 5
+      },
+      "notes": "Direct and honest."
+    },
+    {
+      "text": "The best among you",
+      "angle": "Curiosity",
+      "scores": {
+        "specificity": 4,
+        "relevance": 4,
+        "curiosity": 5,
+        "credibility": 5,
+        "comprehension": 4
+      },
+      "notes": "Good, but needs the hadith."
+    },
+    {
+      "text": "Manners are worship too",
+      "angle": "Reframe",
+      "scores": {
+        "specificity": 3,
+        "relevance": 4,
+        "curiosity": 4,
+        "credibility": 3,
+        "comprehension": 5
+      },
+      "notes": "Claims more than the text says."
+    }
+  ],
+  "selectedHook": 0,
+  "selectionRationale": "Most relevant and clearest at a glance; the teaching pays it off.",
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "durationInFrames": 90,
+      "purpose": "Make the viewer pause.",
+      "onScreen": "How did you treat people today? / A character check-in.",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "kicker": "DAILY REMINDER",
+      "lines": [
+        {
+          "text": "How did you"
+        },
+        {
+          "text": "treat people"
+        },
+        {
+          "text": "today?",
+          "highlight": true
+        }
+      ],
+      "sub": "A character check-in."
+    },
+    {
+      "id": "hadith",
+      "type": "source",
+      "durationInFrames": 150,
+      "purpose": "Teaching: the source, verbatim, with its reference.",
+      "onScreen": "bukhari:6035 (pulled from the verified dataset)",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "kicker": "SAHIH AL-BUKHARI 6035",
+      "ref": "bukhari:6035"
+    },
+    {
+      "id": "practice",
+      "type": "checklist",
+      "durationInFrames": 150,
+      "purpose": "Check-in questions (our prompts).",
+      "onScreen": "CHECK-IN / Was I patient with someone who tested me? · Did I speak kindly when I was tired? · Did I keep a promise, even a small one? · Is there someone I should apologise to?",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "kicker": "CHECK-IN",
+      "headline": [
+        {
+          "text": "Today's"
+        },
+        {
+          "text": "check-in.",
+          "highlight": true
+        }
+      ],
+      "items": [
+        "Was I patient with someone who tested me?",
+        "Did I speak kindly when I was tired?",
+        "Did I keep a promise, even a small one?",
+        "Is there someone I should apologise to?"
+      ],
+      "itemStart": 10,
+      "itemStagger": 10
+    },
+    {
+      "id": "reflection",
+      "type": "reflection",
+      "durationInFrames": 150,
+      "purpose": "Reflection: our words, clearly labelled.",
+      "onScreen": "REFLECTION / Why it matters / This hadith measures the best of us by character. That is tested in small moments: a queue, a group chat, a tired evening at home.",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "kicker": "REFLECTION",
+      "headline": [
+        {
+          "text": "Why it matters",
+          "highlight": true
+        }
+      ],
+      "body": [
+        "This hadith measures the best of us by character.",
+        "That is tested in small moments: a queue, a group chat, a tired evening at home."
+      ]
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "durationInFrames": 150,
+      "purpose": "One action + a gentle CTA.",
+      "onScreen": "Better manners, one moment at a time. / Save this for an honest check-in",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "lines": [
+        {
+          "text": "Better manners,"
+        },
+        {
+          "text": "one moment"
+        },
+        {
+          "text": "at a time.",
+          "highlight": true
+        }
+      ],
+      "cta": "Save this for an honest check-in",
+      "ctaAt": 10,
+      "endCardAt": 20
+    }
+  ],
+  "cover": {
+    "kicker": "A MUSLIM'S DAILY CHECK-IN",
+    "headline": [
+      {
+        "text": "How did you"
+      },
+      {
+        "text": "treat people?",
+        "highlight": true
+      }
+    ]
+  },
+  "caption": {
+    "opening": "An honest check-in on how we treated people today.",
+    "body": [
+      "Sahih al-Bukhari 6035: the Prophet ﷺ used to say that the best among you are the best in character.",
+      "Swipe for four honest questions for tonight."
+    ],
+    "cta": "Save this for an honest check-in.",
+    "hashtags": [
+      "#IslamicReminder",
+      "#Hadith",
+      "#GoodCharacter",
+      "#DailyCheckIn"
+    ]
+  },
+  "primaryCta": {
+    "type": "save",
+    "text": "Save this for an honest check-in"
+  },
+  "claims": [
+    {
+      "text": "What bukhari:6035 says, quoted verbatim.",
+      "kind": "source",
+      "ref": "bukhari:6035"
+    },
+    {
+      "text": "The check-in questions and the reflection are our own prompts.",
+      "kind": "reflection"
+    }
+  ],
+  "publish": {
+    "suggestedDate": "",
+    "notes": "Evergreen."
+  },
+  "repurposing": {
+    "carousel": [],
+    "followUpReel": "",
+    "linkedin": ""
+  }
+}

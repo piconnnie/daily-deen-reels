@@ -1,0 +1,241 @@
+{
+  "kind": "carousel",
+  "brief": {
+    "topic": "Sahih al-Bukhari 6312: du'as for going to bed and waking up",
+    "audience": "Muslims who want a short, trustworthy daily reminder they can act on",
+    "pillar": "D: Dua & Dhikr",
+    "series": "dua-of-the-day",
+    "objective": "saves",
+    "format": "dua-card",
+    "targetDurationSec": 0,
+    "technicalDepth": "beginner",
+    "voiceover": false,
+    "research": "not-required",
+    "constraints": [],
+    "backlogId": "t035"
+  },
+  "coreInsight": "In Sahih al-Bukhari 6312, the Prophet ﷺ said \"Bismika amutu wa ahya\" when he went to bed, and \"Al-hamdu li l-lahil-ladhi ahyana ba'da ma amatana wa ilaihin-nushur\" when he got up: two short du'as that bookend the day.",
+  "hooks": [
+    {
+      "text": "The first and last words of your day",
+      "angle": "Habit",
+      "scores": {
+        "specificity": 5,
+        "relevance": 5,
+        "curiosity": 5,
+        "credibility": 5,
+        "comprehension": 5
+      },
+      "notes": "Concrete and easy to act on tonight."
+    },
+    {
+      "text": "Two du'as for bedtime and waking",
+      "angle": "Utility",
+      "scores": {
+        "specificity": 5,
+        "relevance": 4,
+        "curiosity": 3,
+        "credibility": 5,
+        "comprehension": 5
+      },
+      "notes": "Clear but flat."
+    },
+    {
+      "text": "Before you sleep tonight",
+      "angle": "Moment",
+      "scores": {
+        "specificity": 4,
+        "relevance": 4,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 5
+      },
+      "notes": "Covers only half."
+    }
+  ],
+  "selectedHook": 0,
+  "selectionRationale": "Most relevant and clearest at a glance; the teaching pays it off.",
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "durationInFrames": 90,
+      "purpose": "Make the viewer pause.",
+      "onScreen": "The first and last words of your day / Two du'as from the Sunnah.",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "kicker": "DAILY REMINDER",
+      "lines": [
+        {
+          "text": "The first and"
+        },
+        {
+          "text": "last words"
+        },
+        {
+          "text": "of your day",
+          "highlight": true
+        }
+      ],
+      "sub": "Two du'as from the Sunnah."
+    },
+    {
+      "id": "dua",
+      "type": "source",
+      "durationInFrames": 150,
+      "purpose": "Teaching: the source, verbatim, with its reference.",
+      "onScreen": "bukhari:6312 (pulled from the verified dataset)",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "kicker": "SAHIH AL-BUKHARI 6312",
+      "ref": "bukhari:6312"
+    },
+    {
+      "id": "reflection",
+      "type": "reflection",
+      "durationInFrames": 150,
+      "purpose": "Reflection: our words, clearly labelled.",
+      "onScreen": "REFLECTION / Why these two / They are short enough to learn tonight. One hands your sleep to Allah; the other starts the morning with praise.",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "kicker": "REFLECTION",
+      "headline": [
+        {
+          "text": "Why these two",
+          "highlight": true
+        }
+      ],
+      "body": [
+        "They are short enough to learn tonight.",
+        "One hands your sleep to Allah; the other starts the morning with praise."
+      ]
+    },
+    {
+      "id": "moments",
+      "type": "cards",
+      "durationInFrames": 150,
+      "purpose": "Our suggestions, clearly ours.",
+      "onScreen": "HOW TO START / Say the first as you lie down · Say the second as you wake · Teach them to someone at home",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "kicker": "HOW TO START",
+      "headline": [
+        {
+          "text": "Learn them"
+        },
+        {
+          "text": "this week.",
+          "highlight": true
+        }
+      ],
+      "enter": "pop",
+      "popStart": 12,
+      "popStagger": 16,
+      "cards": [
+        {
+          "text": "Say the first as you lie down",
+          "status": "pass",
+          "tag": "NIGHT"
+        },
+        {
+          "text": "Say the second as you wake",
+          "status": "pass",
+          "tag": "MORNING"
+        },
+        {
+          "text": "Teach them to someone at home",
+          "status": "pass",
+          "tag": "FAMILY"
+        }
+      ]
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "durationInFrames": 150,
+      "purpose": "One action + a gentle CTA.",
+      "onScreen": "Sleep with His name. Wake to praise. / Save this for tonight",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "lines": [
+        {
+          "text": "Sleep with"
+        },
+        {
+          "text": "His name."
+        },
+        {
+          "text": "Wake to praise.",
+          "highlight": true
+        }
+      ],
+      "cta": "Save this for tonight",
+      "ctaAt": 10,
+      "endCardAt": 20
+    }
+  ],
+  "cover": {
+    "kicker": "DUA OF THE DAY",
+    "headline": [
+      {
+        "text": "Your first and"
+      },
+      {
+        "text": "last words",
+        "highlight": true
+      }
+    ]
+  },
+  "caption": {
+    "opening": "Two short du'as to begin and end your day.",
+    "body": [
+      "Sahih al-Bukhari 6312: when the Prophet ﷺ went to bed he would say \"Bismika amutu wa ahya\", and when he got up he would say \"Al-hamdu li l-lahil-ladhi ahyana ba'da ma amatana wa ilaihin-nushur\".",
+      "Swipe for the du'as and three ways to make them a habit."
+    ],
+    "cta": "Save this for tonight.",
+    "hashtags": [
+      "#IslamicReminder",
+      "#Dua",
+      "#DuaOfTheDay",
+      "#Sunnah"
+    ]
+  },
+  "primaryCta": {
+    "type": "save",
+    "text": "Save this for tonight"
+  },
+  "claims": [
+    {
+      "text": "What bukhari:6312 says, quoted verbatim.",
+      "kind": "source",
+      "ref": "bukhari:6312"
+    },
+    {
+      "text": "Why these du'as matter and how to start are our suggestions.",
+      "kind": "reflection"
+    }
+  ],
+  "publish": {
+    "suggestedDate": "",
+    "notes": "Evergreen."
+  },
+  "repurposing": {
+    "carousel": [],
+    "followUpReel": "",
+    "linkedin": ""
+  }
+}

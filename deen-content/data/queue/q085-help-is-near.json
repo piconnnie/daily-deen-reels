@@ -1,0 +1,201 @@
+{
+  "kind": "reel",
+  "brief": {
+    "topic": "Al-Baqarah 2:214: the help of Allah is near",
+    "audience": "Muslims who want a short, trustworthy daily reminder they can act on",
+    "pillar": "B: Heart-Softening Reminders",
+    "series": "heart-reminder",
+    "objective": "shares",
+    "format": "heart-reminder",
+    "targetDurationSec": 25,
+    "technicalDepth": "beginner",
+    "voiceover": false,
+    "research": "not-required",
+    "constraints": [],
+    "backlogId": "t033"
+  },
+  "coreInsight": "Al-Baqarah 2:214 describes believers before us who were shaken by hardship until they asked, \"When is the help of Allah?\", and answers that the help of Allah is near: asking when in a long wait is human, and the wait is not the end.",
+  "hooks": [
+    {
+      "text": "Still waiting for things to change?",
+      "angle": "Recognition",
+      "scores": {
+        "specificity": 5,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 5
+      },
+      "notes": "Names a long, quiet struggle."
+    },
+    {
+      "text": "Even they asked when",
+      "angle": "Curiosity",
+      "scores": {
+        "specificity": 4,
+        "relevance": 5,
+        "curiosity": 5,
+        "credibility": 5,
+        "comprehension": 3
+      },
+      "notes": "Strong, but needs the ayah to make sense."
+    },
+    {
+      "text": "Help is closer than it feels",
+      "angle": "Comfort",
+      "scores": {
+        "specificity": 3,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 4,
+        "comprehension": 5
+      },
+      "notes": "Better as the takeaway."
+    }
+  ],
+  "selectedHook": 0,
+  "selectionRationale": "Most relevant and clearest at a glance; the teaching pays it off.",
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "durationInFrames": 90,
+      "purpose": "Make the viewer pause.",
+      "onScreen": "Still waiting for things to change? / Read this slowly.",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "kicker": "DAILY REMINDER",
+      "lines": [
+        {
+          "text": "Still waiting"
+        },
+        {
+          "text": "for things"
+        },
+        {
+          "text": "to change?",
+          "highlight": true
+        }
+      ],
+      "sub": "Read this slowly."
+    },
+    {
+      "id": "ayah",
+      "type": "source",
+      "durationInFrames": 480,
+      "purpose": "Teaching: the source, verbatim, with its reference.",
+      "onScreen": "quran:2:214 (pulled from the verified dataset)",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "kicker": "THE QUR'AN · AL-BAQARAH 2:214",
+      "ref": "quran:2:214",
+      "excerpt": "They were touched by poverty and hardship and were shaken until [even their] messenger and those who believed with him said, \"When is the help of Allah?\" Unquestionably, the help of Allah is near",
+      "arabicExcerpt": "مَّسَّتۡهُمُ ٱلۡبَأۡسَآءُ وَٱلضَّرَّآءُ وَزُلۡزِلُواْ حَتَّىٰ يَقُولَ ٱلرَّسُولُ وَٱلَّذِينَ ءَامَنُواْ مَعَهُۥ مَتَىٰ نَصۡرُ ٱللَّهِۗ أَلَآ إِنَّ نَصۡرَ ٱللَّهِ قَرِيبࣱ"
+    },
+    {
+      "id": "reflection",
+      "type": "reflection",
+      "durationInFrames": 255,
+      "purpose": "Reflection: our words, clearly labelled.",
+      "onScreen": "REFLECTION / Asking when is human. / The people in this ayah were believers, and they were shaken until they asked when help would come. If you are tired of waiting, you are not the first. Keep going, and keep asking Allah.",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "kicker": "REFLECTION",
+      "headline": [
+        {
+          "text": "Asking when"
+        },
+        {
+          "text": "is human.",
+          "highlight": true
+        }
+      ],
+      "body": [
+        "The people in this ayah were believers, and they were shaken until they asked when help would come.",
+        "If you are tired of waiting, you are not the first. Keep going, and keep asking Allah."
+      ]
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "durationInFrames": 150,
+      "purpose": "One action + a gentle CTA.",
+      "onScreen": "Keep going. Help is near. / Share with someone who's been waiting",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "lines": [
+        {
+          "text": "Keep going."
+        },
+        {
+          "text": "Help is near.",
+          "highlight": true
+        }
+      ],
+      "cta": "Share with someone who's been waiting",
+      "ctaAt": 40,
+      "endCardAt": 70
+    }
+  ],
+  "cover": {
+    "kicker": "A REMINDER YOUR HEART NEEDS",
+    "headline": [
+      {
+        "text": "Still waiting"
+      },
+      {
+        "text": "for change?",
+        "highlight": true
+      }
+    ]
+  },
+  "caption": {
+    "opening": "For anyone who has been waiting a long time for things to get easier.",
+    "body": [
+      "Al-Baqarah 2:214 describes believers before us who were touched by poverty and hardship and shaken, until they asked when the help of Allah would come. The ayah ends: the help of Allah is near.",
+      "If you're tired of waiting, you are not the first. Keep going, and keep asking Allah in your own words."
+    ],
+    "cta": "Share with someone who's been waiting.",
+    "hashtags": [
+      "#IslamicReminder",
+      "#Quran",
+      "#Sabr",
+      "#HeartReminder"
+    ]
+  },
+  "primaryCta": {
+    "type": "share",
+    "text": "Share with someone who's been waiting"
+  },
+  "claims": [
+    {
+      "text": "What quran:2:214 says, quoted verbatim.",
+      "kind": "source",
+      "ref": "quran:2:214"
+    },
+    {
+      "text": "That asking when is human and the advice to keep going and keep asking Allah are our reflection.",
+      "kind": "reflection"
+    }
+  ],
+  "publish": {
+    "suggestedDate": "",
+    "notes": "Evergreen."
+  },
+  "repurposing": {
+    "carousel": [],
+    "followUpReel": "",
+    "linkedin": ""
+  }
+}
