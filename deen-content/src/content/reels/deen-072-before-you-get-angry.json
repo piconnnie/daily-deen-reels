@@ -1,0 +1,241 @@
+{
+  "id": "deen-072-before-you-get-angry",
+  "version": 1,
+  "status": "qa-passed",
+  "kind": "reel",
+  "brief": {
+    "topic": "Sahih al-Bukhari 6116: don't become angry",
+    "audience": "Muslims who want a short, trustworthy daily reminder they can act on",
+    "pillar": "C: Daily Deen & Practical Islam",
+    "series": "before-you-scroll",
+    "objective": "reach",
+    "format": "before-you-scroll",
+    "targetDurationSec": 20,
+    "technicalDepth": "beginner",
+    "voiceover": false,
+    "research": "not-required",
+    "constraints": [],
+    "backlogId": "t010",
+    "queueId": "q073-before-you-lose-your-temper",
+    "writer": "queue"
+  },
+  "coreInsight": "In Sahih al-Bukhari 6116, a man asks the Prophet ﷺ for advice again and again and receives the same answer each time, so pause before you react.",
+  "hooks": [
+    {
+      "text": "Before you lose your temper…",
+      "angle": "Interrupt",
+      "scores": {
+        "specificity": 5,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 5
+      },
+      "notes": "Fits the series and a real moment."
+    },
+    {
+      "text": "Advice in three words",
+      "angle": "Curiosity",
+      "scores": {
+        "specificity": 4,
+        "relevance": 4,
+        "curiosity": 5,
+        "credibility": 5,
+        "comprehension": 4
+      },
+      "notes": "Good, but the English translation is longer."
+    },
+    {
+      "text": "The advice he kept repeating",
+      "angle": "Story",
+      "scores": {
+        "specificity": 4,
+        "relevance": 4,
+        "curiosity": 5,
+        "credibility": 5,
+        "comprehension": 4
+      },
+      "notes": "Better in the caption."
+    }
+  ],
+  "selectedHook": 0,
+  "selectionRationale": "Most relevant and clearest at a glance; the teaching pays it off.",
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "durationInFrames": 90,
+      "purpose": "Make the viewer pause.",
+      "onScreen": "Before you lose your temper… / Read this first.",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "kicker": "BEFORE YOU SCROLL",
+      "lines": [
+        {
+          "text": "Before you"
+        },
+        {
+          "text": "lose your"
+        },
+        {
+          "text": "temper…",
+          "highlight": true
+        }
+      ],
+      "sub": "Read this first."
+    },
+    {
+      "id": "hadith",
+      "type": "source",
+      "durationInFrames": 450,
+      "purpose": "Teaching: the source, verbatim, with its reference.",
+      "onScreen": "bukhari:6116 (pulled from the verified dataset)",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "kicker": "SAHIH AL-BUKHARI 6116",
+      "ref": "bukhari:6116",
+      "resolved": {
+        "ref": "bukhari:6116",
+        "collection": "bukhari",
+        "collectionName": "Sahih al-Bukhari",
+        "kind": "hadith",
+        "citation": "Sahih al-Bukhari 6116",
+        "url": "https://sunnah.com/bukhari:6116",
+        "arabic": "حَدَّثَنِي يَحْيَى بْنُ يُوسُفَ، أَخْبَرَنَا أَبُو بَكْرٍ ـ هُوَ ابْنُ عَيَّاشٍ ـ عَنْ أَبِي حَصِينٍ، عَنْ أَبِي صَالِحٍ، عَنْ أَبِي هُرَيْرَةَ ـ رضى الله عنه ـ أَنَّ رَجُلاً، قَالَ لِلنَّبِيِّ صلى الله عليه وسلم أَوْصِنِي. قَالَ \" لاَ تَغْضَبْ \". فَرَدَّدَ مِرَارًا، قَالَ \" لاَ تَغْضَبْ \".",
+        "english": "Narrated Abu Huraira: A man said to the Prophet (ﷺ) , \"Advise me! \"The Prophet (ﷺ) said, \"Do not become angry and furious.\" The man asked (the same) again and again, and the Prophet (ﷺ) said in each case, \"Do not become angry and furious",
+        "translation": "Muhsin Khan",
+        "grade": "Sahih",
+        "narrator": "Abu Huraira"
+      }
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "durationInFrames": 150,
+      "purpose": "One action + a gentle CTA.",
+      "onScreen": "Pause. Breathe. Then reply. / Save this for a heated moment",
+      "storyboard": {
+        "visual": "Per layout (rotates).",
+        "animation": "Staged reveal."
+      },
+      "transitionIn": "fade-up",
+      "lines": [
+        {
+          "text": "Pause. Breathe."
+        },
+        {
+          "text": "Then reply.",
+          "highlight": true
+        }
+      ],
+      "cta": "Save this for a heated moment",
+      "ctaAt": 40,
+      "endCardAt": 70
+    }
+  ],
+  "cover": {
+    "kicker": "BEFORE YOU SCROLL",
+    "headline": [
+      {
+        "text": "Before you"
+      },
+      {
+        "text": "get angry",
+        "highlight": true
+      }
+    ]
+  },
+  "caption": {
+    "opening": "Before you lose your temper, read this.",
+    "body": [
+      "In Sahih al-Bukhari 6116, a man asks the Prophet ﷺ for advice more than once, and each time the answer is the same.",
+      "Next time you feel it rising: pause, breathe, and wait before you reply."
+    ],
+    "cta": "Save this for a heated moment.",
+    "hashtags": [
+      "#IslamicReminder",
+      "#Hadith",
+      "#BeforeYouScroll",
+      "#Anger"
+    ]
+  },
+  "primaryCta": {
+    "type": "save",
+    "text": "Save this for a heated moment"
+  },
+  "claims": [
+    {
+      "text": "What bukhari:6116 says, quoted verbatim.",
+      "kind": "source",
+      "ref": "bukhari:6116"
+    },
+    {
+      "text": "Pausing and breathing before replying is our suggestion.",
+      "kind": "reflection"
+    }
+  ],
+  "publish": {
+    "suggestedDate": "",
+    "notes": "Evergreen."
+  },
+  "repurposing": {
+    "carousel": [],
+    "followUpReel": "",
+    "linkedin": ""
+  },
+  "recitation": {
+    "ref": "quran:42:37",
+    "chosen": "writer",
+    "citation": "Qur'an 42:37",
+    "url": "https://quran.com/42/37",
+    "reciter": "abdulbasit",
+    "reciterName": "Abdul Basit Abdus Samad (Murattal)",
+    "folder": "Abdul_Basit_Murattal_192kbps",
+    "source": "EveryAyah.com",
+    "mode": "background",
+    "sceneId": null,
+    "startFrame": 20,
+    "gapSec": 0.25,
+    "totalSec": 14.947,
+    "files": [
+      {
+        "file": "042037.mp3",
+        "url": "https://everyayah.com/data/Abdul_Basit_Murattal_192kbps/042037.mp3",
+        "sha256": "ba355d58fb21ef20d98208faf5f6ffa3f8dcdcb59b52949f5432dd1ef3ddc137",
+        "durationSec": 14.947
+      }
+    ]
+  },
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "style": {
+    "theme": "emerald",
+    "layout": "framed",
+    "backdrop": "gradient",
+    "type": "sans",
+    "motion": "rise",
+    "music": "recitation"
+  },
+  "audio": {
+    "bed": "audio/deen-072-before-you-get-angry-bed.wav",
+    "bedVolume": 1,
+    "voiceover": null,
+    "voiceoverVolume": 1
+  },
+  "sources": [
+    {
+      "ref": "bukhari:6116",
+      "citation": "Sahih al-Bukhari 6116",
+      "url": "https://sunnah.com/bukhari:6116",
+      "translation": "Muhsin Khan",
+      "grade": "Sahih",
+      "english": "Narrated Abu Huraira: A man said to the Prophet (ﷺ) , \"Advise me! \"The Prophet (ﷺ) said, \"Do not become angry and furious.\" The man asked (the same) again and again, and the Prophet (ﷺ) said in each case, \"Do not become angry and furious"
+    }
+  ]
+}

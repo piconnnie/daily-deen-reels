@@ -1,0 +1,17 @@
+{
+  "date": "2027-01-02",
+  "writer": "queue",
+  "plan": {
+    "from": "draft",
+    "backlogId": "t010",
+    "pillar": "C",
+    "pillarName": "C: Daily Deen & Practical Islam",
+    "format": "before-you-scroll",
+    "research": false
+  },
+  "reelId": "deen-072-before-you-get-angry",
+  "rounds": [],
+  "finalCritic": null,
+  "needsAttention": false,
+  "estimatedCostUsd": 0
+}
