@@ -1,0 +1,38 @@
+{
+  "id": "deen-072-before-you-get-angry",
+  "createdAt": "2027-01-02T06:27:28.002Z",
+  "kind": "reel",
+  "release": {
+    "tag": "reel-deen-072-before-you-get-angry",
+    "cover": "deen-072-before-you-get-angry.jpg",
+    "contactSheet": "deen-072-before-you-get-angry-contact-sheet.png",
+    "video": "deen-072-before-you-get-angry.mp4"
+  },
+  "sha256": {
+    "video": "2007e15da29716be1ec5d9eb72893ce65eeac4aea86d843945413da1274f17aa",
+    "cover": "0fe223f9fa95e51ca585f50cb5b38a39385763b92ffa2f2b01ebe5895d7dd490"
+  },
+  "durationSec": 23,
+  "qa": {
+    "status": "automated-passed",
+    "errors": 0,
+    "warnings": 0,
+    "checks": 49
+  },
+  "critic": null,
+  "needsAttention": false,
+  "attentionReasons": [],
+  "approval": {
+    "status": "pending",
+    "approvedBy": null,
+    "approvedAt": null
+  },
+  "publish": {
+    "status": "pending",
+    "mediaId": null,
+    "permalink": null,
+    "publishedAt": null,
+    "attempts": 0,
+    "lastError": null
+  }
+}

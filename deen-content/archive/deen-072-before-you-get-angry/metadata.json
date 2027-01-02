@@ -1,0 +1,199 @@
+{
+  "contentId": "deen-072-before-you-get-angry",
+  "version": 1,
+  "generatedAt": "2027-01-02T06:27:22.139Z",
+  "pillar": "C: Daily Deen & Practical Islam",
+  "format": "before-you-scroll",
+  "objective": "reach",
+  "targetAudience": "Muslims who want a short, trustworthy daily reminder they can act on",
+  "topic": "Sahih al-Bukhari 6116: don't become angry",
+  "coreInsight": "In Sahih al-Bukhari 6116, a man asks the Prophet ﷺ for advice again and again and receives the same answer each time, so pause before you react.",
+  "hookVariants": [
+    {
+      "text": "Before you lose your temper…",
+      "angle": "Interrupt",
+      "scores": {
+        "specificity": 5,
+        "relevance": 5,
+        "curiosity": 4,
+        "credibility": 5,
+        "comprehension": 5
+      },
+      "total": 24
+    },
+    {
+      "text": "Advice in three words",
+      "angle": "Curiosity",
+      "scores": {
+        "specificity": 4,
+        "relevance": 4,
+        "curiosity": 5,
+        "credibility": 5,
+        "comprehension": 4
+      },
+      "total": 22
+    },
+    {
+      "text": "The advice he kept repeating",
+      "angle": "Story",
+      "scores": {
+        "specificity": 4,
+        "relevance": 4,
+        "curiosity": 5,
+        "credibility": 5,
+        "comprehension": 4
+      },
+      "total": 22
+    }
+  ],
+  "selectedHook": "Before you lose your temper…",
+  "selectionRationale": "Most relevant and clearest at a glance; the teaching pays it off.",
+  "script": [
+    {
+      "scene": "hook",
+      "onScreen": "Before you lose your temper… / Read this first.",
+      "voiceover": null
+    },
+    {
+      "scene": "hadith",
+      "onScreen": "bukhari:6116 (pulled from the verified dataset)",
+      "voiceover": null
+    },
+    {
+      "scene": "takeaway",
+      "onScreen": "Pause. Breathe. Then reply. / Save this for a heated moment",
+      "voiceover": null
+    }
+  ],
+  "sceneTimings": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "startFrame": 0,
+      "endFrame": 90,
+      "startSec": 0,
+      "endSec": 3
+    },
+    {
+      "id": "hadith",
+      "type": "source",
+      "startFrame": 90,
+      "endFrame": 540,
+      "startSec": 3,
+      "endSec": 18
+    },
+    {
+      "id": "takeaway",
+      "type": "takeaway",
+      "startFrame": 540,
+      "endFrame": 690,
+      "startSec": 18,
+      "endSec": 23
+    }
+  ],
+  "caption": "Before you lose your temper, read this.\n\nIn Sahih al-Bukhari 6116, a man asks the Prophet ﷺ for advice more than once, and each time the answer is the same.\n\nNext time you feel it rising: pause, breathe, and wait before you reply.\n\nSave this for a heated moment.\n\n📖 Sources\n• Sahih al-Bukhari 6116 (Sahih, tr. Muhsin Khan) — sunnah.com/bukhari:6116\n• Recitation: Qur'an 42:37 — Abdul Basit Abdus Samad (Murattal) (EveryAyah.com) — quran.com/42/37\n\n#IslamicReminder #Hadith #BeforeYouScroll #Anger",
+  "hashtags": [
+    "#IslamicReminder",
+    "#Hadith",
+    "#BeforeYouScroll",
+    "#Anger"
+  ],
+  "primaryCta": {
+    "type": "save",
+    "text": "Save this for a heated moment"
+  },
+  "coverHeadline": "Before you get angry",
+  "sources": [
+    {
+      "ref": "bukhari:6116",
+      "citation": "Sahih al-Bukhari 6116",
+      "url": "https://sunnah.com/bukhari:6116",
+      "translation": "Muhsin Khan",
+      "grade": "Sahih",
+      "english": "Narrated Abu Huraira: A man said to the Prophet (ﷺ) , \"Advise me! \"The Prophet (ﷺ) said, \"Do not become angry and furious.\" The man asked (the same) again and again, and the Prophet (ﷺ) said in each case, \"Do not become angry and furious"
+    }
+  ],
+  "sourcesNote": "Quotes pulled verbatim from the pinned datasets in sources/sources.json; everything else is our own reflection.",
+  "claims": [
+    {
+      "text": "What bukhari:6116 says, quoted verbatim.",
+      "kind": "source",
+      "ref": "bukhari:6116"
+    },
+    {
+      "text": "Pausing and breathing before replying is our suggestion.",
+      "kind": "reflection"
+    }
+  ],
+  "estimatedDurationSec": 23,
+  "dimensions": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "dependencies": {
+    "fonts": [
+      "public/fonts/InterDisplay-Bold.otf",
+      "public/fonts/InterDisplay-SemiBold.otf",
+      "public/fonts/Inter-Regular.otf",
+      "public/fonts/Inter-Medium.otf",
+      "public/fonts/Inter-SemiBold.otf",
+      "public/fonts/DejaVuSansMono.ttf",
+      "public/fonts/DejaVuSansMono-Bold.ttf"
+    ],
+    "audio": [
+      "public/audio/deen-072-before-you-get-angry-bed.wav"
+    ],
+    "externalServices": []
+  },
+  "files": {
+    "reel": "output/reels/deen-072-before-you-get-angry.mp4",
+    "cover": "output/covers/deen-072-before-you-get-angry.png",
+    "caption": "output/captions/deen-072-before-you-get-angry.txt",
+    "storyboard": "output/storyboards/deen-072-before-you-get-angry.md",
+    "subtitles": "output/storyboards/deen-072-before-you-get-angry.srt"
+  },
+  "qa": {
+    "status": "automated-passed",
+    "ranAt": "2027-01-02T06:27:27.945Z",
+    "errors": 0,
+    "warnings": 0,
+    "report": "output/qa/deen-072-before-you-get-angry/report.md",
+    "manualChecks": {
+      "status": "pending",
+      "items": [
+        "Open every source link (quran.com / sunnah.com) and confirm the quote, reference and translation match what is on screen.",
+        "Read our own words (hook, reflection, caption) once more: nothing is attributed to Allah or the Prophet ﷺ that is not in the quoted source, and nothing reads as a ruling.",
+        "Watch the full MP4 at normal speed on a phone (pacing, readability, transitions) and listen to the recitation: it starts cleanly and is never cut.",
+        "Read the caption once more in Instagram's composer before posting."
+      ]
+    }
+  },
+  "approval": {
+    "status": "pending",
+    "approvedBy": null,
+    "approvedAt": null
+  },
+  "suggestedPublicationDate": "",
+  "publishNotes": "Evergreen.",
+  "repurposing": {
+    "carousel": [],
+    "followUpReel": "",
+    "linkedin": ""
+  },
+  "metricsToCapture": [
+    "reach",
+    "non_follower_reach",
+    "plays",
+    "avg_watch_time_sec",
+    "avg_watch_time_pct_of_duration",
+    "skip_rate (if shown)",
+    "shares",
+    "saves",
+    "comments_meaningful (manually counted)",
+    "profile_visits",
+    "follows",
+    "production_time_min"
+  ],
+  "performance": null
+}
